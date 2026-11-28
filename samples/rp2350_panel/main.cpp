@@ -49,6 +49,14 @@
 #define LVDS_SAMPLE_PANEL_TEST 0
 #endif
 
+#ifndef LVDS_SAMPLE_PANEL_TEST_1BPP
+#define LVDS_SAMPLE_PANEL_TEST_1BPP 0
+#endif
+
+#ifndef LVDS_SAMPLE_COLOR_SWEEP
+#define LVDS_SAMPLE_COLOR_SWEEP 0
+#endif
+
 #ifndef LVDS_BACKLIGHT_ON_PIN
 #define LVDS_BACKLIGHT_ON_PIN -1
 #endif
@@ -155,13 +163,22 @@ static void console_announce(void)
         Serial.print(", frame meter on, 115200 8N1");
 #endif
 #if LVDS_SAMPLE_4COLOR
-        Serial.print(", native 800x600, four colours");
+        Serial.printf(", native %dx%d, four colours", LVDS_WIDTH, LVDS_HEIGHT);
 #endif
 #if LVDS_SAMPLE_1COLOR
-        Serial.print(", native 800x600, green mono 1bpp");
+        Serial.printf(", native %dx%d, green mono 1bpp",
+                      LVDS_WIDTH, LVDS_HEIGHT);
 #endif
 #if LVDS_SAMPLE_PANEL_TEST
         Serial.print(", panel diagnostic");
+#endif
+#if LVDS_SAMPLE_PANEL_TEST_1BPP
+        Serial.printf(", %dx%d 1bpp black/white",
+                      LVDS_WIDTH, LVDS_HEIGHT);
+#endif
+#if LVDS_SAMPLE_COLOR_SWEEP
+        Serial.printf(", %dx%d 16-colour sweep",
+                      LVDS_WIDTH, LVDS_HEIGHT);
 #endif
         Serial.println();
     }
@@ -217,6 +234,16 @@ void setup(void)
     scene_palette_green_mono();
 #endif
 
+#if LVDS_SAMPLE_PANEL_TEST_1BPP
+    (void)panel_test_1bpp_bw_draw(0u);
+    return;
+#endif
+
+#if LVDS_SAMPLE_COLOR_SWEEP
+    panel_test_color_sweep_draw();
+    return;
+#endif
+
 #if LVDS_SAMPLE_PANEL_TEST
     (void)panel_test_draw(0u);
     return;
@@ -266,8 +293,15 @@ void loop(void)
     if (!lvds_canvas_ready()) {
         return;
     }
+#if LVDS_SAMPLE_COLOR_SWEEP
+    return;
+#endif
 #if LVDS_SAMPLE_PANEL_TEST
     (void)panel_test_draw(millis());
+    return;
+#endif
+#if LVDS_SAMPLE_PANEL_TEST_1BPP
+    (void)panel_test_1bpp_bw_draw(millis());
     return;
 #endif
 #if LVDS_STATIC_SRAM_MS > 0

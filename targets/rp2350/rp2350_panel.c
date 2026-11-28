@@ -127,6 +127,10 @@
 #define LVDS_HSTX_COORD_GUARD 4096
 #define LVDS_HSTX_TEXT_GUARD 256
 
+#ifndef LVDS_PANEL_HAS_ACTIVE_CLOSE_TAIL
+#define LVDS_PANEL_HAS_ACTIVE_CLOSE_TAIL 1
+#endif
+
 #define LVDS_HSTX_CMD_RAW (0x0u << 12)
 #define LVDS_HSTX_CMD_RAW_REPEAT (0x1u << 12)
 #define LVDS_HSTX_CMD_NOP (0xfu << 12)
@@ -209,8 +213,10 @@ _Static_assert(LVDS_HSTX_PREFIX_WORDS + LVDS_HSTX_TAIL_WORDS ==
 #define LVDS_HSTX_PIXEL_CLOCK_HZ \
     ((LVDS_HSTX_BIT_CLOCK_KHZ * 1000ull * 2ull) / 7ull)
 
-_Static_assert(LVDS_WIDTH == 800 && LVDS_HEIGHT == 600,
-               "PiRaster's RP2350 target is an 800x600 display path");
+_Static_assert(LVDS_HEIGHT == 600 && (LVDS_WIDTH == 800 || LVDS_WIDTH == 1024),
+               "PiRaster's RP2350 panels are 800x600 or 1024x600");
+_Static_assert(LVDS_PANEL_ACTIVE_HEIGHT >= LVDS_HEIGHT,
+               "scanout active height cannot be shorter than the glass");
 _Static_assert(LVDS_H_TOTAL ==
                    LVDS_WIDTH + LVDS_H_FRONT_PORCH +
                        LVDS_H_SYNC_WIDTH + LVDS_H_BACK_PORCH,
@@ -236,14 +242,16 @@ _Static_assert(LVDS_HSYNC_ACTIVE_LOW && LVDS_VSYNC_ACTIVE_LOW &&
                "the HSTX sync templates implement active-low HS/VS and "
                "active-high DE");
 
-#if LVDS_TARGET_BPP == 4
-_Static_assert(LVDS_WIDTH * LVDS_HEIGHT * LVDS_TARGET_BPP == 240000u * 8u,
-               "the 4bpp logical framebuffer must remain 240,000 bytes");
-#endif
+_Static_assert((LVDS_WIDTH * LVDS_HEIGHT * LVDS_TARGET_BPP) % 8u == 0u,
+               "logical framebuffer rows must pack into whole bytes");
 _Static_assert(LVDS_FRAME_BYTES ==
                    LVDS_WIDTH * LVDS_PANEL_ACTIVE_HEIGHT /
                        LVDS_PIXELS_PER_BYTE,
                "scanout framebuffer dimensions must match the panel profile");
+#if LVDS_WIDTH == 1024 && LVDS_TARGET_BPP == 1
+_Static_assert(LVDS_FRAME_BYTES == 76800u,
+               "the XHL101P50 1bpp scanout framebuffer must be 76,800 bytes");
+#endif
 
 typedef struct {
     uint8_t data[LVDS_FRAME_BYTES];
@@ -697,6 +705,7 @@ static uint32_t lvds_hstx_line_addr_for_v(uint32_t v, bool *active_video, uint16
     if ((v < LVDS_HSTX_V_FRONT_PORCH) ||
         ((v >= LVDS_HSTX_V_FRONT_PORCH + LVDS_HSTX_V_SYNC_WIDTH) &&
         (v < LVDS_HSTX_V_INACTIVE))) {
+#if LVDS_PANEL_HAS_ACTIVE_CLOSE_TAIL
         if (v == (LVDS_HSTX_V_INACTIVE - 1)) {
             /*
              * An active-encoded line inside the vertical blanking, one line
@@ -719,6 +728,7 @@ static uint32_t lvds_hstx_line_addr_for_v(uint32_t v, bool *active_video, uint16
              */
             return (uint32_t)(uintptr_t)g_active_line[0];
         }
+#endif
         return (uint32_t)(uintptr_t)g_inactive_line;
     }
 

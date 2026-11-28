@@ -168,6 +168,10 @@ samples walks four banks to show it.
 | PSRAM | 8 MiB on the WeAct module, chip select GPIO0 |
 | carrier | the PicoLVDS LVDS adapter, carried in [hardware/](hardware/README.md) |
 
+The optional XHL101P50 1024x600 profile uses the same HSTX pinout and a
+76,800-byte 1 bpp SRAM framebuffer. Its timings are provisional until the actual
+50-pin panel is measured; see [docs/xhl101p50.md](docs/xhl101p50.md).
+
 **There is no LVDS transmitter chip.** The RP2350's HSTX serialiser drives the
 panel's four LVDS pairs from those eight pins, in the seven-phase packing that
 the pacer LUT produces. That is the idea PiRaster took from PicoLVDS, and it is

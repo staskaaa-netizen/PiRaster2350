@@ -8,6 +8,8 @@
 #define PANEL_TEST_CYCLE_MS (PANEL_TEST_SOLID_MS * PANEL_TEST_SOLIDS + 6000u)
 
 static uint32_t g_last_cycle = 0xffffffffu;
+static uint32_t g_last_1bpp_cycle = 0xffffffffu;
+static uint32_t g_last_1bpp_bw_cycle = 0xffffffffu;
 
 static void draw_border(int w, int h, lvds_color_t color)
 {
@@ -150,4 +152,135 @@ bool panel_test_draw(uint32_t now_ms)
 
     lvds_canvas_present();
     return true;
+}
+
+bool panel_test_1bpp_draw(uint32_t now_ms)
+{
+    uint32_t phase = (now_ms / 1500u) % 3u;
+    int w;
+    int h;
+    lvds_color_t paper;
+    lvds_color_t ink;
+
+    if (phase == g_last_1bpp_cycle) {
+        return false;
+    }
+    g_last_1bpp_cycle = phase;
+
+    lvds_canvas_palette_reset();
+    lvds_palette_defaults();
+    lvds_palette_define(LVDS_COL_BLACK, 0x0000u);
+    lvds_palette_define(LVDS_COL_WHITE_WARM, 0xffffu);
+    paper = lvds_palette_color(LVDS_COL_BLACK);
+    ink = lvds_palette_color(LVDS_COL_WHITE_WARM);
+    w = lvds_canvas_width();
+    h = lvds_canvas_height();
+
+    if (phase == 0u) {
+        lvds_canvas_clear(ink);
+    } else if (phase == 1u) {
+        lvds_canvas_clear(paper);
+    } else {
+        int check_x = w / 2 - 64;
+        int check_y = h / 2 - 48;
+
+        lvds_canvas_clear(paper);
+        draw_border(w, h, ink);
+
+        /* One-pixel axes expose row/column loss and active-area alignment. */
+        lvds_canvas_fill_rect(w / 2, 60, 1, h - 120, ink);
+        lvds_canvas_fill_rect(60, h / 2, w - 120, 1, ink);
+
+        /* 64-pixel ruler ticks across the top. */
+        for (int x = 0; x < w; x += 64) {
+            lvds_canvas_fill_rect(x, 16, 1, 8, ink);
+            lvds_canvas_fill_rect(x, h - 24, 1, 8, ink);
+        }
+
+        /* One-pixel checkerboard. */
+        for (int y = 0; y < 96; y++) {
+            for (int x = 0; x < 128; x++) {
+                lvds_canvas_pixel(check_x + x, check_y + y,
+                                  ((x ^ y) & 1) ? ink : paper);
+            }
+        }
+        lvds_draw_rect(check_x - 1, check_y - 1, 130, 98, ink);
+
+        lvds_draw_text(4, 4, "TL 0,0", ink, paper, LVDS_FONT_SMALL);
+        lvds_draw_text(w - 20, 4, "TR", ink, paper, LVDS_FONT_SMALL);
+        lvds_draw_text(4, h - 12, "BL", ink, paper, LVDS_FONT_SMALL);
+        lvds_draw_text(w - 20, h - 12, "BR", ink, paper, LVDS_FONT_SMALL);
+        lvds_draw_text(w / 2 - 90, h - 48,
+                       "1bpp border axes ruler checker",
+                       ink, paper, LVDS_FONT_SMALL);
+    }
+
+    lvds_canvas_present();
+    return true;
+}
+
+bool panel_test_1bpp_bw_draw(uint32_t now_ms)
+{
+    uint32_t phase = (now_ms / 2000u) & 1u;
+    lvds_color_t colour;
+
+    if (phase == g_last_1bpp_bw_cycle) {
+        return false;
+    }
+    g_last_1bpp_bw_cycle = phase;
+
+    lvds_canvas_palette_reset();
+    lvds_palette_defaults();
+    lvds_palette_define(LVDS_COL_BLACK, 0x0000u);
+    lvds_palette_define(LVDS_COL_WHITE_WARM, 0xffffu);
+    colour = lvds_palette_color(phase == 0u ? LVDS_COL_WHITE_WARM
+                                          : LVDS_COL_BLACK);
+    lvds_canvas_clear(colour);
+    lvds_canvas_present();
+    return true;
+}
+
+void panel_test_color_sweep_draw(void)
+{
+    static const uint16_t colours[16] = {
+        0x0000u, 0xf800u, 0x07e0u, 0x001fu,
+        0xffe0u, 0xf81fu, 0x07ffu, 0xffffu,
+        0x8000u, 0x0400u, 0x0010u, 0x8410u,
+        0xfc00u, 0x801fu, 0x87e0u, 0x041fu
+    };
+    static const char labels[16] = {
+        '0', '1', '2', '3', '4', '5', '6', '7',
+        '8', '9', 'A', 'B', 'C', 'D', 'E', 'F'
+    };
+    int w = lvds_canvas_width();
+    int h = lvds_canvas_height();
+    int top = 36;
+    int bottom = h - 36;
+    lvds_color_t black;
+    lvds_color_t white;
+
+    lvds_canvas_palette_reset();
+    lvds_palette_defaults();
+    for (int i = 0; i < 16; i++) {
+        lvds_palette_define((lvds_palette_color_id_t)i, colours[i]);
+    }
+    black = lvds_palette_color((lvds_palette_color_id_t)0);
+    white = lvds_palette_color((lvds_palette_color_id_t)7);
+
+    lvds_canvas_clear(black);
+    for (int i = 0; i < 16; i++) {
+        int x0 = i * w / 16;
+        int x1 = (i + 1) * w / 16;
+        char label[2] = {labels[i], '\0'};
+
+        lvds_canvas_fill_rect(x0, top, x1 - x0, bottom - top,
+                              lvds_palette_color(
+                                  (lvds_palette_color_id_t)i));
+        lvds_draw_text(x0 + (x1 - x0 - 6) / 2, h - 28,
+                       label, white, black, LVDS_FONT_SMALL);
+        lvds_draw_text(x0 + (x1 - x0 - 6) / 2, 12,
+                       label, white, black, LVDS_FONT_SMALL);
+    }
+    draw_border(w, h, white);
+    lvds_canvas_present();
 }
