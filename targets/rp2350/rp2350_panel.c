@@ -199,6 +199,52 @@ _Static_assert(LVDS_HSTX_PREFIX_WORDS + LVDS_HSTX_TAIL_WORDS ==
 #define LVDS_HSTX_CLOCK_DIV 2
 #endif
 
+/* A panel profile states its nominal pixel clock and the HSTX divider. Check
+   the one against the other before any buffers are laid out: a mismatch here
+   sends the wrong frame rate to glass while every pixel still looks valid. */
+#define LVDS_HSTX_CLOCK_SOURCE_KHZ \
+    (LVDS_TARGET_USE_HSTX_PLL ? LVDS_HSTX_PLL_KHZ : LVDS_HSTX_SYS_CLOCK_KHZ)
+#define LVDS_HSTX_BIT_CLOCK_KHZ \
+    (LVDS_HSTX_CLOCK_SOURCE_KHZ / LVDS_HSTX_CLOCK_DIV)
+#define LVDS_HSTX_PIXEL_CLOCK_HZ \
+    ((LVDS_HSTX_BIT_CLOCK_KHZ * 1000ull * 2ull) / 7ull)
+
+_Static_assert(LVDS_WIDTH == 800 && LVDS_HEIGHT == 600,
+               "PiRaster's RP2350 target is an 800x600 display path");
+_Static_assert(LVDS_H_TOTAL ==
+                   LVDS_WIDTH + LVDS_H_FRONT_PORCH +
+                       LVDS_H_SYNC_WIDTH + LVDS_H_BACK_PORCH,
+               "horizontal timing total must include blanking exactly once");
+_Static_assert(LVDS_V_TOTAL ==
+                   LVDS_PANEL_ACTIVE_HEIGHT + LVDS_V_FRONT_PORCH +
+                       LVDS_V_SYNC_WIDTH + LVDS_V_BACK_PORCH,
+               "vertical timing total must include blanking exactly once");
+_Static_assert((7 * LVDS_H_TOTAL) % 8 == 0,
+               "horizontal total must end on an HSTX word boundary");
+_Static_assert(LVDS_HSTX_LINE_TRANSFERS == 7 * LVDS_H_TOTAL / 8,
+               "HSTX line length must match the panel's horizontal total");
+_Static_assert(LVDS_HSTX_LINE_TRANSFERS <= 0x0fffu,
+               "one RAW command must carry a whole LVDS line");
+_Static_assert(LVDS_HSTX_PIXEL_CLOCK_HZ == LVDS_PIXEL_CLOCK_HZ,
+               "HSTX divider must produce the panel profile's pixel clock");
+_Static_assert(LVDS_LVDS_DATA_LANES == 3,
+               "the passive RP2350 adapter has three LVDS data lanes");
+_Static_assert(LVDS_LVDS_MAP_VESA_6BIT == 1,
+               "the HSTX encoder implements the VESA-style RGB666 mapping");
+_Static_assert(LVDS_HSYNC_ACTIVE_LOW && LVDS_VSYNC_ACTIVE_LOW &&
+                   LVDS_DE_ACTIVE_HIGH,
+               "the HSTX sync templates implement active-low HS/VS and "
+               "active-high DE");
+
+#if LVDS_TARGET_BPP == 4
+_Static_assert(LVDS_WIDTH * LVDS_HEIGHT * LVDS_TARGET_BPP == 240000u * 8u,
+               "the 4bpp logical framebuffer must remain 240,000 bytes");
+#endif
+_Static_assert(LVDS_FRAME_BYTES ==
+                   LVDS_WIDTH * LVDS_PANEL_ACTIVE_HEIGHT /
+                       LVDS_PIXELS_PER_BYTE,
+               "scanout framebuffer dimensions must match the panel profile");
+
 typedef struct {
     uint8_t data[LVDS_FRAME_BYTES];
 } lvds_hstx_fb_block_t;
@@ -322,7 +368,7 @@ static uint32_t lvds_colour_from_rgb565(uint16_t rgb565)
     uint8_t r6 = (uint8_t)((r5 << 1) | (r5 >> 4));
     uint8_t b6 = (uint8_t)((b5 << 1) | (b5 >> 4));
 
-    // LQ121S1LG44 single-channel LVDS:
+    // Single-channel, three-data-lane RGB666:
     // RXIN0 R0 R1 R2 R3 R4 R5 G0, RXIN1 G1..G5 B0 B1,
     // RXIN2 B2 B3 B4 B5 HS VS DE.
     return LVDS_HSTX_ACTIVE |
@@ -1235,6 +1281,11 @@ bool lvds_target_init(void)
     }
 #endif
     configure_lvds_clocks();
+#if LVDS_TARGET_USE_PSRAM
+    if (g_backbuffer_active && !lvds_psram_reinit_timing()) {
+        return false;
+    }
+#endif
     g_core1_ready = false;
     multicore_reset_core1();
 #if !LVDS_HEADLESS

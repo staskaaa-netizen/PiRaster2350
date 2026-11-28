@@ -49,6 +49,7 @@
 #define LVDS_HSTX_PLL_KHZ 280000
 #define LVDS_HSTX_CLOCK_DIV 2
 #define LVDS_TARGET_USE_HSTX_PLL 0
+#define LVDS_PIXEL_CLOCK_HZ 40000000u
 
 /* The HSTX serial lanes, in the order the pacer drives them: data pair 0..2
    and the clock pair. */
@@ -61,6 +62,13 @@
 #define LVDS_CLKP 18
 #define LVDS_CLKM 19
 
+/* The same three-data-lane VESA-style RGB666 packing is used for this panel. */
+#define LVDS_LVDS_DATA_LANES 3
+#define LVDS_LVDS_MAP_VESA_6BIT 1
+#define LVDS_HSYNC_ACTIVE_LOW 1
+#define LVDS_VSYNC_ACTIVE_LOW 1
+#define LVDS_DE_ACTIVE_HIGH 1
+
 /* Panel timing, in glass lines and pixels. The panel follows the active lines
    rather than counting from the sync - moving the back porch does not move the
    picture - so these are the values that were measured, not a preference. */
@@ -70,5 +78,9 @@
 #define LVDS_V_FRONT_PORCH 1
 #define LVDS_V_SYNC_WIDTH 4
 #define LVDS_V_BACK_PORCH 61
+#define LVDS_H_TOTAL 1056
+#define LVDS_V_TOTAL \
+    (LVDS_PANEL_ACTIVE_HEIGHT + LVDS_V_FRONT_PORCH + \
+     LVDS_V_SYNC_WIDTH + LVDS_V_BACK_PORCH)
 
 #endif /* LVDS_PANEL_SHARP_LQ121S1LG44_H */

@@ -16,6 +16,7 @@
 #include <stdio.h>
 
 #include "lvds_renderer.h"
+#include "panel_test.h"
 #include "rp2350_panel.h"
 #include "scene.h"
 
@@ -40,10 +41,29 @@
 #define LVDS_SAMPLE_1COLOR 0
 #endif
 
+#ifndef LVDS_STATIC_SRAM_MS
+#define LVDS_STATIC_SRAM_MS 0
+#endif
+
+#ifndef LVDS_SAMPLE_PANEL_TEST
+#define LVDS_SAMPLE_PANEL_TEST 0
+#endif
+
+#ifndef LVDS_BACKLIGHT_ON_PIN
+#define LVDS_BACKLIGHT_ON_PIN -1
+#endif
+
+#ifndef LVDS_BACKLIGHT_PWM_PIN
+#define LVDS_BACKLIGHT_PWM_PIN -1
+#endif
+
 #define FRAME_MS 20            /* the loop's own pace, ~50 frames a second */
 #define LOWRES_FRAME_MS 100    /* the 37 Hz blank window can absorb 10 fps */
 
 static uint32_t g_next_frame_ms;
+#if LVDS_STATIC_SRAM_MS > 0
+static uint32_t g_static_until_ms;
+#endif
 #if LVDS_HEADLESS_LOWRES
 static uint32_t g_next_lowres_ms;
 #endif
@@ -118,6 +138,12 @@ static void console_announce(void)
     } else {
         Serial.printf("lvds: draw buffer in %s",
                       rp2350_panel_backbuffer_in_psram() ? "psram" : "sram");
+#if LVDS_STATIC_SRAM_MS > 0
+    scene_draw(0u);
+    lvds_canvas_present();
+    g_static_until_ms = millis() + (uint32_t)LVDS_STATIC_SRAM_MS;
+#endif
+
 #if LVDS_HEADLESS_SAMPLE
 #if LVDS_HEADLESS_LOWRES
         Serial.print(", 200x120 four-colour full-screen, core1 idle");
@@ -133,6 +159,9 @@ static void console_announce(void)
 #endif
 #if LVDS_SAMPLE_1COLOR
         Serial.print(", native 800x600, green mono 1bpp");
+#endif
+#if LVDS_SAMPLE_PANEL_TEST
+        Serial.print(", panel diagnostic");
 #endif
         Serial.println();
     }
@@ -163,6 +192,15 @@ void setup(void)
 {
     Serial.begin(115200);
 
+#if LVDS_BACKLIGHT_ON_PIN >= 0
+    pinMode(LVDS_BACKLIGHT_ON_PIN, OUTPUT);
+    digitalWrite(LVDS_BACKLIGHT_ON_PIN, HIGH);
+#endif
+#if LVDS_BACKLIGHT_PWM_PIN >= 0
+    pinMode(LVDS_BACKLIGHT_PWM_PIN, OUTPUT);
+    digitalWrite(LVDS_BACKLIGHT_PWM_PIN, HIGH);
+#endif
+
     /* One call brings the target up: PSRAM, palette, clocks and either the
        core1 descriptor path or, under `LVDS_HEADLESS`, nothing until a baked
        frame is ready. */
@@ -177,6 +215,11 @@ void setup(void)
 #endif
 #if LVDS_SAMPLE_1COLOR
     scene_palette_green_mono();
+#endif
+
+#if LVDS_SAMPLE_PANEL_TEST
+    (void)panel_test_draw(0u);
+    return;
 #endif
 
 #if LVDS_HEADLESS_SAMPLE
@@ -223,6 +266,15 @@ void loop(void)
     if (!lvds_canvas_ready()) {
         return;
     }
+#if LVDS_SAMPLE_PANEL_TEST
+    (void)panel_test_draw(millis());
+    return;
+#endif
+#if LVDS_STATIC_SRAM_MS > 0
+    if ((int32_t)(millis() - g_static_until_ms) < 0) {
+        return;
+    }
+#endif
 #if LVDS_HEADLESS_SAMPLE
 #if LVDS_HEADLESS_LOWRES
     now = millis();

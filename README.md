@@ -163,8 +163,9 @@ samples walks four banks to show it.
 | what | this build |
 | --- | --- |
 | glass | Sharp LQ121S1LG44, 800x600, single-channel LVDS: three data pairs and one clock pair |
-| board | Waveshare RP2350-PiZero (`-D PICO_BOARD=\"waveshare_rp2350_pizero\"`) |
+| board | WeAct Studio RP2350B Core Board (`-D PICO_BOARD=\"weact_studio_rp2350b_core\"`) |
 | HSTX pairs | D0+ D0- D1+ D1- D2+ D2- CLK+ CLK- = GP12, GP13, GP14, GP15, GP16, GP17, GP18, GP19 |
+| PSRAM | 8 MiB on the WeAct module, chip select GPIO0 |
 | carrier | the PicoLVDS LVDS adapter, carried in [hardware/](hardware/README.md) |
 
 **There is no LVDS transmitter chip.** The RP2350's HSTX serialiser drives the
