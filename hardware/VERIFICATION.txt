@@ -1,0 +1,68 @@
+PiRaster2350 Plan C verification
+Date: 2026-12-01
+
+Architecture:
+RP2354B A4, direct RGB565 on GPIO20-39
+Optional native HSTX LVDS on GPIO12-19
+THC63LVDF84C and 100 ohm receiver terminations removed
+Dedicated AMS1117-3.3 U6 supplies the ESP-01 rail from +5 V
+
+Layer count: 2
+Board size: 150 x 90 mm
+Footprints: 139
+Matching schematic/PCB references: 139
+Components on back side: 0
+Copper tracks: 0
+Vias: 0
+Copper zones: 0
+
+Schematic ERC: 0 violations
+PCB physical/placement errors: 0
+PCB DRC warnings: 50
+Unconnected items: 382, expected because the PCB is deliberately unrouted
+Schematic connected pads: 506
+PCB connected pads: 506
+Connected-pad mismatches: 0
+Extra connected board pads: 0
+
+Direct RGB565:
+GPIO20-GPIO39 connect directly to J4; no series resistor networks are fitted
+Global RGB565/control permutation: 0 straight-line U1-to-J4 crossings
+GP20 PCLK, GP21-GP25 R3-R7, GP26-GP31 G2-G7
+GP32-GP36 B3-B7, GP37 HS, GP38 VS, GP39 DE
+Unused panel LSBs B0-B2, G0-G1 and R0-R2 are grounded
+R88 pulls J4 MODE (pin 8) high to 3.3 V for DE mode
+
+Optional native HSTX LVDS:
+GP12-GP19, RN6/RN7 are 4x330, J5 is 2x10 2.00 mm
+RN6, RN7 and J5 are DNP by default
+No transmitter-side 100 ohm termination
+Only one video backend may be enabled by firmware at a time
+
+Retained I/O:
+U7 SN74LVC541ADWR outputs: GPIO6-GPIO11
+J1 retains IDC16 video input mapping
+SW3-SW6 use GPIO43-GPIO46; J10 removed
+R89/R90 are 0402 0R straps for fixed L/R and U/D scan direction
+U5 MAX3232E, J2 IDC26 and J3 ESP-01 retained
+MAX3232 second channel: ESP_RTS/ESP_CTS to RS232 RTS/CTS
+RN1 removed
+USB, BOOTSEL, RESET and SWD retained
+J7 is USB-C USB 2.0 with R17/R18 5.1k CC sink pull-downs
+SW1-SW6 standardized on SW_SPST_TL3342
+SW2 drives RUN, the RP2350 active-low reset input
+
+Power:
+U8 AP3012KTR-G1, LCSC C102618, Extended
+U10 AP3032KTR-G1, LCSC C264086, Extended
+AVDD: fixed Waveshare 33k / 4.7k feedback divider
+VCOM: unbuffered 15k / 10k trimmer / 6.8k Waveshare-style divider
+R57=1.1R 182mA, R58=1.2R 167mA, R59=1.4R 143mA,
+R60=0.68R 294mA; exactly one fitted
+TP1-TP8 provide labelled AVDD, VGH, VGL, VCOM, DVDD, +5V, VLED+ and LED_FB
+
+Panel compatibility:
+EJ080NA-05B RGB50 mapping is verified and supported.
+ER-TFT101-2 is an LVDS panel, not an RGB50 panel, and is not compatible with J4.
+No exact BuyDisplay 10.1-inch RGB50 model/datasheet is available; compatibility
+remains unverified.

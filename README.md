@@ -2,10 +2,12 @@
 
 **PiRaster** is the RP2350/LVDS pixel backend that was written inside uCNC, on
 its own: panel timing and scanout, a 4bpp indexed framebuffer, a sixteen-colour
-palette, and the drawing primitives every screen is built from. It drives one
-panel - a **Sharp LQ121S1LG44**, 800x600, single-channel LVDS, mounted turned a
-quarter - and it has been on that panel and no other. The repository is
-`PiRaster2350`, after the chip it drives.
+palette, and the drawing primitives every screen is built from. The main
+hardware plan is the **Plan C motherboard** for an **EJ080NA-05B**, 800x600
+50-pin RGB panel driven directly as RGB565, with optional native HSTX LVDS
+output. Earlier Sharp and XHL panel profiles remain as firmware
+configurations and bench history. The repository is `PiRaster2350`, after the
+chip it drives.
 
 It **began as a fork of [PicoLVDS](https://github.com/ceteras/PicoLVDS)**, and
 then turned into something much different: what survives from that project is a
@@ -51,8 +53,9 @@ PiRaster is not a modern display path. Read the limits before you start:
 * **Sixteen colours.** The frame uses 4 bits for each pixel. There is no
   blending, no alpha, no anti-aliasing and no image scaling.
 * **No video and no photographs.** The path has no decoder and no scaler.
-* **One panel and one board.** The geometry, the timing and the clocks are
-  compiled in for a Sharp LQ121S1LG44 on an RP2350.
+* **One motherboard platform.** Panel geometry and timing are compiled per
+  profile; Plan C is qualified only for the documented EJ080NA-05B RGB50 path
+  until another panel is electrically verified.
 * **No compositor.** There are no layers and no rotation of arbitrary content.
 
 For a modern panel, use its own DSI, eDP or HDMI path.
@@ -145,8 +148,8 @@ The documents behind it:
   retired workarounds, and the faults and measurements behind them;
 * [LIMITS.md](LIMITS.md) - the hardware limits a consumer has to know before
   using it somewhere new, and what still needs the bench.
-* [hardware/](hardware/README.md) - the adapter: its schematic, the KiCad
-  project, the fabrication files, and the eight HSTX pins this build drives.
+* [hardware/](hardware/README.md) - the main Plan C motherboard: schematic,
+  unrouted two-layer PCB, GPIO/video maps, power design and fabrication data.
 
 The panel is drawn **upright by default**. A glass bolted turned a quarter -
 the machine's own mounting - is one build flag (`-DLVDS_PANEL_TURN=90`, see
@@ -162,25 +165,27 @@ samples walks four banks to show it.
 
 | what | this build |
 | --- | --- |
-| glass | Sharp LQ121S1LG44, 800x600, single-channel LVDS: three data pairs and one clock pair |
-| board | WeAct Studio RP2350B Core Board (`-D PICO_BOARD=\"weact_studio_rp2350b_core\"`) |
-| HSTX pairs | D0+ D0- D1+ D1- D2+ D2- CLK+ CLK- = GP12, GP13, GP14, GP15, GP16, GP17, GP18, GP19 |
+| glass | EJ080NA-05B, 50-pin RGB, driven directly as RGB565 |
+| board | Plan C motherboard with a WeAct Studio RP2350B Core Board |
+| direct RGB | GP20-GP39: clock, RGB565, HSYNC, VSYNC and DE |
+| optional LVDS | HSTX on GP12-GP19 through the onboard 2x10 connector |
 | PSRAM | 8 MiB on the WeAct module, chip select GPIO0 |
-| carrier | the PicoLVDS LVDS adapter, carried in [hardware/](hardware/README.md) |
+| motherboard | [hardware/](hardware/README.md), main hardware plan |
 
-The optional XHL101P50 1024x600 profile uses the same HSTX pinout and a
-76,800-byte 1 bpp SRAM framebuffer. Its timings are provisional until the actual
-50-pin panel is measured; see [docs/xhl101p50.md](docs/xhl101p50.md).
+The older Sharp/XHL panel profiles remain firmware configurations, but the
+retired PicoLVDS adapter is no longer the project hardware. The Plan C
+motherboard carries the panel power, backlight, PLC I/O, encoder interfaces,
+RS232/ESP-01 subsystem and both video backends.
 
-**There is no LVDS transmitter chip.** The RP2350's HSTX serialiser drives the
-panel's four LVDS pairs from those eight pins, in the seven-phase packing that
-the pacer LUT produces. That is the idea PiRaster took from PicoLVDS, and it is
-the reason this display path is a header of numbers plus one target.
+The primary panel path uses the RP2354B GPIO bank directly. The optional native
+HSTX path has no LVDS transmitter chip: the RP2350 serialiser drives the four
+LVDS pairs in the seven-phase packing used by the established uCNC hardware.
+Only one video backend is populated or active at a time.
 
-The design of the adapter - schematic, KiCad project and fabrication package -
-lives in [hardware/](hardware/README.md), where the project this one came from
-keeps it. The eight pins are stated for the firmware in
-`panels/sharp_lq121s1lg44.h`, which is the only place the code reads them.
+The Plan C schematic, PCB, generator, local libraries and engineering audit live
+in [hardware/](hardware/README.md). GPIO and lane ordering are documented in
+[hardware/VIDEO_MAPPING.md](hardware/VIDEO_MAPPING.md) and
+[hardware/GPIO_ALLOCATION.md](hardware/GPIO_ALLOCATION.md).
 
 ## Build and run
 

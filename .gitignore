@@ -9,3 +9,12 @@ samples/host_snapshot/host_snapshot.exe
 frame.bmp
 snapshot.bmp
 *.o
+
+# Python
+__pycache__/
+*.py[cod]
+
+# KiCad local state
+.history/
+*-backups/
+fp-info-cache

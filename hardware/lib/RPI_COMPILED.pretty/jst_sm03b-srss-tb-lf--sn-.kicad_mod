@@ -1,0 +1,277 @@
+(footprint "jst_sm03b-srss-tb-lf--sn-"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "J8"
+		(at -1.65 -5.05 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "a034128b-c9fc-4f70-8dde-179fa044e664")
+		(effects
+			(font
+				(size 0.8 0.5)
+				(thickness 0.125)
+			)
+			(justify right)
+		)
+	)
+	(property "Value" "SWD"
+		(at 0 1.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "45e86505-fe6a-4d47-b107-a20e10be83a6")
+		(effects
+			(font
+				(size 0.8 0.5)
+				(thickness 0.01)
+			)
+		)
+	)
+	(property "Datasheet" "file:///C:\\rpi-pdb\\parts\\Connectors\\Rectangular\\JST_SM03B-SRSS-TB-LF--SN-\\datasheets"
+		(at 0 0.7 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "876e77ce-6f0e-4645-a286-4e32fe7655b5")
+		(effects
+			(font
+				(size 0.8 0.5)
+				(thickness 0.01)
+			)
+		)
+	)
+	(property "Description" "Header, JST-SH, 01x03W, Pitch=1mm, SMD, Right Angle"
+		(at 0 0.7 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "93c5e2a5-fc38-4953-822d-0006af5bd37a")
+		(effects
+			(font
+				(size 0.8 0.5)
+				(thickness 0.01)
+			)
+		)
+	)
+	(property "part_uid" "RP-01EKJ1-8V9SV1"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "af6f24c0-8cfa-40f1-9b52-4e5380fa79d2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "status" "OK"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "aeabf883-ec53-468f-8eb6-2393577770ae")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "manufacturer" "JST"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3babed1a-a7db-44f4-98df-a8aab8c43fdd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "manufacturer_pn" "SM03B-SRSS-TB(LF)(SN)"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6f9e2628-03e6-4bfe-bfe8-42235de1eb62")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "packaging" "380mm dia. tape & reel"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8d8caf0d-a819-4939-bf19-64463dd8009f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "packaging_qty" "3000"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "283b7edb-3e57-4b5a-93f4-0ab965bd9aa1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "lcsc_pn" "C160403"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e8c5b2f6-431a-448a-9271-6a369f3105a3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "size" "5x4.95x2.95mm"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "46b965eb-1dbe-49ff-b2c6-6271f0bf0e80")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "z_height_max" "3.25mm"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f4c26907-6024-4093-a03e-fc67a59b0e50")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "z_height_nom" "2.95mm"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7af2b02f-b0de-4537-b227-f5167927c0cd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property ki_fp_filters "RPI_COMPILED:jst_sm03b-srss-tb-lf--sn-")
+	(sheetname "/")
+	(sheetfile "RPI-RP2350B-MINIMAL_R4-S1.kicad_sch")
+	(solder_paste_margin_ratio 0)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_poly
+		(pts
+			(xy 2.5 0) (xy -2.5 0) (xy -2.5 -4.25) (xy -1.1 -4.25) (xy -1.1 -4.95) (xy -0.9 -4.95) (xy -0.9 -4.25)
+			(xy -0.1 -4.25) (xy -0.1 -4.95) (xy 0.1 -4.95) (xy 0.1 -4.25) (xy 0.9 -4.25) (xy 0.9 -4.95) (xy 1.1 -4.95)
+			(xy 1.1 -4.25) (xy 2.5 -4.25)
+		)
+		(stroke
+			(width 0.01)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "9765ff60-8fea-4bb5-b3ca-9c4c6dab0fdb")
+	)
+	(fp_poly
+		(pts
+			(xy 2.5 0) (xy -2.5 0) (xy -2.5 -4.25) (xy -1.1 -4.25) (xy -1.1 -4.95) (xy -0.9 -4.95) (xy -0.9 -4.25)
+			(xy -0.1 -4.25) (xy -0.1 -4.95) (xy 0.1 -4.95) (xy 0.1 -4.25) (xy 0.9 -4.25) (xy 0.9 -4.95) (xy 1.1 -4.95)
+			(xy 1.1 -4.25) (xy 2.5 -4.25)
+		)
+		(stroke
+			(width 0.01)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "9a3f7655-d1c2-450b-b9e8-1631308b9013")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 -2.6 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "81c15c47-1056-48b4-b0e0-b9f01900f90d")
+		(effects
+			(font
+				(size 0.8 0.5)
+				(thickness 0.01)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -1 -4.575 180)
+		(size 0.6 1.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "e6fe3703-4d8d-4de9-9cb2-81572e2cc66b")
+	)
+	(pad "2" smd rect
+		(at 0 -4.575 180)
+		(size 0.6 1.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "8d453d2b-f40b-4b64-9353-374b116c2e47")
+	)
+	(pad "3" smd rect
+		(at 1 -4.575 180)
+		(size 0.6 1.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "9fda7eb9-c11f-4394-86cb-cce83a5ad391")
+	)
+	(pad "4" smd rect
+		(at -2.3 -0.7 180)
+		(size 1.2 1.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "9badf00b-e872-4f79-a685-0e97c70adc0e")
+	)
+	(pad "5" smd rect
+		(at 2.3 -0.7 180)
+		(size 1.2 1.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "ea252936-1881-4e56-8e24-6b0b1af9fa29")
+	)
+	(embedded_fonts no)
+	(model "kicad-embed://jst_sm03b-srss-tb-lf--sn-.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

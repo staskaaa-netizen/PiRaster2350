@@ -1,0 +1,90 @@
+# Plan C Connector Pinouts
+
+## J1 - original Siemens-style IDC16 video input
+
+| Pin | Signal | Pin | Signal |
+| ---: | --- | ---: | --- |
+| 1 | +15 V reserved | 2 | +15 V reserved |
+| 3 | +5 V input | 4 | +5 V input |
+| 5 | GND | 6 | VIDEO0 |
+| 7 | GND | 8 | VIDEO1 |
+| 9 | GND | 10 | VIDEO2 |
+| 11 | GND | 12 | VIDEO3 |
+| 13 | GND | 14 | VIDEO_HS |
+| 15 | GND | 16 | VIDEO_VS |
+
+U7 buffers these six signals into GPIO1-GPIO6.
+
+## J2 - IDC26 / RS232
+
+| J2 pin | Signal |
+| ---: | --- |
+| 2 | RS232_TXD |
+| 3 | RS232_RXD |
+| 4 | RS232_RTS |
+| 5 | RS232_CTS |
+| 7 | GND |
+
+The second MAX3232 channel carries RTS/CTS. Other pins are unused. Confirm the
+DB25 ribbon mapping before fabrication.
+
+## J3 - ESP-01 / ESP-01S
+
+| Pin | Signal |
+| ---: | --- |
+| 1 | ESP_VCC |
+| 2 | GND |
+| 3 | ESP_CTS |
+| 4 | ESP_RTS / boot jumper |
+| 5 | ESP_RXD |
+| 6 | ESP_TXD |
+| 7 | ESP_CHPD pull-up |
+| 8 | ESP_RST pull-up |
+
+## J4 - RGB50 TFT panel
+
+J4 is the 50-pin FPC connector `FPC-05FB-50PH20`, JLCPCB C2856838.
+
+| Pin | Signal | Pin | Signal |
+| ---: | --- | ---: | --- |
+| 1-2 | LED+ | 3-4 | LED- |
+| 5 | GND | 6 | VCOM |
+| 7 | DVDD 3.3 V | 8 | MODE, 10k pull-up to 3.3 V |
+| 9 | DE | 10 | VSYNC |
+| 11 | HSYNC | 12-16 | B7-B3 |
+| 17-19 | GND, B2-B0 unused | 20-25 | G7-G2 |
+| 26-27 | G1-G0 unused | 28-32 | R7-R3 |
+| 33-35 | R2-R0 unused | 36 | GND |
+| 37 | PCLK | 38 | GND |
+| 39 | L/R | 40 | U/D |
+| 41 | VGH | 42 | VGL |
+| 43 | AVDD | 44 | RESET |
+| 45 | NC | 46 | VCOM |
+| 47 | DITHB = 3.3 V | 48 | GND |
+| 49-50 | NC |  |  |
+
+This connector is verified for EJ080NA-05B and is not compatible with the
+available ER-TFT101-2 LVDS module.
+
+R88 pulls MODE high, selecting DE timing mode as in the Waveshare reference.
+
+## J5 - optional native HSTX LVDS
+
+| Pin | Net | Pin | Net |
+| ---: | --- | ---: | --- |
+| 1 | +3.3 V | 2 | +3.3 V |
+| 3 | +3.3 V | 4 | GND |
+| 5 | GND | 6 | GND |
+| 7 | D0_N | 8 | D0_P |
+| 9 | D1_N | 10 | D1_P |
+| 11 | D2_N | 12 | D2_P |
+| 13 | GND | 14 | GND |
+| 15 | CLK_N | 16 | CLK_P |
+| 17-20 | NC |  |  |
+
+J5 is a 2x10, 2 mm-pitch vertical header and is DNP by default.
+
+## J7 - USB-C programming and power
+
+USB 2.0 D+/D-, VBUS and ground are connected. CC1 and CC2 each have an
+independent 5.1 kohm sink pull-down (R17/R18). SBU pins remain unconnected.
