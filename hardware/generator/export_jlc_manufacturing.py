@@ -15,12 +15,17 @@ BOARD_PATH = PROJECT / "PiRaster2350.kicad_pcb"
 BOM_PATH = PROJECT / "BOM-stage1.csv"
 OUTPUT_DIR = PROJECT / "manufacturing"
 
-MANUAL_REFS = {"U1"} | {f"TP{index}" for index in range(1, 9)} | {
+MANUAL_REFS = {f"TP{index}" for index in range(1, 9)} | {
     f"JP{index}" for index in range(6, 9)
 }
+EXCLUDED_REFS = {"J7"}
 
 SPECIAL_LCSC = {
+    "U1": "C39843328",
+    "U5": "C521169",
+    "C18": "C883598",
     "C30": "C883598",
+    "C31": "C883598",
     "C49": "C883598",
     "D1": "C8678",
     "D3": "C113974",
@@ -35,10 +40,11 @@ SPECIAL_LCSC = {
     "F1": "C70085",
     "J4": "C2856838",
     "J6": "C485339",
-    "J7": "C3020560",
     "L1": "C5120855",
     "L3": "C113081",
     "L6": "C1882517",
+    "RN6": "C12018",
+    "RN7": "C12018",
     "SW1": "C720477",
     "SW2": "C720477",
     "U2": "C26537",
@@ -51,8 +57,12 @@ SPECIAL_LCSC = {
 }
 
 ASSEMBLY_VALUE_OVERRIDES = {
+    "C18": "100u",
     "C30": "100u",
+    "C31": "100u",
     "C49": "100u",
+    "SW1": "TS-1088-AR02016",
+    "SW2": "TS-1088-AR02016",
 }
 
 RESISTOR_LCSC = {
@@ -66,6 +76,8 @@ RESISTOR_LCSC = {
     "4.7k": "C25900",
     "27": "C25100",
     "36k": "C43676",
+    "33k": "C25779",
+    "3.3k": "C25890",
     "1.1": "C17376",
 }
 
@@ -135,6 +147,7 @@ def main() -> None:
     smt_refs = set()
     manual_rows = []
     dnp_rows = []
+    excluded_refs = []
     mixed_refs = []
     missing_models = []
     outside_refs = []
@@ -152,6 +165,10 @@ def main() -> None:
         value = footprint.GetValue()
         assembly_value = ASSEMBLY_VALUE_OVERRIDES.get(ref, value)
         lcsc = choose_lcsc(ref, assembly_value, bom.get("LCSC", ""))
+
+        if ref in EXCLUDED_REFS:
+            excluded_refs.append(ref)
+            continue
 
         x = (footprint.GetPosition().x / 1e6) - left
         y = bottom - (footprint.GetPosition().y / 1e6)
@@ -262,6 +279,7 @@ def main() -> None:
         "bom_groups": len(bom_output),
         "dnp_references": len(dnp_rows),
         "manual_references": len(manual_rows),
+        "excluded_references": excluded_refs,
         "mixed_smt_through_hole_references": mixed_refs,
         "missing_lcsc_groups": len(missing_groups),
         "missing_lcsc_refs": [row["Designator"] for row in missing_groups],

@@ -93,13 +93,22 @@ JST `SM02B-BHSS-1-TB(LF)(SN)`, 2-pin 3.5 mm right-angle SMD, LCSC C485339.
 
 | Pin | Signal |
 | ---: | --- |
-| 1 | LED+ (`LCD_LED_P`) |
-| 2 | LED- current feedback (`LED_FB`) |
+| 1 | LED- current feedback (`LED_FB`) |
+| 2 | LED+ (`LCD_LED_P`) |
 
 J6 and J4's integral-LED pins share the same nets. Connect only one LED load.
 
-## J7 - USB-C programming and power
+## J7 - USB-A programming edge
 
-USB 2.0 D+/D−, VBUS and ground are connected. CC1 and CC2 each have an
-independent 5.1 kΩ sink pull-down (R17/R18). SBU pins remain unconnected.
+Four exposed PCB edge contacts provide firmware programming only:
+
+| Contact | Signal |
+| ---: | --- |
+| A4 (pad 1) | +5 V / VBUS |
+| A7 (pad 2) | USB D− |
+| A6 (pad 3) | USB D+ |
+| A1 (pad 4) | GND |
+
+The connector requires 2.0 mm board thickness and ENIG finish. It is excluded
+from BOM and placement files.
 

@@ -11463,6 +11463,24 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "RP2354B"
+			(at 95.25 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C39843328"
+			(at 95.25 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "10"
 			(uuid "a2cab95a-6412-455b-814c-a6430f96d153")
 		)
@@ -11716,7 +11734,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Regulator_Linear:NCP1117-3.3_SOT223")
+		(lib_id "Regulator_Linear:AMS1117-3.3")
 		(at 425.45 679.45 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -11734,7 +11752,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "NCP1117ST33T3G"
+		(property "Value" "AMS1117-3.3"
 			(at 425.45 682.625 0.0000)
 			(effects
 				(font
@@ -11752,7 +11770,25 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "1 A, 5 V to 3.3 V linear regulator retained from reference"
+		(property "Description" "1 A, 5 V to 3.3 V Basic AMS1117 linear regulator"
+			(at 425.45 679.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "AMS1117-3.3"
+			(at 425.45 679.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C6186"
 			(at 425.45 679.45 0)
 			(effects
 				(font
@@ -11877,7 +11913,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "USB-C programming and power"
+		(property "Value" "USB-A programming edge"
 			(at 229.87 59.055 0.0000)
 			(effects
 				(font
@@ -11886,7 +11922,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal"
+		(property "Footprint" "PiRaster:USB_A_PCB_Edge_receptacle"
 			(at 233.68 39.37 0.0000)
 			(effects
 				(font
@@ -13299,7 +13335,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "220u"
 			(at 111.125 356.87 0.0000)
 			(effects
 				(font
@@ -13308,7 +13344,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 111.4552 355.6 0.0000)
 			(effects
 				(font
@@ -13848,7 +13884,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "27"
+		(property "Value" "33"
 			(at 260.35 54.61 90)
 			(effects
 				(font
@@ -13909,7 +13945,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "27"
+		(property "Value" "33"
 			(at 260.35 90.17 90)
 			(effects
 				(font
@@ -14898,200 +14934,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Pack04")
-		(at 500.38 330.2 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced no)
-		(uuid "71d5fb0f-d4c9-4790-8e96-23ec19bb5bcd")
-		(property "Reference" "RN6"
-			(at 492.76 330.2 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "4x330"
-			(at 505.46 330.2 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_Array_Convex_4x0603"
-			(at 507.365 330.2 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "HSTX D2 and clock series network"
-			(at 500.38 330.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN" "YC164-FR-07330RL"
-			(at 502.92 335.2799 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "LCSC" "C728888"
-			(at 502.92 335.2799 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "ec9b0bfc-fbd0-41f3-b1b5-1bd6397598c1")
-		)
-		(pin "2"
-			(uuid "d110c0dd-1407-4c04-81ec-67a9efef2e84")
-		)
-		(pin "3"
-			(uuid "6fb6ad65-1607-498b-8bd1-7a2f64aee2aa")
-		)
-		(pin "4"
-			(uuid "8d7a705f-696e-46e4-b116-293238bb8b3a")
-		)
-		(pin "5"
-			(uuid "b54b604d-8b22-4c6f-8865-b699dec147b5")
-		)
-		(pin "6"
-			(uuid "fb691db3-c03b-4062-93c9-ea8e393600d0")
-		)
-		(pin "7"
-			(uuid "2e623b53-e9b0-4d61-81d6-85eb608cf307")
-		)
-		(pin "8"
-			(uuid "b1588fcf-6a7b-4b4b-adef-39090adf5f31")
-		)
-		(instances
-			(project "PiRaster2350 Plan C"
-				(path "/6689d006-5644-47c1-9813-429c12303aa0"
-					(reference "RN6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Pack04")
-		(at 560.07 330.2 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced no)
-		(uuid "9d4cfa83-713f-4592-af5e-d6eda4edd636")
-		(property "Reference" "RN7"
-			(at 552.45 330.2 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "4x330"
-			(at 565.15 330.2 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_Array_Convex_4x0603"
-			(at 567.055 330.2 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "HSTX D0 and D1 series network"
-			(at 560.07 330.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN" "YC164-FR-07330RL"
-			(at 562.61 335.2799 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "LCSC" "C728888"
-			(at 562.61 335.2799 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "1"
-			(uuid "d4aca30f-c965-491a-9da3-74d138375cca")
-		)
-		(pin "2"
-			(uuid "47ea3f67-4e86-4d4c-aa30-c33e7c8c82a3")
-		)
-		(pin "3"
-			(uuid "b5d5a386-284d-49ed-a473-7699326e9d6f")
-		)
-		(pin "4"
-			(uuid "16ed8921-d9d3-4157-94b2-19bc37193b1d")
-		)
-		(pin "5"
-			(uuid "5b9fb81d-8804-48b4-8d84-33e51dd2832a")
-		)
-		(pin "6"
-			(uuid "f071b3e5-90b6-4600-8afc-2ea555eb636e")
-		)
-		(pin "7"
-			(uuid "7e1f57e8-40e5-4750-8b17-008d2493f17b")
-		)
-		(pin "8"
-			(uuid "0702b7c6-6f74-4b72-a9d4-64dd0091bdd5")
-		)
-		(instances
-			(project "PiRaster2350 Plan C"
-				(path "/6689d006-5644-47c1-9813-429c12303aa0"
-					(reference "RN7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector_Generic:Conn_02x10_Odd_Even")
 		(at 650.24 350.52 0)
 		(unit 1)
@@ -16008,7 +15850,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "MAX3232ESE"
+		(property "Value" "XL3232"
 			(at 257.81 586.74 0.0000)
 			(effects
 				(font
@@ -16035,8 +15877,17 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "MAX3232ESE+"
+		(property "MPN" "XL3232"
 			(at 262.89 565.1499 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "LCSC" "C521169"
+			(at 262.89 567.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16943,7 +16794,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "220u"
 			(at 450.215 737.87 0.0000)
 			(effects
 				(font
@@ -16952,7 +16803,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 450.5452 736.6 0.0000)
 			(effects
 				(font
@@ -17415,7 +17266,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "36k"
+		(property "Value" "33k"
 			(at 1040.13 420.37 90)
 			(effects
 				(font
@@ -17476,7 +17327,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7k"
+		(property "Value" "3.3k"
 			(at 1068.07 420.37 90)
 			(effects
 				(font
@@ -17513,6 +17364,68 @@
 			(project "PiRaster2350 Plan C"
 				(path "/6689d006-5644-47c1-9813-429c12303aa0"
 					(reference "R86")
+					(unit 1)
+				)
+			)
+		)
+	)
+
+	(symbol
+		(lib_id "Device:R")
+		(at 1068.07 427.99 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "5a8c6f1e-8f15-4de8-8f2a-9e99f87b2a10")
+		(property "Reference" "R98"
+			(at 1070.102 427.99 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1k"
+			(at 1068.07 427.99 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 1066.292 427.99 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "TFT AVDD feedback lower-leg series resistor"
+			(at 1068.07 427.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "8d8d1422-0ea1-57e3-bc18-def9e29f845a")
+		)
+		(pin "2"
+			(uuid "b1a5a073-0bb7-511c-a7d4-098035ec7f8c")
+		)
+		(instances
+			(project "PiRaster2350 Plan C"
+				(path "/6689d006-5644-47c1-9813-429c12303aa0"
+					(reference "R98")
 					(unit 1)
 				)
 			)
@@ -19969,128 +19882,6 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 500.38 759.46 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced no)
-		(uuid "a3fd0571-5fb2-4b2b-b26a-fa1052f9f22e")
-		(property "Reference" "R57"
-			(at 502.412 759.46 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1.1"
-			(at 500.38 759.46 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 498.602 759.46 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "LED current setting, 182 mA default"
-			(at 500.38 759.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "c2545ad3-668e-499a-8d8d-32fe9b093cba")
-		)
-		(pin "2"
-			(uuid "7bd9f793-7475-4774-afcd-92ec0fd396f6")
-		)
-		(instances
-			(project "PiRaster2350 Plan C"
-				(path "/6689d006-5644-47c1-9813-429c12303aa0"
-					(reference "R57")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 529.59 759.46 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced no)
-		(uuid "b6a88af3-99f5-4872-9f8e-d8a21f759b3c")
-		(property "Reference" "R58"
-			(at 531.622 759.46 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1.2"
-			(at 529.59 759.46 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 527.812 759.46 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "LED current setting, 167 mA; alternative"
-			(at 529.59 759.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "eb6fd7d9-8a91-49f2-ab37-6d12757b6583")
-		)
-		(pin "2"
-			(uuid "910bdf4e-d280-4b0c-9524-d7183932eee8")
-		)
-		(instances
-			(project "PiRaster2350 Plan C"
-				(path "/6689d006-5644-47c1-9813-429c12303aa0"
-					(reference "R58")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
 		(at 560.07 759.46 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -20651,128 +20442,6 @@
 			(project "PiRaster2350 Plan C"
 				(path "/6689d006-5644-47c1-9813-429c12303aa0"
 					(reference "C50")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 330.2 80.01 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced no)
-		(uuid "14cd83c0-f6c8-4d5f-8f22-72d4558b0c17")
-		(property "Reference" "R17"
-			(at 332.232 80.01 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "5.1k"
-			(at 330.2 80.01 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 328.422 80.01 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "USB-C CC1 5.1 kohm sink pull-down"
-			(at 330.2 80.01 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "e5a38586-4b42-48dd-9718-c28d36b84099")
-		)
-		(pin "2"
-			(uuid "cc415373-5009-41a9-a1ce-7f434cc5fa6c")
-		)
-		(instances
-			(project "PiRaster2350 Plan C"
-				(path "/6689d006-5644-47c1-9813-429c12303aa0"
-					(reference "R17")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 359.41 80.01 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced no)
-		(uuid "b218d394-3f30-4486-8c57-3ba76d65c60d")
-		(property "Reference" "R18"
-			(at 361.442 80.01 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "5.1k"
-			(at 359.41 80.01 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 357.632 80.01 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "USB-C CC2 5.1 kohm sink pull-down"
-			(at 359.41 80.01 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "d24fa4c2-9d47-4717-af27-8e8d92287d20")
-		)
-		(pin "2"
-			(uuid "d1f419e6-abd7-4251-bcb7-e92e5c3b2418")
-		)
-		(instances
-			(project "PiRaster2350 Plan C"
-				(path "/6689d006-5644-47c1-9813-429c12303aa0"
-					(reference "R18")
 					(unit 1)
 				)
 			)
@@ -22928,7 +22597,7 @@
 		)
 		(uuid "d969169a-bd05-4603-ad9b-522824587d01")
 	)
-	(label "GND"
+	(label "LCD_AVDD_FB_LO"
 		(at 1068.07 424.18 0)
 		(effects
 			(font
@@ -22936,7 +22605,17 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "620ae32a-2968-4eea-8335-938f05da8364")
+		(uuid "188e199d-5ada-5065-97e7-f4e84701d890")
+	)
+	(label "GND"
+		(at 1068.07 431.80 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8cb63b3e-1db7-5716-a8f9-5f5bfb027f26")
 	)
 	(label "GND"
 		(at 1096.01 424.18 0)
@@ -23129,26 +22808,6 @@
 		(uuid "7bf5eac8-76bf-4d2c-8233-ec36c7d55c1f")
 	)
 	(label "GND"
-		(at 500.38 763.27 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "b76ca3a8-507a-4e73-ae84-ea9f8eee6d11")
-	)
-	(label "GND"
-		(at 529.59 763.27 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "cac0a638-2309-45b9-bb27-88605eb740c2")
-	)
-	(label "GND"
 		(at 650.24 763.27 0)
 		(effects
 			(font
@@ -23187,26 +22846,6 @@
 			(justify left bottom)
 		)
 		(uuid "37a5c886-8013-4c90-8b96-3665be158221")
-	)
-	(label "GND"
-		(at 330.2 83.82 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "d68d807e-28f0-424e-adf9-8ef01b8d761f")
-	)
-	(label "GND"
-		(at 359.41 83.82 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "0726cfb9-9aee-4b55-a6dc-960012876561")
 	)
 	(label "GND"
 		(at 1099.82 149.86 0)
@@ -23298,16 +22937,6 @@
 		)
 		(uuid "f59a2a05-90b4-453c-9201-5fa58e79503a")
 	)
-	(label "GPIO12"
-		(at 562.61 335.28 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "d64e1c69-94d3-4ffb-b8b7-091beddfa1b2")
-	)
 	(label "GPIO13"
 		(at 120.65 119.38 0)
 		(effects
@@ -23317,16 +22946,6 @@
 			(justify left bottom)
 		)
 		(uuid "33631b6a-e737-40c6-a266-5e9a57ff1195")
-	)
-	(label "GPIO13"
-		(at 560.07 335.28 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f22c7be3-6a07-442f-adef-d78931b0ce8f")
 	)
 	(label "GPIO14"
 		(at 120.65 121.92 0)
@@ -23338,16 +22957,6 @@
 		)
 		(uuid "7ea85fd7-c4f3-4e5b-aae6-61aae9edc46c")
 	)
-	(label "GPIO14"
-		(at 557.53 335.28 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "faa59229-1950-4631-a964-1180219d041c")
-	)
 	(label "GPIO15"
 		(at 120.65 124.46 0)
 		(effects
@@ -23357,16 +22966,6 @@
 			(justify left bottom)
 		)
 		(uuid "07547434-7264-4292-9757-05b98860d64d")
-	)
-	(label "GPIO15"
-		(at 554.99 335.28 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "80bf9992-3f98-4240-a891-81c81c0ed0c2")
 	)
 	(label "GPIO16"
 		(at 120.65 127 0)
@@ -23378,16 +22977,6 @@
 		)
 		(uuid "c2156d1f-1ec8-4017-a2ae-378dbdf9c078")
 	)
-	(label "GPIO16"
-		(at 502.92 335.28 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "89a800e6-a91b-4a00-955e-cbc6a13b8ac0")
-	)
 	(label "GPIO17"
 		(at 120.65 129.54 0)
 		(effects
@@ -23397,16 +22986,6 @@
 			(justify left bottom)
 		)
 		(uuid "7f94bf37-7443-49eb-b14a-c66b79bb0275")
-	)
-	(label "GPIO17"
-		(at 500.38 335.28 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "179ba822-2436-4d8c-97cb-9b6be0ea0954")
 	)
 	(label "GPIO18"
 		(at 120.65 132.08 0)
@@ -23418,16 +22997,6 @@
 		)
 		(uuid "1f2307a5-e642-4156-916a-2a36997020db")
 	)
-	(label "GPIO18"
-		(at 497.84 335.28 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "9163a455-a743-444b-b194-ba1826ab94f6")
-	)
 	(label "GPIO19"
 		(at 120.65 134.62 0)
 		(effects
@@ -23437,16 +23006,6 @@
 			(justify left bottom)
 		)
 		(uuid "8bc5a952-2d5b-4e4c-84b9-eacdee7c2fb6")
-	)
-	(label "GPIO19"
-		(at 495.3 335.28 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "b6971ee1-5a2a-461b-a858-2117b1d94f81")
 	)
 	(label "GPIO2"
 		(at 120.65 91.44 0)
@@ -23689,16 +23248,6 @@
 		(uuid "8e5769a2-40b9-46f4-840f-d7581f3afde6")
 	)
 	(label "HSTX_CLK_N"
-		(at 497.84 325.12 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "287b42e4-3509-4a23-9515-ce3622eeb11f")
-	)
-	(label "HSTX_CLK_N"
 		(at 645.16 358.14 0)
 		(effects
 			(font
@@ -23707,16 +23256,6 @@
 			(justify left bottom)
 		)
 		(uuid "ee0a232a-7b02-4ee2-b98f-ae5be6919872")
-	)
-	(label "HSTX_CLK_P"
-		(at 495.3 325.12 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "5fc3edcf-c686-4392-acf5-aee8aec03817")
 	)
 	(label "HSTX_CLK_P"
 		(at 657.86 358.14 0)
@@ -23729,16 +23268,6 @@
 		(uuid "10809415-1783-41e2-bda8-0d2dc8efebcf")
 	)
 	(label "HSTX_D0_N"
-		(at 562.61 325.12 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "d4fa9286-e2ba-495a-bab9-b7d225c084ad")
-	)
-	(label "HSTX_D0_N"
 		(at 645.16 347.98 0)
 		(effects
 			(font
@@ -23747,16 +23276,6 @@
 			(justify left bottom)
 		)
 		(uuid "275b06d8-e9c7-476a-99e7-26692c01d020")
-	)
-	(label "HSTX_D0_P"
-		(at 560.07 325.12 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "22c0d091-eaf2-47d0-a42a-675a374423c2")
 	)
 	(label "HSTX_D0_P"
 		(at 657.86 347.98 0)
@@ -23769,16 +23288,6 @@
 		(uuid "19235e41-6a1b-48bb-8c6a-f1504aaf815a")
 	)
 	(label "HSTX_D1_N"
-		(at 557.53 325.12 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "bc699780-6916-40ed-a9a3-d2c0d6c6f30a")
-	)
-	(label "HSTX_D1_N"
 		(at 645.16 350.52 0)
 		(effects
 			(font
@@ -23787,16 +23296,6 @@
 			(justify left bottom)
 		)
 		(uuid "2caec130-ada5-446a-8727-84fc5e3f0fc7")
-	)
-	(label "HSTX_D1_P"
-		(at 554.99 325.12 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a8e1764e-9966-4254-bd71-d9a05f05bbdd")
 	)
 	(label "HSTX_D1_P"
 		(at 657.86 350.52 0)
@@ -23809,16 +23308,6 @@
 		(uuid "76a6a97f-342c-4161-8613-c79755a5132c")
 	)
 	(label "HSTX_D2_N"
-		(at 502.92 325.12 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a3d4a139-5241-477d-bd63-e47295750c4d")
-	)
-	(label "HSTX_D2_N"
 		(at 645.16 353.06 0)
 		(effects
 			(font
@@ -23827,16 +23316,6 @@
 			(justify left bottom)
 		)
 		(uuid "2f762199-a927-40f7-899e-b8a9cb625872")
-	)
-	(label "HSTX_D2_P"
-		(at 500.38 325.12 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "4300cdaa-dec8-43e1-a076-0cbc5eb411b3")
 	)
 	(label "HSTX_D2_P"
 		(at 657.86 353.06 0)
@@ -24328,7 +23807,7 @@
 		)
 		(uuid "638e1c0a-61fa-450e-8eb5-ed7ddc358e0a")
 	)
-	(label "LCD_LED_P"
+	(label "LED_FB"
 		(at 674.37 759.46 0)
 		(effects
 			(font
@@ -24909,26 +24388,6 @@
 		(uuid "9da1e0c0-168f-4562-b392-d3ab47abbe23")
 	)
 	(label "LED_FB"
-		(at 500.38 755.65 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "7aec8477-27a7-4b41-b06b-802d3f2d21fd")
-	)
-	(label "LED_FB"
-		(at 529.59 755.65 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "4f87fd15-68d8-45bd-9c1e-fa9606d3ef39")
-	)
-	(label "LED_FB"
 		(at 560.07 755.65 0)
 		(effects
 			(font
@@ -24938,7 +24397,7 @@
 		)
 		(uuid "f8e22ec1-b338-4694-9f88-8d4416c2e3e3")
 	)
-	(label "LED_FB"
+	(label "LCD_LED_P"
 		(at 674.37 762 0)
 		(effects
 			(font
@@ -25558,46 +25017,6 @@
 		)
 		(uuid "18b25723-582e-4ded-8de3-bc0c7bc85f2e")
 	)
-	(label "USB_CC1"
-		(at 245.11 29.21 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "c9f418ef-49b8-4990-b160-d12b2bd8b565")
-	)
-	(label "USB_CC1"
-		(at 330.2 76.2 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "27d180b2-8bde-4828-b121-9c1599dc28cf")
-	)
-	(label "USB_CC2"
-		(at 245.11 31.75 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "05e2af9d-30e1-4efb-9376-aa3b71d0fc97")
-	)
-	(label "USB_CC2"
-		(at 359.41 76.2 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "76180204-3b56-49dd-8a95-6ea8857f4ca1")
-	)
 	(label "USB_D+"
 		(at 245.11 41.91 0)
 		(effects
@@ -25956,6 +25375,1196 @@
 		)
 		(uuid "662c2214-8c9c-4efe-912f-93ca20eea661")
 	)
+	(symbol
+		(lib_id "Device:R")
+		(at 500.38 800.10 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "ff3ec857-5de4-5910-b1a1-7daa5f99baf4")
+		(property "Reference" "R57"
+			(at 502.412 800.10 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7"
+			(at 500.38 800.10 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 498.602 800.10 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Parallel LED current setting resistor"
+			(at 500.38 800.10 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0805W8F470KT5E"
+			(at 502.920 805.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "LCSC" "C17675"
+			(at 502.920 807.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "e89f3d4c-2389-5834-8482-5eb110c565e4")
+		)
+		(pin "2"
+			(uuid "bd8ced39-c0cf-5272-a95f-49f6eb113113")
+		)
+		(instances
+			(project "PiRaster2350 Plan C"
+				(path "/6689d006-5644-47c1-9813-429c12303aa0"
+					(reference "R57")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "LED_FB"
+		(at 500.38 796.29 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "780788f1-dfe5-566f-b7cc-2bf5b555ceeb")
+	)
+	(label "GND"
+		(at 500.38 803.91 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f2ba2dc4-89ef-50ba-a94c-f812287b8cea")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 520.70 800.10 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "fbac1d22-6cae-5d92-b1ee-64a02b3dce23")
+		(property "Reference" "R58"
+			(at 522.732 800.10 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7"
+			(at 520.70 800.10 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 518.922 800.10 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Parallel LED current setting resistor"
+			(at 520.70 800.10 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0805W8F470KT5E"
+			(at 523.240 805.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "LCSC" "C17675"
+			(at 523.240 807.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "7b0a1c17-4e46-5343-a28b-6d58ac73c05c")
+		)
+		(pin "2"
+			(uuid "4632392b-66aa-55f3-8e98-fd5275a04dfe")
+		)
+		(instances
+			(project "PiRaster2350 Plan C"
+				(path "/6689d006-5644-47c1-9813-429c12303aa0"
+					(reference "R58")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "LED_FB"
+		(at 520.70 796.29 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "45c04e4d-132b-539f-a6e2-6e2e4f3a4b24")
+	)
+	(label "GND"
+		(at 520.70 803.91 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8cef5796-290b-555a-8be9-79d92af5e95a")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 541.02 800.10 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "adceef03-78ef-5697-8f7b-ffcf3b5732f5")
+		(property "Reference" "R59"
+			(at 543.052 800.10 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7"
+			(at 541.02 800.10 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 539.242 800.10 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Parallel LED current setting resistor"
+			(at 541.02 800.10 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0805W8F470KT5E"
+			(at 543.560 805.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "LCSC" "C17675"
+			(at 543.560 807.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "225fc211-4f16-5b36-8b61-8173de55f305")
+		)
+		(pin "2"
+			(uuid "532104fe-59da-573b-809a-c20c241c6506")
+		)
+		(instances
+			(project "PiRaster2350 Plan C"
+				(path "/6689d006-5644-47c1-9813-429c12303aa0"
+					(reference "R59")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "LED_FB"
+		(at 541.02 796.29 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2e8ef6e4-a2f1-5da4-a5fb-9671cd5d60e2")
+	)
+	(label "GND"
+		(at 541.02 803.91 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "29704eb5-e32f-5c64-bd99-02e4d41cbe0c")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 561.34 800.10 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "4edf58d6-1f9c-5160-9f66-07d884d5b379")
+		(property "Reference" "R60"
+			(at 563.372 800.10 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7"
+			(at 561.34 800.10 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 559.562 800.10 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Parallel LED current setting resistor"
+			(at 561.34 800.10 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0805W8F470KT5E"
+			(at 563.880 805.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "LCSC" "C17675"
+			(at 563.880 807.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "2410426e-154a-5ef9-ab49-2c054e95827d")
+		)
+		(pin "2"
+			(uuid "ef41948e-c906-59a7-a053-dc4bd94f0325")
+		)
+		(instances
+			(project "PiRaster2350 Plan C"
+				(path "/6689d006-5644-47c1-9813-429c12303aa0"
+					(reference "R60")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "LED_FB"
+		(at 561.34 796.29 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "29c634d7-65aa-5a49-8642-d853e1d24344")
+	)
+	(label "GND"
+		(at 561.34 803.91 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "767b28fe-345e-5c73-9e4f-4223f0df6e56")
+	)
+
+	(symbol
+		(lib_id "Device:R")
+		(at 469.90 279.40 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "ad81e3a4-7c84-5a42-b8ea-001a64667600")
+		(property "Reference" "R30"
+			(at 471.932 279.40 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "330"
+			(at 469.90 279.40 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 468.122 279.40 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "HSTX series resistor"
+			(at 469.90 279.40 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0402WGF3300TCE"
+			(at 472.440 284.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "LCSC" "C25104"
+			(at 472.440 287.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "98c85f03-ab1f-59ab-84ac-22f3c778f274")
+		)
+		(pin "2"
+			(uuid "b38ab413-2d18-507e-b21b-9b2690e0a939")
+		)
+		(instances
+			(project "PiRaster2350 Plan C"
+				(path "/6689d006-5644-47c1-9813-429c12303aa0"
+					(reference "R30")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "GPIO19"
+		(at 469.90 275.59 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7c9e9f92-6624-57c5-b245-649d1a08eaad")
+	)
+	(label "HSTX_CLK_P"
+		(at 469.90 283.21 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5084bca0-2cf8-5fbc-aa3f-b6bb820bba26")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 480.06 279.40 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "c93757d3-9cd8-5e90-bb00-277650e9e94b")
+		(property "Reference" "R31"
+			(at 482.092 279.40 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "330"
+			(at 480.06 279.40 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 478.282 279.40 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "HSTX series resistor"
+			(at 480.06 279.40 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0402WGF3300TCE"
+			(at 482.600 284.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "LCSC" "C25104"
+			(at 482.600 287.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "9f748245-59f0-51d8-90fb-db5e6bafcf42")
+		)
+		(pin "2"
+			(uuid "22ce5829-609c-503b-a9f1-b2abe8480c57")
+		)
+		(instances
+			(project "PiRaster2350 Plan C"
+				(path "/6689d006-5644-47c1-9813-429c12303aa0"
+					(reference "R31")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "GPIO18"
+		(at 480.06 275.59 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7ebdd418-a270-533d-8dcf-096331f1251d")
+	)
+	(label "HSTX_CLK_N"
+		(at 480.06 283.21 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "25c7d030-27e9-50b0-9703-1ad246a8d7af")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 490.22 279.40 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "87837ef8-89fa-555d-b7a8-49055143b68d")
+		(property "Reference" "R32"
+			(at 492.252 279.40 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "330"
+			(at 490.22 279.40 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 488.442 279.40 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "HSTX series resistor"
+			(at 490.22 279.40 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0402WGF3300TCE"
+			(at 492.760 284.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "LCSC" "C25104"
+			(at 492.760 287.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "dbee6eae-be3d-5f20-bd48-85316e0f651f")
+		)
+		(pin "2"
+			(uuid "e42f0333-6ae0-55b5-9756-91474681eacc")
+		)
+		(instances
+			(project "PiRaster2350 Plan C"
+				(path "/6689d006-5644-47c1-9813-429c12303aa0"
+					(reference "R32")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "GPIO17"
+		(at 490.22 275.59 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a9d183ed-e99d-5696-b641-28b1605d26c5")
+	)
+	(label "HSTX_D2_P"
+		(at 490.22 283.21 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9b01240c-dafa-54a3-aee3-d0a2a41a0fba")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 500.38 279.40 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "38471296-192e-512b-81c4-6de9dfc39fee")
+		(property "Reference" "R33"
+			(at 502.412 279.40 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "330"
+			(at 500.38 279.40 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 498.602 279.40 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "HSTX series resistor"
+			(at 500.38 279.40 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0402WGF3300TCE"
+			(at 502.920 284.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "LCSC" "C25104"
+			(at 502.920 287.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "871c11de-3e04-5874-9d07-e0da8b072cc8")
+		)
+		(pin "2"
+			(uuid "e02b8e1f-dedd-5534-8ce0-e01d9300423e")
+		)
+		(instances
+			(project "PiRaster2350 Plan C"
+				(path "/6689d006-5644-47c1-9813-429c12303aa0"
+					(reference "R33")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "GPIO16"
+		(at 500.38 275.59 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4075baa3-9cba-58a0-b4b3-7635d7bd1883")
+	)
+	(label "HSTX_D2_N"
+		(at 500.38 283.21 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fe265cb1-dc35-5ed1-8d20-7842147e96ee")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 469.90 317.50 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "a868aa5f-baad-5b9e-90a0-3b051573d9e0")
+		(property "Reference" "R34"
+			(at 471.932 317.50 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "330"
+			(at 469.90 317.50 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 468.122 317.50 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "HSTX series resistor"
+			(at 469.90 317.50 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0402WGF3300TCE"
+			(at 472.440 322.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "LCSC" "C25104"
+			(at 472.440 325.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "e1f7f51d-5501-5234-827c-400924127510")
+		)
+		(pin "2"
+			(uuid "be689326-878d-5133-ad1d-f48da93d30c1")
+		)
+		(instances
+			(project "PiRaster2350 Plan C"
+				(path "/6689d006-5644-47c1-9813-429c12303aa0"
+					(reference "R34")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "GPIO15"
+		(at 469.90 313.69 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "349fb501-4b76-576c-ab38-1dbbb7e975e1")
+	)
+	(label "HSTX_D1_P"
+		(at 469.90 321.31 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f02e213b-2cd4-5346-bacd-d0b67abdfa58")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 480.06 317.50 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "ebf8382e-9083-5303-a812-eedb04ffaf41")
+		(property "Reference" "R35"
+			(at 482.092 317.50 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "330"
+			(at 480.06 317.50 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 478.282 317.50 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "HSTX series resistor"
+			(at 480.06 317.50 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0402WGF3300TCE"
+			(at 482.600 322.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "LCSC" "C25104"
+			(at 482.600 325.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "b21504ea-5d1d-5eef-9500-b4df076edc82")
+		)
+		(pin "2"
+			(uuid "7dbb396d-37f7-5c5d-8cf7-f0c3e7046474")
+		)
+		(instances
+			(project "PiRaster2350 Plan C"
+				(path "/6689d006-5644-47c1-9813-429c12303aa0"
+					(reference "R35")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "GPIO14"
+		(at 480.06 313.69 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8e8f0023-fc06-5ec0-907c-ee76c7fd033f")
+	)
+	(label "HSTX_D1_N"
+		(at 480.06 321.31 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "75676c0c-a4e7-5ffc-b03f-60c4a74665be")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 490.22 317.50 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "e374bd5c-237a-5cc8-8d49-704003447b71")
+		(property "Reference" "R36"
+			(at 492.252 317.50 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "330"
+			(at 490.22 317.50 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 488.442 317.50 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "HSTX series resistor"
+			(at 490.22 317.50 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0402WGF3300TCE"
+			(at 492.760 322.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "LCSC" "C25104"
+			(at 492.760 325.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "aa5ae0fb-b6a3-5f6a-a26b-ad4800cd5893")
+		)
+		(pin "2"
+			(uuid "12ced526-baa7-5c5d-8fe8-7aff718da681")
+		)
+		(instances
+			(project "PiRaster2350 Plan C"
+				(path "/6689d006-5644-47c1-9813-429c12303aa0"
+					(reference "R36")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "GPIO13"
+		(at 490.22 313.69 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3779a045-703a-55a5-acca-fbc241f618ea")
+	)
+	(label "HSTX_D0_P"
+		(at 490.22 321.31 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cbb62e1d-caea-57f3-9a0b-6a1e490c0e3f")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 500.38 317.50 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "76b211b5-802d-5ba6-8a86-0ee62b3d0bfc")
+		(property "Reference" "R37"
+			(at 502.412 317.50 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "330"
+			(at 500.38 317.50 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 498.602 317.50 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "HSTX series resistor"
+			(at 500.38 317.50 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0402WGF3300TCE"
+			(at 502.920 322.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "LCSC" "C25104"
+			(at 502.920 325.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "08e18fdc-f0b7-556a-a00a-53d690d88ec5")
+		)
+		(pin "2"
+			(uuid "2d09bc4c-616d-59d3-a679-5daee441ed4c")
+		)
+		(instances
+			(project "PiRaster2350 Plan C"
+				(path "/6689d006-5644-47c1-9813-429c12303aa0"
+					(reference "R37")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "GPIO12"
+		(at 500.38 313.69 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "70413c24-2452-55bf-a6e7-cf7551c1b7d0")
+	)
+	(label "HSTX_D0_N"
+		(at 500.38 321.31 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a3abd5bb-d0e1-5d2a-a433-a83cd0a5f11c")
+	)
+
 	(sheet_instances
 		(path "/"
 			(page "1")

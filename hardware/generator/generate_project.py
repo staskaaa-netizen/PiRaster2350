@@ -184,12 +184,12 @@ def build_parts() -> list[Part]:
         ),
         core_part(
             "U2",
-            "NCP1117ST33T3G",
-            "Regulator_Linear:NCP1117-3.3_SOT223",
+            "AMS1117-3.3",
+            "Regulator_Linear:AMS1117-3.3",
             "Package_TO_SOT_SMD:SOT-223-3_TabPin2",
             (425, 680),
             (30, 20),
-            description="1 A, 5 V to 3.3 V linear regulator retained from reference",
+            description="1 A, 5 V to 3.3 V Basic AMS1117 linear regulator",
         ),
         core_part(
             "U3",
@@ -203,12 +203,14 @@ def build_parts() -> list[Part]:
         ),
         core_part(
             "J7",
-            "USB-C programming and power",
+            "USB-A programming edge",
             "Connector:USB_C_Receptacle_USB2.0_16P",
-            "Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal",
+            "PiRaster:USB_A_PCB_Edge_receptacle",
             (230, 40),
-            (105, 9),
-            description="USB 2.0 USB-C device port",
+            (125, -9),
+            rotation=270,
+            dnp=True,
+            description="PCB-integrated USB-A programming edge connector",
         ),
         core_part(
             "X1",
@@ -265,7 +267,7 @@ def build_parts() -> list[Part]:
         "C14": ("100n", "Capacitor_SMD:C_1206_3216Metric"),
         "C15": ("100n", "Capacitor_SMD:C_1206_3216Metric"),
         "C17": ("100n", "Capacitor_SMD:C_1206_3216Metric"),
-        "C18": ("100n", "Capacitor_SMD:C_1206_3216Metric"),
+        "C18": ("100u", "Capacitor_SMD:C_1206_3216Metric"),
         "C19": ("10u", "Capacitor_SMD:C_1206_3216Metric"),
         "C20": ("100n", "Capacitor_SMD:C_1206_3216Metric"),
         "C21": ("100n", "Capacitor_SMD:C_1206_3216Metric"),
@@ -276,8 +278,8 @@ def build_parts() -> list[Part]:
         "R3": "33",
         "R4": "1k",
         "R6": "1k",
-        "R7": "27",
-        "R8": "27",
+        "R7": "33",
+        "R8": "33",
         "R9": "0",
         "R10": "0",
     }
@@ -504,58 +506,31 @@ def build_parts() -> list[Part]:
             )
         )
 
-    # HSTX source resistor networks. The physical P/N order is intentionally
-    # reversed to keep the receiver interface monotonic; firmware compensates.
-    parts.extend(
-        [
+    hstx_series = [
+        ("R30", "GPIO12", "HSTX_D0_N"),
+        ("R31", "GPIO13", "HSTX_D0_P"),
+        ("R32", "GPIO14", "HSTX_D1_N"),
+        ("R33", "GPIO15", "HSTX_D1_P"),
+        ("R34", "GPIO16", "HSTX_D2_N"),
+        ("R35", "GPIO17", "HSTX_D2_P"),
+        ("R36", "GPIO18", "HSTX_CLK_N"),
+        ("R37", "GPIO19", "HSTX_CLK_P"),
+    ]
+    for index, (ref, source_net, hstx_net) in enumerate(hstx_series):
+        parts.append(
             Part(
-                "RN6",
-                "4x330",
-                "Device:R_Pack04",
-                "Resistor_SMD:R_Array_Convex_4x0603",
-                {
-                    "1": "GPIO19",
-                    "2": "GPIO18",
-                    "3": "GPIO17",
-                    "4": "GPIO16",
-                    "5": "HSTX_D2_N",
-                    "6": "HSTX_D2_P",
-                    "7": "HSTX_CLK_N",
-                    "8": "HSTX_CLK_P",
-                },
-                sch_pos=(500, 330),
-                pcb_pos=(61.011, 69.266),
-                rotation=270,
-                dnp=True,
-                description="HSTX D2 and clock series network",
-                mpn="YC164-FR-07330RL",
-                lcsc="C728888",
-            ),
-            Part(
-                "RN7",
-                "4x330",
-                "Device:R_Pack04",
-                "Resistor_SMD:R_Array_Convex_4x0603",
-                {
-                    "1": "GPIO15",
-                    "2": "GPIO14",
-                    "3": "GPIO13",
-                    "4": "GPIO12",
-                    "5": "HSTX_D0_N",
-                    "6": "HSTX_D0_P",
-                    "7": "HSTX_D1_N",
-                    "8": "HSTX_D1_P",
-                },
-                sch_pos=(560, 330),
-                pcb_pos=(65.964, 69.164),
-                rotation=270,
-                dnp=True,
-                description="HSTX D0 and D1 series network",
-                mpn="YC164-FR-07330RL",
-                lcsc="C728888",
-            ),
-        ]
-    )
+                ref,
+                "330",
+                "Device:R",
+                "Resistor_SMD:R_0402_1005Metric",
+                {"1": source_net, "2": hstx_net},
+                sch_pos=(469.9 + (index % 4) * 10.16, 279.4 + (index // 4) * 38.1),
+                pcb_pos=(92.0 + (index % 4) * 3.0, 92.0 - (index // 4) * 6.0),
+                description="HSTX series resistor",
+                mpn="0402WGF3300TCE",
+                lcsc="C25104",
+            )
+        )
     parts.append(
         Part(
             "J5",
@@ -780,7 +755,7 @@ def build_parts() -> list[Part]:
             ),
             Part(
                 "U5",
-                "MAX3232ESE",
+                "XL3232",
                 "Interface_UART:MAX3232",
                 "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm",
                 {
@@ -804,7 +779,8 @@ def build_parts() -> list[Part]:
                 sch_pos=(260, 560),
                 pcb_pos=(28, 60),
                 description="3.3 V RS232 transceiver for isolated wireless subsystem",
-                mpn="MAX3232ESE+",
+                mpn="XL3232",
+                lcsc="C521169",
             ),
         ]
     )
@@ -943,7 +919,7 @@ def build_parts() -> list[Part]:
             ),
             Part(
                 "C31",
-                "100n",
+                "100u",
                 "Device:C",
                 "Capacitor_SMD:C_1206_3216Metric",
                 {"1": "+3V3_ESP", "2": "GND"},
@@ -991,8 +967,9 @@ def build_parts() -> list[Part]:
         ("C32", "10u", "Device:C", "Capacitor_SMD:C_1206_3216Metric", {"1": "+5V", "2": "GND"}, (188.265, 56.167)),
         ("C33", "1u", "Device:C", "Capacitor_SMD:C_1206_3216Metric", {"1": "+5V", "2": "GND"}, (193.265, 53.167)),
         ("C53", "100n", "Device:C", "Capacitor_SMD:C_1206_3216Metric", {"1": "+5V", "2": "GND"}, (196.265, 53.167)),
-        ("R47", "36k", "Device:R", "Resistor_SMD:R_0402_1005Metric", {"1": "LCD_AVDD", "2": "LCD_AVDD_FB"}, (206.265, 39.167)),
-        ("R86", "4.7k", "Device:R", "Resistor_SMD:R_0402_1005Metric", {"1": "LCD_AVDD_FB", "2": "GND"}, (201.265, 56.167)),
+        ("R47", "33k", "Device:R", "Resistor_SMD:R_0402_1005Metric", {"1": "LCD_AVDD", "2": "LCD_AVDD_FB"}, (206.265, 39.167)),
+        ("R86", "3.3k", "Device:R", "Resistor_SMD:R_0402_1005Metric", {"1": "LCD_AVDD_FB", "2": "LCD_AVDD_FB_LO"}, (201.265, 56.167)),
+        ("R98", "1k", "Device:R", "Resistor_SMD:R_0402_1005Metric", {"1": "LCD_AVDD_FB_LO", "2": "GND"}, (201.265, 59.0)),
         ("C37", "22u", "Device:C", "Capacitor_SMD:C_1206_3216Metric", {"1": "LCD_AVDD", "2": "GND"}, (181.265, 45.167)),
         ("C34", "100n", "Device:C", "Capacitor_SMD:C_1206_3216Metric", {"1": "LCD_AVDD", "2": "GND"}, (181.265, 28.167)),
         ("C38", "100n", "Device:C", "Capacitor_SMD:C_1206_3216Metric", {"1": "TFT_AVDD_SW", "2": "LCD_VGH_PUMP"}, (183.265, 23.167)),
@@ -1164,27 +1141,21 @@ def build_parts() -> list[Part]:
             part.ref = "C48"
     parts.extend(
         [
-            Part(
-                "R57",
-                "1.1",
-                "Device:R",
-                "Resistor_SMD:R_0805_2012Metric",
-                {"1": "LED_FB", "2": "GND"},
-                sch_pos=(500, 760),
-                pcb_pos=(132, 69),
-                description="LED current setting, 182 mA default",
-            ),
-            Part(
-                "R58",
-                "1.2",
-                "Device:R",
-                "Resistor_SMD:R_0805_2012Metric",
-                {"1": "LED_FB", "2": "GND"},
-                sch_pos=(530, 760),
-                pcb_pos=(134, 69),
-                dnp=True,
-                description="LED current setting, 167 mA; alternative",
-            ),
+            *[
+                Part(
+                    ref,
+                    "4.7",
+                    "Device:R",
+                    "Resistor_SMD:R_0805_2012Metric",
+                    {"1": "LED_FB", "2": "GND"},
+                    sch_pos=(500 + index * 20, 760),
+                    pcb_pos=(132 + index * 2.5, 69),
+                    description="Parallel LED current setting; four fitted gives about 170 mA",
+                    mpn="0805W8F470KT5E",
+                    lcsc="C17675",
+                )
+                for index, ref in enumerate(("R57", "R58", "R59", "R60"))
+            ],
             Part(
                 "R93",
                 "5.1k",
@@ -1220,7 +1191,7 @@ def build_parts() -> list[Part]:
                 "LED BACKLIGHT",
                 "Connector_Generic:Conn_01x02",
                 "C485339:CONN-SMD_SM02B-BHSS-1-TB",
-                {"1": "LCD_LED_P", "2": "LED_FB"},
+                {"1": "LED_FB", "2": "LCD_LED_P"},
                 sch_pos=(680, 760),
                 pcb_pos=(120.8364, 81.8703),
                 rotation=90,
@@ -1293,44 +1264,9 @@ def build_parts() -> list[Part]:
     j7.pins = {
         "A1": "GND",
         "A4": "+5V",
-        "A5": "USB_CC1",
         "A6": "USB_D+",
         "A7": "USB_D-",
-        "A9": "+5V",
-        "A12": "GND",
-        "B1": "GND",
-        "B4": "+5V",
-        "B5": "USB_CC2",
-        "B6": "USB_D+",
-        "B7": "USB_D-",
-        "B9": "+5V",
-        "B12": "GND",
-        "SH": "GND",
     }
-    parts.extend(
-        [
-            Part(
-                "R17",
-                "5.1k",
-                "Device:R",
-                "Resistor_SMD:R_0402_1005Metric",
-                {"1": "USB_CC1", "2": "GND"},
-                sch_pos=(330, 80),
-                pcb_pos=(74, 9),
-                description="USB-C CC1 5.1 kohm sink pull-down",
-            ),
-            Part(
-                "R18",
-                "5.1k",
-                "Device:R",
-                "Resistor_SMD:R_0402_1005Metric",
-                {"1": "USB_CC2", "2": "GND"},
-                sch_pos=(360, 80),
-                pcb_pos=(80, 9),
-                description="USB-C CC2 5.1 kohm sink pull-down",
-            ),
-        ]
-    )
     next(part for part in parts if part.ref == "SW1").pins = {
         "1": "GND",
         "2": "USB_BOOT_N",
@@ -1352,7 +1288,7 @@ def build_parts() -> list[Part]:
     l6 = next(part for part in parts if part.ref == "L6")
     l6.mpn = "TFM322512ALVA100MTAA"
     l6.lcsc = "C1882517"
-    for reference in ("C30", "C49"):
+    for reference in ("C18", "C30", "C31", "C49"):
         capacitor = next(part for part in parts if part.ref == reference)
         capacitor.mpn = "GRM31CR61A107MEA8L"
         capacitor.lcsc = "C883598"
@@ -1379,6 +1315,8 @@ def build_parts() -> list[Part]:
         "GPIO39": "LCD_DE",
     }
     u1 = next(part for part in parts if part.ref == "U1")
+    u1.mpn = "RP2354B"
+    u1.lcsc = "C39843328"
     u1.pins.pop("33", None)
     u1.pins.pop("34", None)
     for pin, net in list(u1.pins.items()):
@@ -1388,6 +1326,8 @@ def build_parts() -> list[Part]:
         if net in direct_gpio_map:
             u1.pins[pin] = direct_gpio_map[net]
     u2 = next(part for part in parts if part.ref == "U2")
+    u2.mpn = "AMS1117-3.3"
+    u2.lcsc = "C6186"
     u2.pins.pop("4", None)
 
     # Use verified JLC Basic packages for the two highest-volume capacitor
@@ -1677,8 +1617,6 @@ def add_board(parts: list[Part]) -> None:
                 "R8",
                 "R9",
                 "R10",
-                "R17",
-                "R18",
             ],
             (38, 24, 80, 61),
         ),
@@ -1744,6 +1682,7 @@ def add_board(parts: list[Part]) -> None:
                 "R84",
                 "R85",
                 "R86",
+                "R98",
                 "R87",
                 "C32",
                 "C33",
