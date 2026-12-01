@@ -9,19 +9,19 @@ Dedicated AMS1117-3.3 U6 supplies the ESP-01 rail from +5 V
 
 Layer count: 2
 Board size: 150 x 90 mm
-Footprints: 139
-Matching schematic/PCB references: 139
+Footprints: 134
+Matching schematic/PCB references: 134
 Components on back side: 0
-Copper tracks: 0
-Vias: 0
+Copper track segments: 450
+Vias: 6
 Copper zones: 0
 
 Schematic ERC: 0 violations
-PCB physical/placement errors: 0
-PCB DRC warnings: 50
-Unconnected items: 382, expected because the PCB is deliberately unrouted
-Schematic connected pads: 506
-PCB connected pads: 506
+PCB routing/placement errors: 2 after two-resistor VCOM and C45/C51 0402
+PCB DRC warnings: 54
+Unconnected items: 199, remaining routes are work in progress
+Schematic connected pads: 484
+PCB connected pads: 484
 Connected-pad mismatches: 0
 Extra connected board pads: 0
 
@@ -42,23 +42,35 @@ Only one video backend may be enabled by firmware at a time
 Retained I/O:
 U7 SN74LVC541ADWR outputs: GPIO6-GPIO11
 J1 retains IDC16 video input mapping
-SW3-SW6 use GPIO43-GPIO46; J10 removed
-R89/R90 are 0402 0R straps for fixed L/R and U/D scan direction
+SW3-SW6 removed; GPIO43-GPIO45 returned to unconnected reserved pins
+SW1/SW2 use Basic TS-1088 C720477
+JP7/JP8 are open GPIO47/GPIO46-to-GND solder jumpers
+R89/R90 are 0402 0R low straps; R94/R95 are optional 0R high straps for L/R
+and U/D scan direction
 U5 MAX3232E, J2 IDC26 and J3 ESP-01 retained
 MAX3232 second channel: ESP_RTS/ESP_CTS to RS232 RTS/CTS
 RN1 removed
-USB, BOOTSEL, RESET and SWD retained
+USB, BOOTSEL and RESET retained; J8/SWD connector removed
 J7 is USB-C USB 2.0 with R17/R18 5.1k CC sink pull-downs
-SW1-SW6 standardized on SW_SPST_TL3342
+SW1-SW2 use SW_SPST_TS-1088-xR020 / C720477
 SW2 drives RUN, the RP2350 active-low reset input
 
 Power:
 U8 AP3012KTR-G1, LCSC C102618, Extended
 U10 AP3032KTR-G1, LCSC C264086, Extended
-AVDD: fixed Waveshare 33k / 4.7k feedback divider
-VCOM: unbuffered 15k / 10k trimmer / 6.8k Waveshare-style divider
-R57=1.1R 182mA, R58=1.2R 167mA, R59=1.4R 143mA,
-R60=0.68R 294mA; exactly one fitted
+AVDD: fixed 36k / 4.7k feedback divider, approximately 10.82 V
+VGH: BZT52C20, 20 V; VGL: BZT52C5V6, -5.6 V
+VCOM: fixed 10k / 5.1k divider; no trimmer
+Nominal VCOM is approximately 3.66 V, within 5% of the 3.8 V target
+C45 and C51 are 1u 0402 Basic capacitors
+D22 is an unconnected DNP BZT52C16 spare footprint
+R57=1.1R 182mA, R58=1.2R 167mA; exactly one fitted
+R61 is a 10k BL_EN pull-up; R93 is a 5.1k AP3032 feedback series resistor
+C55 is a 100n AP3032 local bypass; C42/C43 bypass LCD_VGL/LCD_VGH
+15p, 100n and 4.7u use Basic 0402, 1u uses Basic 0805, and larger values use 1206
+C56 is 22u additional AMS1117 input bulk
+J6 is the external JST SM02B-BHSS LED backlight connector
+D23 red status LED: GPIO3 through R96=1k; D24 green: GPIO4 through R97=1k
 TP1-TP8 provide labelled AVDD, VGH, VGL, VCOM, DVDD, +5V, VLED+ and LED_FB
 
 Panel compatibility:

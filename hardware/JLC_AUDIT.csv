@@ -1,0 +1,68 @@
+LCSC,Class,Stock,Model,Package,Value,Description
+C102618,Extended,45726,AP3012KTR-G1,SOT-23-5,DIODES AP3012KTR-G1,-40℃~+85℃ 1 1.5MHz 2.6V~16V 500mA Adjustable Boost Boost Built-in No SOT-23-5 DC-DC Converters ROHS
+C264086,Extended,22490,AP3032KTR-G1,SOT-23-6,DIODES AP3032KTR-G1,-40℃~+85℃ 1 1.4A 1MHz 2.7V~9V Boost Built-in DC-DC PWM Under Voltage Protection、Over Voltage Protection、Over-Temperature Protection (OTP) SOT-23-6 LED Drivers ROHS
+C8598,Basic,2056866,B5819W SL,SOD-123,JSCJ B5819W SL,1A 40V 600mV@1A 9A Independent SOD-123 Schottky Diodes ROHS
+C19726,Extended,472137,BAT54SLT1G,SOT-23,onsemi BAT54SLT1G,-55℃~+150℃ 1 Pair Series Connection 200mA 2uA@25V 30V 800mV@100mA SOT-23 Schottky Diodes ROHS
+C2107,Extended,6160,BZT52C20,SOD-123,JSCJ BZT52C20,1 Independent 100nA@14V 18.8V~21.2V 20V 225Ω 350mW 55Ω SOD-123 Zener Diodes ROHS
+C2105,Extended,1579,BZT52C16,SOD-123,JSCJ BZT52C16,-55℃~+150℃ 1 Independent 100nA@11.2V 15.3V~17.1V 16V 200Ω 40Ω 500mW SOD-123 Zener Diodes ROHS
+C2119,Extended,55643,BZT52C5V6,SOD-123,JSCJ BZT52C5V6,-55℃~+150℃ 1 Independent 1uA 400Ω 40Ω 5.2V~6V 5.6V 500mW SOD-123 Zener Diodes ROHS
+C728888,Extended,8967,YC164-FR-07330RL,0603x4,YAGEO YC164-FR-07330RL,"0603x4 Resistor Networks, Arrays ROHS"
+C2856838,Extended,23721,FPC-05FB-50PH20,"SMD,P=0.5mm,Surface Mount，Right Angle",XUNPU FPC-05FB-50PH20,"-25℃~+85℃ 0.3mm 0.5mm 2mm 500mA 50P 50V Double-Sided Contacts, Top and Bottom Entry Hinged Lid Phosphor bronze Surface Mount, Right Angle Tin SMD,P=0.5mm,卧贴 FFC, FPC (Flat Flexible) Connector Assemblies ROHS"
+C6186,Basic,1093599,AMS1117-3.3,SOT-223,Advanced Monolithic Systems AMS1117-3.3,"-40℃~+125℃ 0.003%Vout 1 1.1V@(800mA) 15V 1A 3.3V 5mA 72dB@(120Hz) Fixed Over Current Protection、Short Circuit Protection、Thermal shutdown Positive SOT-223 Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS"
+C49678,Basic,18524916,CC0805KRX7R9BB104,0805,YAGEO CC0805KRX7R9BB104,100nF 50V X7R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS
+C28323,Basic,3834936,CL21B105KBFNNNE,0805,Samsung Electro-Mechanics CL21B105KBFNNNE,1uF 50V X7R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS
+C12891,Basic,3382698,CL31A226KAHNNNE,1206,Samsung Electro-Mechanics CL31A226KAHNNNE,22uF 25V X5R ±10% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS
+C6120016,Extended,21844,CGA1210X5R226K350RT,1210,HRE CGA1210X5R226K350RT,22uF 35V X5R ±10% 消费级 1210 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS
+C412437,Basic,1682892,US1M,SMA,MDD(Microdiode Semiconductor) US1M,-55℃~+150℃ 1 Independent 1.65V@1A 1A 1kV 30A 5uA@1kV 75ns SMA Fast Recovery / High Efficiency Diodes ROHS
+C53133594,Extended,2558,SMBJ24CA,SMB,Galaxy Microelectronics SMBJ24CA,-55℃~+150℃ 15.4A@10/1000us 1uA 24V 29.5V 38.9V 600W@10/1000us Bidirectional TVS SMB ESD and Surge Protection (TVS/ESD) ROHS
+C2128,Basic,4073764,1N4148WS,SOD-323,JSCJ 1N4148WS,1.25V@150mA 100V 150mA 1uA@75V 200mW 2A 4ns Independent SOD-323 Switching Diodes ROHS
+C2297,Basic,2732148,KT-0805G,0805,Hubei KENTO Elec KT-0805G,-40℃~+85℃ 100mW 120° 2.6V~3.1V 430mcd 513nm~528nm 525nm 5mA Discrete Diode Emerald Green Water Clear 0805 LED Indication - Discrete ROHS
+C9391,Extended,24300,SMNR5040-220MT,"SMD,5x5mm",Shun Xiang Nuo SMNR5040-220MT,"1.4A 1.6A 167mΩ 22uH Magnetic Shielded Inductor ±20% SMD,5x5mm Power Inductors ROHS"
+C9392,Extended,890,SMNR5040-470MT,"SMD,5x5mm",Shun Xiang Nuo SMNR5040-470MT,"1.1A 353mΩ 47uH 900mA Magnetic Shielded Inductor ±20% SMD,5x5mm Power Inductors ROHS"
+C111196,Extended,89923,TF-15x15,SMD,SOFNG TF-15x15,-25℃~+85℃ 2mm Connector and Ejector MicroSD Card (TF Card) Push-Push Yes SMD SD Card / Memory Card Connector ROHS
+C5613,Extended,170403,"74HC165D,653",SO-16,"Nexperia 74HC165D,653","-40℃~+125℃ 1 25mA 25mA 25mA 28ns@6V,50pF 2V~6V 35MHz 500mW 74HC 8 Asynchronous parallel load function Complementary Parallel or Serial to Serial StandardCMOS SO-16 Shift Registers ROHS"
+C133793,Extended,1703,SN74AHCT595DR,SOIC-16,TI SN74AHCT595DR,"-40℃~+85℃ 1 10.5ns@5V,50pF 115MHz 4.5V~5.5V 74AHCT 8 8mA Serial-to-Serial or Parallel Tri-State SOIC-16 Shift Registers ROHS"
+C60900,Extended,36315,"TLP291-4(GB-TP,E)",SOP-16-4.4mm,"TOSHIBA TLP291-4(GB-TP,E)","-55℃~+110℃ 1.2V 170mW 2.5kV 2us 3us 4 400% 400mV@2.4mA,8mA 50% 50mA 50mA 5V 80V DC Phototransistor SOP-16-4.4mm Transistor, Photovoltaic Output Optoisolators ROHS"
+C2682058,Extended,2840,SN74AHCT541DWR,SOIC-20-300mil,TI SN74AHCT541DWR,"-40℃~+125℃ 4.5V~5.5V 40uA 74AHCT 8mA 8mA 9.5ns@5V,50pF Output enable Tri-State SOIC-20-300mil Buffers, Drivers, Receivers, Transceivers ROHS"
+C8013,Extended,26,MC74AC541DWR2G,SOIC-20-300mil,onsemi MC74AC541DWR2G,"-40℃~+85℃ 24mA 24mA 2V~6V 4ns@5V,50pF 74AC 8 80uA Tri-State Unidirectional SOIC-20-300mil Buffers, Drivers, Receivers, Transceivers ROHS"
+C115450,Basic,483996,LTV-217-B-G,SOP-4-175mil,LITEON LTV-217-B-G,"-55℃~+110℃ 1 1.2V 200mW 2us 3.75kV 3us 400mV@8mA,2.4mA 50% 50mA 50mA 600% 6V 70V DC Phototransistor SOP-4-175mil Transistor, Photovoltaic Output Optoisolators ROHS"
+C1858393,Extended,1773,LMR36510ADDAR,SOP-8-EP,TI LMR36510ADDAR,-40℃~+125℃@(TJ) 1 1A 1V~61.75V 26uA 4.2V~65V 400kHz Adjustable Buck Buck Built-in Yes SOP-8-EP DC-DC Converters ROHS
+C4153828,Extended,5598,"TBD62083AFG(Z,EL)",SOP-18-300mil,"TOSHIBA TBD62083AFG(Z,EL)",-40℃~+85℃ 0.1mA 1uA 1uA 2V 30V 500mA 50V 8 SOP-18-300mil Darlington Transistor Arrays ROHS
+C69601,Extended,5649,L78L12ACUTR,SOT-89-3,ST L78L12ACUTR,"0℃~+125℃ 1 100mA 12V 35V 42dB@(120Hz) 6mA 80uV Fixed Over Current Protection、Over Temperature Protection、Short Circuit Protection Positive SOT-89-3 Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS"
+C149504,Basic,2659136,0805W8F1003T5E,0805,UNI-ROYAL 0805W8F1003T5E,-55℃~+155℃ 100kΩ 125mW 150V Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surface Mount ROHS
+C17414,Basic,42109409,0805W8F1002T5E,0805,UNI-ROYAL 0805W8F1002T5E,-55℃~+155℃ 10kΩ 125mW 150V Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surface Mount ROHS
+C17560,Basic,1063593,0805W8F2202T5E,0805,UNI-ROYAL 0805W8F2202T5E,-55℃~+155℃ 125mW 150V 22kΩ Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surface Mount ROHS
+C17633,Basic,425639,0805W8F3302T5E,0805,UNI-ROYAL 0805W8F3302T5E,-55℃~+155℃ 125mW 150V 33kΩ Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surface Mount ROHS
+C70076,Extended,26382,nSMD050-24V,1206,TECHFUSE nSMD050-24V,1.4mm 1.8mm 100A 100ms 150mΩ 1A 24V 3.5mm 500mA 600mW 700mΩ 1206 Resettable Fuses ROHS
+C17948,Extended,174048,1206W4F2201T5E,1206,UNI-ROYAL 1206W4F2201T5E,-55℃~+155℃ 2.2kΩ 200V 250mW Thick Film Resistor ±1% ±100ppm/℃ 1206 Chip Resistor - Surface Mount ROHS
+C20197,Basic,427995,4D03WGJ0102T5E,0603x4,UNI-ROYAL 4D03WGJ0102T5E,"1kΩ 4 62.5mW 8 ±200ppm/℃ ±5% 0603x4 Resistor Networks, Arrays ROHS"
+C29718,Basic,1089193,4D03WGJ0103T5E,0603x4,UNI-ROYAL 4D03WGJ0103T5E,"10kΩ 4 62.5mW 8 ±200ppm/℃ ±5% 0603x4 Resistor Networks, Arrays ROHS"
+C12008,Extended,139277,4D03WGJ0220T5E,0603x4,UNI-ROYAL 4D03WGJ0220T5E,"22Ω 4 62.5mW 8 ±200ppm/℃ ±5% 0603x4 Resistor Networks, Arrays ROHS"
+C12018,Extended,34259,4D03WGJ0331T5E,0603x4,UNI-ROYAL 4D03WGJ0331T5E,"1/16W 330Ω 4 8 ±200ppm/℃ ±5% 0603x4 Resistor Networks, Arrays ROHS"
+C1017,Basic,616409,GZ2012D601TF,0805,Sunlord GZ2012D601TF,-55℃~+125℃ 1 300mΩ 500mA 600Ω@100MHz ±25% 0805 Ferrite Beads ROHS
+C17168,Basic,11503459,0402WGF0000TCE,0402,UNI-ROYAL 0402WGF0000TCE,-55℃~+155℃ 0Ω 50V 62.5mW Thick Film Resistor ±1% ±800ppm/℃ 0402 Chip Resistor - Surface Mount ROHS
+C25744,Basic,28435189,0402WGF1002TCE,0402,UNI-ROYAL 0402WGF1002TCE,-55℃~+155℃ 10kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS
+C25741,Basic,10507819,0402WGF1003TCE,0402,UNI-ROYAL 0402WGF1003TCE,-55℃~+155℃ 100kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS
+C25105,Basic,3562011,0402WGF330JTCE,0402,UNI-ROYAL 0402WGF330JTCE,-55℃~+155℃ 33Ω 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS
+C1525,Basic,37202175,CL05B104KO5NNNC,0402,Samsung Electro-Mechanics CL05B104KO5NNNC,100nF 16V X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS
+C307331,Basic,19099310,CL05B104KB54PNC,0402,Samsung Electro-Mechanics CL05B104KB54PNC,100nF 50V X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS
+C15525,Basic,3966381,CL05A106MQ5NUNC,0402,Samsung Electro-Mechanics CL05A106MQ5NUNC,10uF 6.3V X5R ±20% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS
+C11702,Basic,26602958,0402WGF1001TCE,0402,UNI-ROYAL 0402WGF1001TCE,-55℃~+155℃ 1kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS
+C1548,Basic,1207321,0402CG150J500NT,0402,FH 0402CG150J500NT,15pF 50V C0G ±5% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS
+C485339,Extended,1671,SM02B-BHSS-1-TB(LF)(SN),"SMD,P=3.5mm,Surface Mount，Right Angle",JST SM02B-BHSS-1-TB(LF)(SN),"-25℃~+85℃ 1 10.5mm 1A 1x2P 2 2P 3.2mm 3.5mm 400V 7.5mm Auxiliary Solder Pin BHS Brass PPA Surface Mount, Right Angle Tin UL94V-0 White SMD,P=3.5mm,卧贴 Wire To Board Connector ROHS"
+C25905,Basic,4643275,0402WGF5101TCE,0402,UNI-ROYAL 0402WGF5101TCE,-55℃~+155℃ 5.1kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS
+C25756,Basic,1758166,0402WGF1502TCE,0402,UNI-ROYAL 0402WGF1502TCE,-55℃~+155℃ 15kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS
+C25900,Basic,14642605,0402WGF4701TCE,0402,UNI-ROYAL 0402WGF4701TCE,-55℃~+155℃ 4.7kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS
+C25779,Basic,1856480,0402WGF3302TCE,0402,UNI-ROYAL 0402WGF3302TCE,-55℃~+155℃ 33kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS
+C25890,Basic,1713668,0402WGF3301TCE,0402,UNI-ROYAL 0402WGF3301TCE,-55℃~+155℃ 3.3kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS
+C25764,Basic,2938066,0402WGF2003TCE,0402,UNI-ROYAL 0402WGF2003TCE,-55℃~+155℃ 200kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS
+C43676,Extended,209703,0402WGF3602TCE,0402,UNI-ROYAL 0402WGF3602TCE,-55℃~+155℃ 36kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS
+C25765,Basic,2997975,0402WGF2002TCE,0402,UNI-ROYAL 0402WGF2002TCE,-55℃~+155℃ 20kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS
+C25879,Basic,3756518,0402WGF2201TCE,0402,UNI-ROYAL 0402WGF2201TCE,-55℃~+155℃ 2.2kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS
+C4109,Basic,9257056,0402WGF2001TCE,0402,UNI-ROYAL 0402WGF2001TCE,-55℃~+155℃ 2kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS
+C48641776,Extended,810,3296W-102,"Plugin-3P,9.5x4.8mm",BAOTER 3296W-102,"1kΩ 28 500mW ±10% ±250ppm/℃ Plugin-3P,9.5x4.8mm Potentiometers, Variable Resistors ROHS"
+C84256,Basic,3286620,NCD0805R1,0805,NATIONSTAR NCD0805R1,-30℃~+85℃ 1.6V~2.6V 130° 195mcd 25mA 615nm~630nm 630nm 65mW Discrete Diode Red 0805 LED Indication - Discrete ROHS
+C23733,Basic,4633003,CL05A475MP5NRNC,0402,Samsung Electro-Mechanics CL05A475MP5NRNC,10V 4.7uF X5R ±20% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS
+C2918453,Extended,0,TL3342F160QG/TR,"SMD-4P,5.2x5.2",E-Switch TL3342F160QG/TR,"-20℃~+70℃ 1.54mm 1.6N 100,000 Cycles 12V 5.2mm 5.2mm 50mA Gull Wing No Round Button SPST - Normally Open Surface Mount,Vertical Without Bracket SMD-4P,5.2x5.2 Tactile Switches ROHS"
+C720477,Basic,639174,TS-1088-AR02016,"SMD,4x3mm",XUNPU TS-1088-AR02016,"-30℃~+80℃ 1.6N 100,000 cycles 12V 2mm 3.9mm 3mm 50mA Black Round Button SMD(SMT) Tab SPST Surface Mount,Vertical Without Bracket SMD,4x3mm Tactile Switches ROHS"
+C52923,Basic,10270604,CL05A105KA5NQNC,0402,Samsung Electro-Mechanics CL05A105KA5NQNC,1uF 25V X5R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS

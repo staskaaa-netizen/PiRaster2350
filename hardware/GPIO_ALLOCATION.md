@@ -9,8 +9,8 @@ package pin numbers used by the PCB.
 | 0 | 77 | GPIO0 | Reserved / existing DNP option |
 | 1 | 78 | GPIO1 | Reserved |
 | 2 | 79 | GPIO2 | Reserved |
-| 3 | 80 | GPIO3 | Reserved |
-| 4 | 1 | GPIO4 | Reserved |
+| 3 | 80 | GPIO3 | STATUS_RED, active high |
+| 4 | 1 | GPIO4 | STATUS_GREEN, active high |
 | 5 | 2 | GPIO5 | Reserved |
 | 6 | 3 | GPIO6 | VIDEO0 input through U7 |
 | 7 | 4 | GPIO7 | VIDEO1 input through U7 |
@@ -49,11 +49,11 @@ package pin numbers used by the PCB.
 | 40 | 49 | GPIO40_ADC0 | Reserved ADC/expansion |
 | 41 | 52 | GPIO41_ADC1 | Reserved ADC/expansion |
 | 42 | 53 | GPIO42_ADC2 | Reserved ADC/expansion |
-| 43 | 54 | GPIO43_ADC3 | MENU/BACK, SW3 |
-| 44 | 55 | GPIO44_ADC4 | `+`, SW4 |
-| 45 | 56 | GPIO45_ADC5 | `-`, SW5 |
-| 46 | 57 | GPIO46_ADC6 | OK, SW6 |
-| 47 | 58 | GPIO47_ADC7 | Reserved ADC/expansion |
+| 43 | 54 | GPIO43_ADC3 | Reserved ADC/expansion |
+| 44 | 55 | GPIO44_ADC4 | Reserved ADC/expansion |
+| 45 | 56 | GPIO45_ADC5 | Reserved ADC/expansion |
+| 46 | 57 | GPIO46_ADC6 | JP8 open solder jumper to GND |
+| 47 | 58 | GPIO47_ADC7 | JP7 open solder jumper to GND |
 
 ## PIO/DMA feasibility
 

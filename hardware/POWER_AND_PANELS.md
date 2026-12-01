@@ -3,9 +3,12 @@
 ## ESP 3.3 V supply
 
 U6 is a dedicated AMS1117-3.3 in SOT-223, supplied from the main 5 V rail.
-C54 provides 10 uF input bypass; C30 and C31 provide 220 uF bulk and 100 nF
-high-frequency output bypass. FB1 is removed so the ESP regulator output is
-not tied back to the RP2354B/panel 3.3 V rail. JP5 still isolates ESP_VCC.
+C54 provides 10 uF local input bypass and C56 adds 22 uF input bulk; C30 and
+C31 provide 100 uF bulk and 100 nF high-frequency output bypass. The 15 pF,
+100 nF and 4.7 uF capacitors use Basic 0402 parts, 1 uF uses Basic 0805, and
+larger values use the common 1206 land pattern. FB1 and JP5 are removed so the
+ESP regulator output is not tied back to the RP2354B/panel 3.3 V rail. U5 pin
+16, C18, C23 and J3 pin 1 are powered directly from this dedicated rail.
 
 ## TFT bias
 
@@ -16,18 +19,16 @@ The TFT bias follows the Waveshare RP2350-Touch-LCD-7 panel-voltage topology.
 - D6: B5819W rectifier.
 - C32/C33/C53: 10 uF, 1 uF and 100 nF input decoupling.
 - C37/C34: 22 uF and 100 nF AVDD output filtering.
-- AVDD feedback: fixed R47/R86 divider, using the Waveshare 33 k / 4.7 k
-  starting values (approximately 10.0 V). Change these fixed resistors if a
-  particular panel requires a different AVDD setting.
+- AVDD feedback: fixed R47/R86 divider, 36 k / 4.7 k, giving approximately
+  10.82 V for the specified 10.65-11.05 V window.
 - VGH: positive charge pump on the AP3012 switch node, current-limited by R80,
   rectified by the D14 BAT54S series pair, clamped by D16 and discharged by R83.
 - VGL: negative charge pump on the AP3012 switch node, current-limited by R81,
   rectified by the D19 BAT54S series pair, clamped by D21 and discharged by R84.
-- VCOM: unbuffered Waveshare-style divider R82/RV1/R85. R82 is 15 k,
-  RV1 is a 10 k trimmer, and R85 is 6.8 k. The trimmer wiper drives VCOM
-  directly, without an operational-amplifier buffer.
-- R91 and R92 are optional DNP 0402 footprints that replace the two halves
-  of RV1 after adjustment. Fit their measured fixed values, then remove RV1.
+- VCOM: two-resistor fixed divider R82=10 k and R85=5.1 k. No trimmer is
+  fitted. The nominal value is approximately 3.66 V, within 5% of the 3.8 V
+  panel target.
+- D22 is an unconnected, DNP spare BZT52C16 16 V zener footprint.
 - R87/C51 delay AP3012 startup.
 
 There is one zener footprint per gate rail. Build variants change D16/D21
@@ -35,9 +36,8 @@ values; they do not fit banks of parallel voltage-option footprints.
 D14/D19 use SOT-23 BAT54S packages. Their charge-pump topology follows the
 Waveshare RP2350-Touch-LCD-7 design and removes the former discrete diode pairs.
 
-VCOM tuning procedure: adjust RV1 for the panel, power down and remove RV1,
-measure its two end-to-wiper resistances, then fit those fixed values at
-R91 and R92.
+Both VCOM resistors are 0402 JLC Basic parts. Change their fixed values only if
+a different panel requires a different VCOM setting.
 
 TP1-TP4 provide labelled AVDD, VGH, VGL and VCOM measurement pads.
 
@@ -59,19 +59,23 @@ Current-setting resistor options:
 | --- | ---: | ---: | --- |
 | R57 | 1.1 ohm | 182 mA | Fit |
 | R58 | 1.2 ohm | 167 mA | DNP |
-| R59 | 1.4 ohm | 143 mA | DNP |
-| R60 | 0.68 ohm | 294 mA | DNP |
 
-Exactly one resistor is fitted. JP2 provides a hardware enable. The AP3032 has
-an internal open-load OVP threshold of approximately 27 V; the supported LED
-string design maximum is 24 V. Do not use a string that can approach the OVP
-threshold.
+Exactly one current-sense resistor is fitted. R61 is a 10 k pull-up from
+`BL_EN` to +5 V, so the AP3032 is enabled by default and the former JP2 jumper
+is removed. R93 places 5.1 k in series with the AP3032 pin-3 feedback input;
+the regulated sense node remains `LED_FB`. C55 provides local 100 nF input
+bypass at the AP3032 5 V pin.
 
-The 50-pin panel's integral LEDs connect directly through J4. There is no
-external backlight connector or panel/external LED selection jumper.
+The AP3032 has an internal open-load OVP threshold of approximately 27 V; the
+supported LED string design maximum is 24 V. Do not use a string that can
+approach the OVP threshold.
 
-R57-R60 use 0805 packages. Their worst-case dissipation is approximately
-59 mW with R60 at the 294 mA setting, giving adequate margin in 0805.
+The 50-pin panel's integral LEDs connect directly through J4. J6 is the external
+two-pin JST SM02B-BHSS backlight connector on the same output and feedback nets.
+There are no selection jumpers; connect either the panel LEDs or an external
+LED string, not both.
+
+R57 and R58 use 0805 packages. R57 dissipates approximately 36 mW at 182 mA.
 
 TP7 and TP8 expose VLED+ and the LED feedback node.
 
@@ -82,14 +86,17 @@ The local EJ080NA-05B datasheet verifies:
 | Rail | Panel requirement | Plan C setting |
 | --- | --- | --- |
 | DVDD | 3.3 V | 3.3 V |
-| AVDD | 10.2-10.6 V, 10.4 V typical | start with fixed R47=33 k, R86=4.7 k; adjust for the fitted panel |
-| VGH | 15.5-16.5 V | D16 = 16 V |
-| VGL | -7.5 to -6.5 V | D21 = 7.5 V |
-| VCOM | 3.5-4.5 V | trim RV1 |
+| AVDD | 10.65-11.05 V, 10.85 V typical | R47=36 k, R86=4.7 k, approximately 10.82 V |
+| VGH | 20-22 V, 21 V typical | D16 = BZT52C20, 20 V |
+| VGL | -6.5 to -4.5 V, -5.5 V typical | D21 = BZT52C5V6, -5.6 V |
+| VCOM | 3.6-4.0 V, 3.8 V typical | R82=10 k, R85=5.1 k, approximately 3.66 V |
 | LED current | 162-198 mA | R57 = 1.1 ohm, 182 mA |
 
 J4 pin order and RGB565 upper-bit mapping are verified. MODE is pulled high
-through R88 for DE mode; DITHB remains high.
+through R88 for DE mode; DITHB remains high. L/R and U/D each have two 0 ohm
+strap footprints: one to GND and one to 3.3 V, with only one fitted per input.
+VGH and VGL each have their 100 nF high-frequency bypass at the regulated rail,
+beside R83/R84.
 
 ## 10.1-inch panel audit
 

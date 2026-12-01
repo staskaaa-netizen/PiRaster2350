@@ -2,4 +2,5 @@
   (lib (name "PiRaster")(type "KiCad")(uri "${KIPRJMOD}/lib/PiRaster.pretty")(options "")(descr "PiRaster local footprints"))
   (lib (name "RPI_COMPILED")(type "KiCad")(uri "${KIPRJMOD}/lib/RPI_COMPILED.pretty")(options "")(descr "Retained reference footprint"))
   (lib (name "C2856838")(type "KiCad")(uri "${KIPRJMOD}/lib/C2856838.pretty")(options "")(descr "JLCPCB C2856838 FPC connector"))
+  (lib (name "C485339")(type "KiCad")(uri "${KIPRJMOD}/lib/C485339.pretty")(options "")(descr "JLCPCB C485339 JST BHS connector"))
 )

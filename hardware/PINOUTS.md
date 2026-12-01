@@ -32,7 +32,7 @@ DB25 ribbon mapping before fabrication.
 
 | Pin | Signal |
 | ---: | --- |
-| 1 | ESP_VCC |
+| 1 | +3V3_ESP |
 | 2 | GND |
 | 3 | ESP_CTS |
 | 4 | ESP_RTS / boot jumper |
@@ -68,6 +68,9 @@ available ER-TFT101-2 LVDS module.
 
 R88 pulls MODE high, selecting DE timing mode as in the Waveshare reference.
 
+L/R and U/D each have low and high 0 ohm strap footprints. Fit exactly one per
+signal for the required panel orientation.
+
 ## J5 - optional native HSTX LVDS
 
 | Pin | Net | Pin | Net |
@@ -84,7 +87,19 @@ R88 pulls MODE high, selecting DE timing mode as in the Waveshare reference.
 
 J5 is a 2x10, 2 mm-pitch vertical header and is DNP by default.
 
+## J6 - external LED backlight
+
+JST `SM02B-BHSS-1-TB(LF)(SN)`, 2-pin 3.5 mm right-angle SMD, LCSC C485339.
+
+| Pin | Signal |
+| ---: | --- |
+| 1 | LED+ (`LCD_LED_P`) |
+| 2 | LED- current feedback (`LED_FB`) |
+
+J6 and J4's integral-LED pins share the same nets. Connect only one LED load.
+
 ## J7 - USB-C programming and power
 
-USB 2.0 D+/D-, VBUS and ground are connected. CC1 and CC2 each have an
-independent 5.1 kohm sink pull-down (R17/R18). SBU pins remain unconnected.
+USB 2.0 D+/D−, VBUS and ground are connected. CC1 and CC2 each have an
+independent 5.1 kΩ sink pull-down (R17/R18). SBU pins remain unconnected.
+

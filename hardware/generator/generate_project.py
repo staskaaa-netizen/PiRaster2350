@@ -1,4 +1,4 @@
-from __future__ import annotations
+﻿from __future__ import annotations
 
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -30,7 +30,7 @@ import pcbnew
 
 
 PROJECT = Path(__file__).resolve().parents[1]
-ROOT = PROJECT if (PROJECT / "reference").is_dir() else PROJECT.parent
+ROOT = PROJECT.parent
 PROJECT.mkdir(parents=True, exist_ok=True)
 SCHEMATIC = Path(
     os.environ.get("PIRASTER_SCHEMATIC", PROJECT / "PiRaster2350.kicad_sch")
@@ -202,16 +202,6 @@ def build_parts() -> list[Part]:
             description="External QSPI flash footprint; DNP with RP2354B",
         ),
         core_part(
-            "U4",
-            "W25Q128JVSIQ",
-            "Memory_Flash:W25Q128JVS",
-            "Package_SO:SOIC-8_5.3x5.3mm_P1.27mm",
-            (85, 235),
-            (35, 46),
-            dnp=True,
-            description="Optional second QSPI device footprint; DNP",
-        ),
-        core_part(
             "J7",
             "USB-C programming and power",
             "Connector:USB_C_Receptacle_USB2.0_16P",
@@ -219,15 +209,6 @@ def build_parts() -> list[Part]:
             (230, 40),
             (105, 9),
             description="USB 2.0 USB-C device port",
-        ),
-        core_part(
-            "J8",
-            "SWD",
-            "Connector_Generic:Conn_01x03",
-            "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
-            (290, 40),
-            (122, 80),
-            description="SWDIO, SWCLK and ground",
         ),
         core_part(
             "X1",
@@ -251,7 +232,7 @@ def build_parts() -> list[Part]:
             "SW1",
             "BOOTSEL",
             "Switch:SW_Push",
-            "Button_Switch_SMD:SW_SPST_TL3342",
+            "Button_Switch_SMD:SW_SPST_TS-1088-xR020",
             (280, 150),
             (52, 61),
             description="BOOTSEL push button",
@@ -260,7 +241,7 @@ def build_parts() -> list[Part]:
             "SW2",
             "RESET",
             "Switch:SW_Push",
-            "Button_Switch_SMD:SW_SPST_TL3342",
+            "Button_Switch_SMD:SW_SPST_TS-1088-xR020",
             (315, 150),
             (82, 61),
             description="RP2350 RUN/reset push button",
@@ -268,28 +249,26 @@ def build_parts() -> list[Part]:
     ]
 
     core_values = {
-        "C1": ("10u", "Capacitor_SMD:C_0805_2012Metric"),
-        "C2": ("100n", "Capacitor_SMD:C_0402_1005Metric"),
-        "C3": ("15p", "Capacitor_SMD:C_0402_1005Metric"),
-        "C4": ("15p", "Capacitor_SMD:C_0402_1005Metric"),
-        "C5": ("10u", "Capacitor_SMD:C_0805_2012Metric"),
-        "C6": ("4.7u", "Capacitor_SMD:C_0402_1005Metric"),
-        "C7": ("4.7u", "Capacitor_SMD:C_0402_1005Metric"),
-        "C8": ("100n", "Capacitor_SMD:C_0402_1005Metric"),
-        "C9": ("4.7u", "Capacitor_SMD:C_0402_1005Metric"),
-        "C10": ("100n", "Capacitor_SMD:C_0402_1005Metric"),
-        "C11": ("100n", "Capacitor_SMD:C_0402_1005Metric"),
-        "C12": ("100n", "Capacitor_SMD:C_0402_1005Metric"),
-        "C13": ("100n", "Capacitor_SMD:C_0402_1005Metric"),
-        "C14": ("100n", "Capacitor_SMD:C_0402_1005Metric"),
-        "C15": ("100n", "Capacitor_SMD:C_0402_1005Metric"),
-        "C16": ("100n", "Capacitor_SMD:C_0402_1005Metric"),
-        "C17": ("100n", "Capacitor_SMD:C_0402_1005Metric"),
-        "C18": ("100n", "Capacitor_SMD:C_0402_1005Metric"),
-        "C19": ("10u", "Capacitor_SMD:C_0805_2012Metric"),
-        "C20": ("100n", "Capacitor_SMD:C_0402_1005Metric"),
-        "C21": ("100n", "Capacitor_SMD:C_0402_1005Metric"),
-        "C22": ("100n", "Capacitor_SMD:C_0402_1005Metric"),
+        "C1": ("10u", "Capacitor_SMD:C_1206_3216Metric"),
+        "C2": ("100n", "Capacitor_SMD:C_1206_3216Metric"),
+        "C3": ("15p", "Capacitor_SMD:C_1206_3216Metric"),
+        "C4": ("15p", "Capacitor_SMD:C_1206_3216Metric"),
+        "C5": ("10u", "Capacitor_SMD:C_1206_3216Metric"),
+        "C6": ("4.7u", "Capacitor_SMD:C_1206_3216Metric"),
+        "C7": ("4.7u", "Capacitor_SMD:C_1206_3216Metric"),
+        "C8": ("100n", "Capacitor_SMD:C_1206_3216Metric"),
+        "C9": ("4.7u", "Capacitor_SMD:C_1206_3216Metric"),
+        "C10": ("100n", "Capacitor_SMD:C_1206_3216Metric"),
+        "C11": ("100n", "Capacitor_SMD:C_1206_3216Metric"),
+        "C12": ("100n", "Capacitor_SMD:C_1206_3216Metric"),
+        "C13": ("100n", "Capacitor_SMD:C_1206_3216Metric"),
+        "C14": ("100n", "Capacitor_SMD:C_1206_3216Metric"),
+        "C15": ("100n", "Capacitor_SMD:C_1206_3216Metric"),
+        "C17": ("100n", "Capacitor_SMD:C_1206_3216Metric"),
+        "C18": ("100n", "Capacitor_SMD:C_1206_3216Metric"),
+        "C19": ("10u", "Capacitor_SMD:C_1206_3216Metric"),
+        "C20": ("100n", "Capacitor_SMD:C_1206_3216Metric"),
+        "C21": ("100n", "Capacitor_SMD:C_1206_3216Metric"),
     }
     core_resistors = {
         "R1": "10k",
@@ -301,8 +280,6 @@ def build_parts() -> list[Part]:
         "R8": "27",
         "R9": "0",
         "R10": "0",
-        "R11": "0",
-        "R13": "10k",
     }
     core_passive_positions = {
         "C1": ((145, 240), (22, 17)),
@@ -320,13 +297,11 @@ def build_parts() -> list[Part]:
         "C13": ((185, 205), (84, 45)),
         "C14": ((55, 335), (54, 51)),
         "C15": ((205, 285), (82, 51)),
-        "C16": ((75, 330), (58, 54)),
         "C17": ((205, 330), (62, 54)),
         "C18": ((110, 360), (66, 54)),
         "C19": ((230, 235), (34, 14)),
         "C20": ((220, 115), (72, 16)),
         "C21": ((250, 115), (76, 16)),
-        "C22": ((105, 115), (61, 28)),
     }
     core_resistor_positions = {
         "R1": ((25, 145), (41, 25)),
@@ -338,8 +313,6 @@ def build_parts() -> list[Part]:
         "R8": ((260, 90), (98, 20)),
         "R9": ((25, 190), (40, 30)),
         "R10": ((25, 220), (40, 33)),
-        "R11": ((25, 280), (44, 38)),
-        "R13": ((25, 310), (44, 41)),
     }
 
     for index, (ref, (value, footprint)) in enumerate(core_values.items()):
@@ -355,6 +328,7 @@ def build_parts() -> list[Part]:
                 description="Reference-core decoupling or timing capacitor",
             )
         )
+    next(part for part in parts if part.ref == "C18").pins["1"] = "+3V3_ESP"
     for ref, value in core_resistors.items():
         sch_pos, pcb_pos = core_resistor_positions[ref]
         parts.append(
@@ -365,7 +339,7 @@ def build_parts() -> list[Part]:
                 "Resistor_SMD:R_0402_1005Metric",
                 sch_pos,
                 pcb_pos,
-                dnp=ref in {"R9", "R10", "R11", "R13"},
+                dnp=ref in {"R9", "R10"},
                 description="Reference-core resistor; DNP where external flash is not fitted",
             )
         )
@@ -376,7 +350,6 @@ def build_parts() -> list[Part]:
         "C19": {**CORE_NETS["C19"]},
         "U2": {**CORE_NETS["U2"]},
         "U3": {**CORE_NETS["U3"]},
-        "U4": {**CORE_NETS["U4"]},
         "SW1": {**CORE_NETS["SW1"]},
         "SW2": {**CORE_NETS["SW2"]},
         "X1": {**CORE_NETS["X1"]},
@@ -455,11 +428,63 @@ def build_parts() -> list[Part]:
                 "C23",
                 "100n",
                 "Device:C",
-                "Capacitor_SMD:C_0402_1005Metric",
-                {"1": "+3V3", "2": "GND"},
+                "Capacitor_SMD:C_1206_3216Metric",
+                {"1": "+3V3_ESP", "2": "GND"},
                 sch_pos=(455, 250),
                 pcb_pos=(29, 39),
-                description="U7 decoupling",
+                description="Video-input buffer decoupling on dedicated +3V3_ESP",
+            ),
+        ]
+    )
+    parts.extend(
+        [
+            Part(
+                "R96",
+                "1k",
+                "Device:R",
+                "Resistor_SMD:R_0402_1005Metric",
+                {"1": "GPIO3", "2": "STATUS_RED_A"},
+                sch_pos=(380, 80),
+                pcb_pos=(138.0, 75.0),
+                description="Red status LED series resistor",
+                mpn="0402WGF1001TCE",
+                lcsc="C11702",
+            ),
+            Part(
+                "D23",
+                "RED",
+                "Device:LED",
+                "LED_SMD:LED_0805_2012Metric",
+                {"2": "STATUS_RED_A", "1": "GND"},
+                sch_pos=(420, 80),
+                pcb_pos=(141.0, 75.0),
+                description="Red status LED on GPIO3, active high",
+                mpn="NCD0805R1",
+                lcsc="C84256",
+            ),
+            Part(
+                "R97",
+                "1k",
+                "Device:R",
+                "Resistor_SMD:R_0402_1005Metric",
+                {"1": "GPIO4", "2": "STATUS_GREEN_A"},
+                sch_pos=(460, 80),
+                pcb_pos=(138.0, 79.0),
+                description="Green status LED series resistor",
+                mpn="0402WGF1001TCE",
+                lcsc="C11702",
+            ),
+            Part(
+                "D24",
+                "GREEN",
+                "Device:LED",
+                "LED_SMD:LED_0805_2012Metric",
+                {"2": "STATUS_GREEN_A", "1": "GND"},
+                sch_pos=(500, 80),
+                pcb_pos=(141.0, 79.0),
+                description="Green status LED on GPIO4, active high",
+                mpn="KT-0805G",
+                lcsc="C2297",
             ),
         ]
     )
@@ -659,6 +684,28 @@ def build_parts() -> list[Part]:
                 description="Panel U/D fixed low, standard vertical scan",
             ),
             Part(
+                "R94",
+                "0R",
+                "Device:R",
+                "Resistor_SMD:R_0402_1005Metric",
+                {"1": "LCD_LR", "2": "+3V3"},
+                sch_pos=(840, 610),
+                pcb_pos=(54.0, 65.0),
+                dnp=True,
+                description="Optional L/R high strap; fit instead of R89",
+            ),
+            Part(
+                "R95",
+                "0R",
+                "Device:R",
+                "Resistor_SMD:R_0402_1005Metric",
+                {"1": "LCD_UD", "2": "+3V3"},
+                sch_pos=(880, 610),
+                pcb_pos=(54.0, 66.397),
+                dnp=True,
+                description="Optional U/D high strap; fit instead of R90",
+            ),
+            Part(
                 "R42",
                 "10k",
                 "Device:R",
@@ -682,7 +729,7 @@ def build_parts() -> list[Part]:
                 "C47",
                 "100n",
                 "Device:C",
-                "Capacitor_SMD:C_0402_1005Metric",
+                "Capacitor_SMD:C_1206_3216Metric",
                 {"1": "LCD_RESET", "2": "GND"},
                 sch_pos=(810, 650),
                 pcb_pos=(60, 85),
@@ -752,7 +799,7 @@ def build_parts() -> list[Part]:
                     "13": "RS232_RXD",
                     "14": "RS232_TXD",
                     "15": "GND",
-                    "16": "+3V3",
+                    "16": "+3V3_ESP",
                 },
                 sch_pos=(260, 560),
                 pcb_pos=(28, 60),
@@ -775,7 +822,7 @@ def build_parts() -> list[Part]:
                 ref,
                 value,
                 "Device:C",
-                "Capacitor_SMD:C_0603_1608Metric",
+                "Capacitor_SMD:C_1206_3216Metric",
                 {"1": net_a, "2": net_b},
                 sch_pos=(300 + index * 25, 650),
                 pcb_pos=(30 + index * 4, 66),
@@ -787,7 +834,7 @@ def build_parts() -> list[Part]:
             "C29",
             "100n",
             "Device:C",
-            "Capacitor_SMD:C_0402_1005Metric",
+            "Capacitor_SMD:C_1206_3216Metric",
             {"1": "+3V3", "2": "GND"},
             sch_pos=(400, 650),
             pcb_pos=(42, 66),
@@ -796,7 +843,7 @@ def build_parts() -> list[Part]:
     )
 
     esp_pins = {
-        "1": "ESP_VCC",
+        "1": "+3V3_ESP",
         "2": "GND",
         "3": "ESP_CTS",
         "4": "ESP_RTS",
@@ -838,21 +885,21 @@ def build_parts() -> list[Part]:
                 "C54",
                 "10u",
                 "Device:C",
-                "Capacitor_SMD:C_0805_2012Metric",
+                "Capacitor_SMD:C_1206_3216Metric",
                 {"1": "+5V", "2": "GND"},
                 sch_pos=(300, 740),
                 pcb_pos=(204.0, 30.0),
                 description="AMS1117 ESP-regulator input bypass",
             ),
             Part(
-                "JP5",
-                "ESP POWER",
-                "Connector_Generic:Conn_01x03",
-                "Jumper:SolderJumper-3_P1.3mm_Open_Pad1.0x1.5mm_NumberLabels",
-                {"1": "+3V3_ESP", "2": "ESP_VCC", "3": "GND"},
-                sch_pos=(330, 740),
-                pcb_pos=(49, 17),
-                description="Select ESP power or disabled",
+                "C56",
+                "22u",
+                "Device:C",
+                "Capacitor_SMD:C_1206_3216Metric",
+                {"1": "+5V", "2": "GND"},
+                sch_pos=(340, 740),
+                pcb_pos=(124.5, 38.0),
+                description="AMS1117 additional input bulk capacitor",
             ),
             Part(
                 "JP6",
@@ -865,10 +912,30 @@ def build_parts() -> list[Part]:
                 description="Optional ESP boot strap",
             ),
             Part(
+                "JP8",
+                "GPIO46 GND",
+                "Connector_Generic:Conn_01x02",
+                "Jumper:SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm",
+                {"1": "GPIO46_ADC6", "2": "GND"},
+                sch_pos=(530, 740),
+                pcb_pos=(140.0, 75.0),
+                description="Open solder jumper from GPIO46 to GND",
+            ),
+            Part(
+                "JP7",
+                "GPIO47 GND",
+                "Connector_Generic:Conn_01x02",
+                "Jumper:SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm",
+                {"1": "GPIO47_ADC7", "2": "GND"},
+                sch_pos=(570, 740),
+                pcb_pos=(140.0, 80.0),
+                description="Open solder jumper from GPIO47 to GND",
+            ),
+            Part(
                 "C30",
-                "220u",
+                "100u",
                 "Device:C",
-                "Capacitor_SMD:C_1210_3225Metric",
+                "Capacitor_SMD:C_1206_3216Metric",
                 {"1": "+3V3_ESP", "2": "GND"},
                 sch_pos=(410, 740),
                 pcb_pos=(45, 21),
@@ -878,7 +945,7 @@ def build_parts() -> list[Part]:
                 "C31",
                 "100n",
                 "Device:C",
-                "Capacitor_SMD:C_0402_1005Metric",
+                "Capacitor_SMD:C_1206_3216Metric",
                 {"1": "+3V3_ESP", "2": "GND"},
                 sch_pos=(450, 740),
                 pcb_pos=(55, 20),
@@ -921,35 +988,34 @@ def build_parts() -> list[Part]:
     panel_bias_parts = [
         ("L3", "22u", "Device:L", "Inductor_SMD:L_1210_3225Metric", {"1": "+5V", "2": "TFT_AVDD_SW"}, (195.265, 28.167)),
         ("D6", "B5819W", "Device:D_Schottky", "Diode_SMD:D_SOD-123", {"2": "TFT_AVDD_SW", "1": "LCD_AVDD"}, (188.265, 27.167)),
-        ("C32", "10u", "Device:C", "Capacitor_SMD:C_1210_3225Metric", {"1": "+5V", "2": "GND"}, (188.265, 56.167)),
-        ("C33", "1u", "Device:C", "Capacitor_SMD:C_0805_2012Metric", {"1": "+5V", "2": "GND"}, (193.265, 53.167)),
-        ("C53", "100n", "Device:C", "Capacitor_SMD:C_0402_1005Metric", {"1": "+5V", "2": "GND"}, (196.265, 53.167)),
-        ("R47", "33k", "Device:R", "Resistor_SMD:R_0402_1005Metric", {"1": "LCD_AVDD", "2": "LCD_AVDD_FB"}, (206.265, 39.167)),
+        ("C32", "10u", "Device:C", "Capacitor_SMD:C_1206_3216Metric", {"1": "+5V", "2": "GND"}, (188.265, 56.167)),
+        ("C33", "1u", "Device:C", "Capacitor_SMD:C_1206_3216Metric", {"1": "+5V", "2": "GND"}, (193.265, 53.167)),
+        ("C53", "100n", "Device:C", "Capacitor_SMD:C_1206_3216Metric", {"1": "+5V", "2": "GND"}, (196.265, 53.167)),
+        ("R47", "36k", "Device:R", "Resistor_SMD:R_0402_1005Metric", {"1": "LCD_AVDD", "2": "LCD_AVDD_FB"}, (206.265, 39.167)),
         ("R86", "4.7k", "Device:R", "Resistor_SMD:R_0402_1005Metric", {"1": "LCD_AVDD_FB", "2": "GND"}, (201.265, 56.167)),
-        ("C37", "22u", "Device:C", "Capacitor_SMD:C_1210_3225Metric", {"1": "LCD_AVDD", "2": "GND"}, (181.265, 45.167)),
-        ("C34", "100n", "Device:C", "Capacitor_SMD:C_0402_1005Metric", {"1": "LCD_AVDD", "2": "GND"}, (181.265, 28.167)),
-        ("C38", "100n", "Device:C", "Capacitor_SMD:C_0805_2012Metric", {"1": "TFT_AVDD_SW", "2": "LCD_VGH_PUMP"}, (183.265, 23.167)),
+        ("C37", "22u", "Device:C", "Capacitor_SMD:C_1206_3216Metric", {"1": "LCD_AVDD", "2": "GND"}, (181.265, 45.167)),
+        ("C34", "100n", "Device:C", "Capacitor_SMD:C_1206_3216Metric", {"1": "LCD_AVDD", "2": "GND"}, (181.265, 28.167)),
+        ("C38", "100n", "Device:C", "Capacitor_SMD:C_1206_3216Metric", {"1": "TFT_AVDD_SW", "2": "LCD_VGH_PUMP"}, (183.265, 23.167)),
         ("D14", "BAT54S", "Device:D_Schottky_Dual_Series_AKC", "Package_TO_SOT_SMD:SOT-23", {"1": "LCD_AVDD", "3": "LCD_VGH_PUMP", "2": "LCD_VGH_RAW"}, (188.265, 33.167)),
-        ("C41", "1u", "Device:C", "Capacitor_SMD:C_0805_2012Metric", {"1": "LCD_VGH_RAW", "2": "GND"}, (200.265, 30.167)),
-        ("C43", "100n", "Device:C", "Capacitor_SMD:C_0402_1005Metric", {"1": "LCD_VGH_RAW", "2": "GND"}, (188.265, 22.167)),
+        ("C41", "1u", "Device:C", "Capacitor_SMD:C_1206_3216Metric", {"1": "LCD_VGH_RAW", "2": "GND"}, (200.265, 30.167)),
+        ("C43", "100n", "Device:C", "Capacitor_SMD:C_1206_3216Metric", {"1": "LCD_VGH", "2": "GND"}, (90.0, 39.218)),
         ("R80", "1k", "Device:R", "Resistor_SMD:R_0402_1005Metric", {"1": "LCD_VGH_RAW", "2": "LCD_VGH"}, (199.265, 48.167)),
-        ("D16", "BZT52C16", "Device:D_Zener", "Diode_SMD:D_SOD-123", {"1": "LCD_VGH", "2": "GND"}, (182.265, 50.167)),
+        ("D16", "BZT52C20", "Device:D_Zener", "Diode_SMD:D_SOD-123", {"1": "LCD_VGH", "2": "GND"}, (182.265, 50.167)),
         ("R83", "100k", "Device:R", "Resistor_SMD:R_0402_1005Metric", {"1": "LCD_VGH", "2": "GND"}, (206.265, 53.167)),
-        ("C39", "100n", "Device:C", "Capacitor_SMD:C_0805_2012Metric", {"1": "TFT_AVDD_SW", "2": "LCD_VGL_PUMP"}, (193.265, 23.167)),
+        ("C39", "100n", "Device:C", "Capacitor_SMD:C_1206_3216Metric", {"1": "TFT_AVDD_SW", "2": "LCD_VGL_PUMP"}, (193.265, 23.167)),
         ("D19", "BAT54S", "Device:D_Schottky_Dual_Series_AKC", "Package_TO_SOT_SMD:SOT-23", {"1": "LCD_VGL_RAW", "3": "LCD_VGL_PUMP", "2": "GND"}, (194.265, 33.167)),
-        ("C40", "1u", "Device:C", "Capacitor_SMD:C_0805_2012Metric", {"1": "LCD_VGL_RAW", "2": "GND"}, (188.265, 52.167)),
-        ("C42", "100n", "Device:C", "Capacitor_SMD:C_0402_1005Metric", {"1": "LCD_VGL_RAW", "2": "GND"}, (206.265, 36.167)),
+        ("C40", "1u", "Device:C", "Capacitor_SMD:C_1206_3216Metric", {"1": "LCD_VGL_RAW", "2": "GND"}, (188.265, 52.167)),
+        ("C42", "100n", "Device:C", "Capacitor_SMD:C_1206_3216Metric", {"1": "LCD_VGL", "2": "GND"}, (90.0, 33.325)),
         ("R81", "1k", "Device:R", "Resistor_SMD:R_0402_1005Metric", {"1": "LCD_VGL_RAW", "2": "LCD_VGL"}, (194.265, 56.167)),
-        ("D21", "BZT52C7V5", "Device:D_Zener", "Diode_SMD:D_SOD-123", {"2": "LCD_VGL", "1": "GND"}, (188.265, 59.167)),
+        ("D21", "BZT52C5V6", "Device:D_Zener", "Diode_SMD:D_SOD-123", {"2": "LCD_VGL", "1": "GND"}, (188.265, 59.167)),
+        ("D22", "BZT52C16", "Device:D_Zener", "Diode_SMD:D_SOD-123", {}, (76.5, 65.5)),
         ("R84", "100k", "Device:R", "Resistor_SMD:R_0402_1005Metric", {"1": "LCD_VGL", "2": "GND"}, (174.265, 55.167)),
-        ("R82", "15k", "Device:R", "Resistor_SMD:R_0402_1005Metric", {"1": "LCD_AVDD", "2": "LCD_VCOM_SET"}, (176.265, 28.167)),
-        ("R85", "6.8k", "Device:R", "Resistor_SMD:R_0402_1005Metric", {"1": "LCD_VCOM_MID", "2": "GND"}, (176.265, 32.167)),
-        ("R91", "TBD", "Device:R", "Resistor_SMD:R_0402_1005Metric", {"1": "LCD_VCOM_SET", "2": "LCD_VCOM"}, (145.0, 43.5)),
-        ("R92", "TBD", "Device:R", "Resistor_SMD:R_0402_1005Metric", {"1": "LCD_VCOM", "2": "LCD_VCOM_MID"}, (145.0, 47.5)),
-        ("C44", "100n", "Device:C", "Capacitor_SMD:C_0402_1005Metric", {"1": "LCD_AVDD", "2": "GND"}, (176.265, 36.167)),
-        ("C45", "1u", "Device:C", "Capacitor_SMD:C_0805_2012Metric", {"1": "LCD_VCOM", "2": "GND"}, (176.265, 48.167)),
+        ("R82", "10k", "Device:R", "Resistor_SMD:R_0402_1005Metric", {"1": "LCD_AVDD", "2": "LCD_VCOM"}, (176.265, 28.167)),
+        ("R85", "5.1k", "Device:R", "Resistor_SMD:R_0402_1005Metric", {"1": "LCD_VCOM", "2": "GND"}, (176.265, 32.167)),
+        ("C44", "100n", "Device:C", "Capacitor_SMD:C_1206_3216Metric", {"1": "LCD_AVDD", "2": "GND"}, (176.265, 36.167)),
+        ("C45", "1u", "Device:C", "Capacitor_SMD:C_1206_3216Metric", {"1": "LCD_VCOM", "2": "GND"}, (176.265, 48.167)),
         ("R87", "10k", "Device:R", "Resistor_SMD:R_0402_1005Metric", {"1": "+5V", "2": "TFT_BIAS_EN"}, (192.265, 45.167)),
-        ("C51", "1u", "Device:C", "Capacitor_SMD:C_0805_2012Metric", {"1": "TFT_BIAS_EN", "2": "GND"}, (195.265, 45.167)),
+        ("C51", "1u", "Device:C", "Capacitor_SMD:C_1206_3216Metric", {"1": "TFT_BIAS_EN", "2": "GND"}, (195.265, 45.167)),
     ]
     for index, (ref, value, lib_id, footprint, pins, board_pos) in enumerate(
         panel_bias_parts
@@ -967,39 +1033,26 @@ def build_parts() -> list[Part]:
         if ref == "D6":
             part.mpn = "B5819W SL"
             part.lcsc = "C8598"
-        elif ref in {"R91", "R92"}:
-            part.dnp = True
-            part.description = (
-                "Optional fixed VCOM-divider resistor; fit after tuning and "
-                "remove RV1"
-            )
+        elif ref in {"R82", "R85"}:
+            mpn_lcsc = {
+                "R82": ("0402WGF1002TCE", "C25744"),
+                "R85": ("0402WGF5101TCE", "C25905"),
+            }
+            part.mpn, part.lcsc = mpn_lcsc[ref]
+            part.description = "Fixed low-impedance VCOM divider resistor"
         elif ref in {"D14", "D19"}:
             part.mpn = "BAT54S"
             part.lcsc = "C19726"
         elif ref == "D16":
-            part.mpn, part.lcsc = "BZT52C16", "C2105"
+            part.mpn, part.lcsc = "BZT52C20", "C2107"
         elif ref == "D21":
-            part.mpn, part.lcsc = "BZT52C7V5", "C2121"
+            part.mpn, part.lcsc = "BZT52C5V6", "C2119"
+        elif ref == "D22":
+            part.dnp = True
+            part.mpn, part.lcsc = "BZT52C16", "C2105"
+            part.description = "Unconnected spare 16 V VGH zener option; DNP"
         parts.append(part)
 
-    parts.extend(
-        [
-            Part(
-                "RV1",
-                "10k",
-                "Device:R_Potentiometer_Trim",
-                "Potentiometer_THT:Potentiometer_Bourns_3296W_Vertical",
-                {
-                    "1": "LCD_VCOM_SET",
-                    "2": "LCD_VCOM",
-                    "3": "LCD_VCOM_MID",
-                },
-                sch_pos=(1050, 450),
-                pcb_pos=(188.265, 39.167),
-                description="Waveshare-style direct VCOM adjustment",
-            ),
-        ]
-    )
     for index, (ref, value, net) in enumerate(
         [
             ("TP1", "AVDD", "LCD_AVDD"),
@@ -1037,7 +1090,7 @@ def build_parts() -> list[Part]:
                 {
                     "1": "LED_BOOST_SW",
                     "2": "GND",
-                    "3": "LED_FB",
+                    "3": "LED_FB_IC",
                     "4": "BL_EN",
                     "5": "LCD_LED_P",
                     "6": "+5V",
@@ -1074,7 +1127,7 @@ def build_parts() -> list[Part]:
                 "C46",
                 "10u",
                 "Device:C",
-                "Capacitor_SMD:C_1210_3225Metric",
+                "Capacitor_SMD:C_1206_3216Metric",
                 {"1": "+5V", "2": "GND"},
                 sch_pos=(560, 700),
                 pcb_pos=(128, 68),
@@ -1084,7 +1137,7 @@ def build_parts() -> list[Part]:
                 "C47",
                 "1u",
                 "Device:C",
-                "Capacitor_SMD:C_0805_2012Metric",
+                "Capacitor_SMD:C_1206_3216Metric",
                 {"1": "LCD_LED_P", "2": "GND"},
                 sch_pos=(620, 730),
                 pcb_pos=(128, 62),
@@ -1094,7 +1147,7 @@ def build_parts() -> list[Part]:
                 "C52",
                 "100n",
                 "Device:C",
-                "Capacitor_SMD:C_0402_1005Metric",
+                "Capacitor_SMD:C_1206_3216Metric",
                 {"1": "LCD_LED_P", "2": "GND"},
                 sch_pos=(650, 730),
                 pcb_pos=(130, 62),
@@ -1111,16 +1164,6 @@ def build_parts() -> list[Part]:
             part.ref = "C48"
     parts.extend(
         [
-            Part(
-                "JP2",
-                "BL ENABLE",
-                "Connector_Generic:Conn_01x02",
-                "Jumper:SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm",
-                {"1": "+5V", "2": "BL_EN"},
-                sch_pos=(680, 700),
-                pcb_pos=(118, 60),
-                description="Solder-selected hardware backlight enable",
-            ),
             Part(
                 "R57",
                 "1.1",
@@ -1143,36 +1186,47 @@ def build_parts() -> list[Part]:
                 description="LED current setting, 167 mA; alternative",
             ),
             Part(
-                "R59",
-                "1.4",
+                "R93",
+                "5.1k",
                 "Device:R",
-                "Resistor_SMD:R_0805_2012Metric",
-                {"1": "LED_FB", "2": "GND"},
+                "Resistor_SMD:R_0402_1005Metric",
+                {"1": "LED_FB", "2": "LED_FB_IC"},
                 sch_pos=(560, 760),
-                pcb_pos=(136, 69),
-                dnp=True,
-                description="LED current setting, 143 mA; alternative",
-            ),
-            Part(
-                "R60",
-                "0.68",
-                "Device:R",
-                "Resistor_SMD:R_0805_2012Metric",
-                {"1": "LED_FB", "2": "GND"},
-                sch_pos=(590, 760),
-                pcb_pos=(138, 69),
-                dnp=True,
-                description="LED current setting, 294 mA; alternative",
+                pcb_pos=(95.0, 75.8),
+                description="AP3032 feedback input series filter",
             ),
             Part(
                 "R61",
-                "100k",
+                "10k",
                 "Device:R",
                 "Resistor_SMD:R_0402_1005Metric",
-                {"1": "BL_EN", "2": "GND"},
+                {"1": "+5V", "2": "BL_EN"},
                 sch_pos=(620, 760),
                 pcb_pos=(120, 60),
-                description="Backlight enable pull-down",
+                description="Backlight enable pull-up; AP3032 enabled by default",
+            ),
+            Part(
+                "C55",
+                "100n",
+                "Device:C",
+                "Capacitor_SMD:C_1206_3216Metric",
+                {"1": "+5V", "2": "GND"},
+                sch_pos=(650, 760),
+                pcb_pos=(95.3, 74.0),
+                description="AP3032 local 5 V input bypass",
+            ),
+            Part(
+                "J6",
+                "LED BACKLIGHT",
+                "Connector_Generic:Conn_01x02",
+                "C485339:CONN-SMD_SM02B-BHSS-1-TB",
+                {"1": "LCD_LED_P", "2": "LED_FB"},
+                sch_pos=(680, 760),
+                pcb_pos=(120.8364, 81.8703),
+                rotation=90,
+                description="JST SM02B-BHSS external LED backlight connector",
+                mpn="SM02B-BHSS-1-TB",
+                lcsc="C485339",
             ),
         ]
     )
@@ -1180,17 +1234,6 @@ def build_parts() -> list[Part]:
     # Main input power and ESP rail.
     parts.extend(
         [
-            Part(
-                "J9",
-                "ALT +5V",
-                "Connector_Generic:Conn_01x02",
-                "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
-                {"1": "+5V_IN_ALT", "2": "GND"},
-                sch_pos=(40, 700),
-                pcb_pos=(8, 78),
-                rotation=90,
-                description="Alternative 5 V input; diode-OR protected",
-            ),
             Part(
                 "D1",
                 "SS34",
@@ -1200,16 +1243,6 @@ def build_parts() -> list[Part]:
                 sch_pos=(80, 760),
                 pcb_pos=(16, 23),
                 description="Main input ORing diode",
-            ),
-            Part(
-                "D2",
-                "SS34",
-                "Device:D_Schottky",
-                "Diode_SMD:D_SMA",
-                {"2": "+5V_IN_ALT", "1": "+5V_RAW"},
-                sch_pos=(110, 760),
-                pcb_pos=(16, 28),
-                description="Alternative input ORing diode",
             ),
             Part(
                 "F1",
@@ -1233,9 +1266,9 @@ def build_parts() -> list[Part]:
             ),
             Part(
                 "C49",
-                "220u",
+                "100u",
                 "Device:C",
-                "Capacitor_SMD:C_1210_3225Metric",
+                "Capacitor_SMD:C_1206_3216Metric",
                 {"1": "+5V", "2": "GND"},
                 sch_pos=(200, 760),
                 pcb_pos=(25, 17),
@@ -1245,7 +1278,7 @@ def build_parts() -> list[Part]:
                 "C50",
                 "22u",
                 "Device:C",
-                "Capacitor_SMD:C_1210_3225Metric",
+                "Capacitor_SMD:C_1206_3216Metric",
                 {"1": "+3V3", "2": "GND"},
                 sch_pos=(230, 760),
                 pcb_pos=(38, 20),
@@ -1253,26 +1286,6 @@ def build_parts() -> list[Part]:
             ),
         ]
     )
-
-    button_map = [
-        (3, "MENU/BACK", "GPIO43"),
-        (4, "+", "GPIO44"),
-        (5, "-", "GPIO45"),
-        (6, "OK", "GPIO46"),
-    ]
-    for index, label, gpio in button_map:
-        parts.append(
-            Part(
-                f"SW{index}",
-                label,
-                "Switch:SW_Push",
-                "Button_Switch_SMD:SW_SPST_TL3342",
-                {"1": "GND", "2": gpio},
-                sch_pos=(900 + (index - 3) * 40, 900),
-                pcb_pos=(170 + (index - 3) * 10, 90),
-                description=f"User button {label} on {gpio}",
-            )
-        )
 
     # Core connector mappings use footprints/pin names that are convenient in
     # KiCad's standard symbol library while matching the reference circuit.
@@ -1318,8 +1331,6 @@ def build_parts() -> list[Part]:
             ),
         ]
     )
-    j8 = next(part for part in parts if part.ref == "J8")
-    j8.pins = {"1": "SWCLK", "2": "GND", "3": "SWD"}
     next(part for part in parts if part.ref == "SW1").pins = {
         "1": "GND",
         "2": "USB_BOOT_N",
@@ -1328,6 +1339,23 @@ def build_parts() -> list[Part]:
         "1": "Net-(R4-Pad1)",
         "2": "RUN",
     }
+    for reference in ("SW1", "SW2"):
+        part = next(part for part in parts if part.ref == reference)
+        part.mpn = "TS-1088-AR02016"
+        part.lcsc = "C720477"
+    l1 = next(part for part in parts if part.ref == "L1")
+    l1.mpn = "CKCS201610-3.3uH/M"
+    l1.lcsc = "C5120855"
+    l3 = next(part for part in parts if part.ref == "L3")
+    l3.mpn = "LQH32PN220MN0L"
+    l3.lcsc = "C113081"
+    l6 = next(part for part in parts if part.ref == "L6")
+    l6.mpn = "TFM322512ALVA100MTAA"
+    l6.lcsc = "C1882517"
+    for reference in ("C30", "C49"):
+        capacitor = next(part for part in parts if part.ref == reference)
+        capacitor.mpn = "GRM31CR61A107MEA8L"
+        capacitor.lcsc = "C883598"
     direct_gpio_map = {
         "GPIO20": "LCD_DCLK",
         "GPIO21": "LCD_R3",
@@ -1351,11 +1379,37 @@ def build_parts() -> list[Part]:
         "GPIO39": "LCD_DE",
     }
     u1 = next(part for part in parts if part.ref == "U1")
+    u1.pins.pop("33", None)
+    u1.pins.pop("34", None)
+    for pin, net in list(u1.pins.items()):
+        if net in {"GPIO43", "GPIO44", "GPIO45"}:
+            u1.pins.pop(pin)
     for pin, net in list(u1.pins.items()):
         if net in direct_gpio_map:
             u1.pins[pin] = direct_gpio_map[net]
     u2 = next(part for part in parts if part.ref == "U2")
     u2.pins.pop("4", None)
+
+    # Use verified JLC Basic packages for the two highest-volume capacitor
+    # values; larger bulk capacitors remain on the common 1206 land pattern.
+    for part in parts:
+        if (
+            part.ref.startswith("C")
+            and part.ref[1:].isdigit()
+        ):
+            if (
+                part.value in {"15p", "100n", "4.7u"}
+                or part.ref in {"C45", "C51"}
+            ):
+                part.footprint = "Capacitor_SMD:C_0402_1005Metric"
+            elif part.value == "1u":
+                part.footprint = "Capacitor_SMD:C_0805_2012Metric"
+            if part.value == "4.7u":
+                part.mpn = "CL05A475MP5NRNC"
+                part.lcsc = "C23733"
+            elif part.ref in {"C45", "C51"}:
+                part.mpn = "CL05A105KA5NQNC"
+                part.lcsc = "C52923"
 
     # Remove empty pin entries; they are intentional no-connects.
     for part in parts:
@@ -1411,7 +1465,7 @@ def add_schematic(parts: list[Part]) -> None:
 
     # Add readable block headings.
     headings = [
-        ("RP2354B CORE / USB / SWD / CRYSTAL", (25, 15)),
+        ("RP2354B CORE / USB / CRYSTAL", (25, 15)),
         ("VIDEO INPUT BUFFER", (405, 75)),
         ("DIRECT RGB565 / OPTIONAL NATIVE HSTX LVDS", (500, 300)),
         ("RGB50 PANEL CONNECTOR AND STRAPS", (420, 600)),
@@ -1449,6 +1503,10 @@ def add_schematic(parts: list[Part]) -> None:
                 position = sch._wire_manager.get_component_pin_position(reference, pin)
                 if position is not None:
                     sch.add_label(net_name, position=(position.x, position.y))
+    for pin in ("33", "34"):
+        position = sch._wire_manager.get_component_pin_position("U1", pin)
+        if position is not None:
+            sch.no_connects.add((position.x, position.y))
     sch.save(SCHEMATIC)
 
 
@@ -1559,10 +1617,8 @@ def add_board(parts: list[Part]) -> None:
     fixed_positions = {
         "J1": (12, 30, 90),
         "J2": (12, 62, 90),
-        "J9": (28, 10, 0),
         "J3": (45, 10, 0),
         "J7": (95, 10, 0),
-        "J8": (145, 20, 0),
         "J4": (50, 89, 0),
         "J5": (135, 70, 0),
         "MH1": (10, 10, 0),
@@ -1578,7 +1634,7 @@ def add_board(parts: list[Part]) -> None:
     placement_groups = [
         (
             "power",
-            ["U2", "C1", "C5", "C19", "D1", "D2", "D3", "F1", "C49", "C50"],
+            ["U2", "C1", "C5", "C19", "D1", "D3", "F1", "C49", "C50"],
             (20, 16, 43, 25),
         ),
         (
@@ -1591,7 +1647,6 @@ def add_board(parts: list[Part]) -> None:
             [
                 "U1",
                 "U3",
-                "U4",
                 "X1",
                 "L1",
                 "SW1",
@@ -1609,12 +1664,10 @@ def add_board(parts: list[Part]) -> None:
                 "C13",
                 "C14",
                 "C15",
-                "C16",
                 "C17",
                 "C18",
                 "C20",
                 "C21",
-                "C22",
                 "R1",
                 "R2",
                 "R3",
@@ -1624,8 +1677,6 @@ def add_board(parts: list[Part]) -> None:
                 "R8",
                 "R9",
                 "R10",
-                "R11",
-                "R13",
                 "R17",
                 "R18",
             ],
@@ -1636,8 +1687,9 @@ def add_board(parts: list[Part]) -> None:
             [
                 "U5",
                 "U6",
-                "JP5",
                 "JP6",
+                "JP7",
+                "JP8",
                 "C25",
                 "C26",
                 "C27",
@@ -1646,6 +1698,7 @@ def add_board(parts: list[Part]) -> None:
                 "C30",
                 "C31",
                 "C54",
+                "C56",
             ],
             (20, 51, 44, 82),
         ),
@@ -1659,6 +1712,8 @@ def add_board(parts: list[Part]) -> None:
             [
                 "R89",
                 "R90",
+                "R94",
+                "R95",
                 "R42",
                 "R88",
                 "C48",
@@ -1666,9 +1721,9 @@ def add_board(parts: list[Part]) -> None:
             (57, 76, 94, 88),
         ),
         (
-            "user-buttons",
-            ["SW3", "SW4", "SW5", "SW6"],
-            (96, 75, 140, 92),
+            "status-leds",
+            ["R96", "D23", "R97", "D24"],
+            (130, 72, 148, 84),
         ),
         (
             "panel-bias",
@@ -1680,6 +1735,7 @@ def add_board(parts: list[Part]) -> None:
                 "D16",
                 "D19",
                 "D21",
+                "D22",
                 "R47",
                 "R80",
                 "R81",
@@ -1689,8 +1745,6 @@ def add_board(parts: list[Part]) -> None:
                 "R85",
                 "R86",
                 "R87",
-                "R91",
-                "R92",
                 "C32",
                 "C33",
                 "C34",
@@ -1705,7 +1759,6 @@ def add_board(parts: list[Part]) -> None:
                 "C45",
                 "C51",
                 "C53",
-                "RV1",
                 "TP1",
                 "TP2",
                 "TP3",
@@ -1725,13 +1778,13 @@ def add_board(parts: list[Part]) -> None:
                 "D9",
                 "R57",
                 "R58",
-                "R59",
-                "R60",
+                "R93",
                 "R61",
+                "C55",
+                "J6",
                 "C52",
                 "C46",
                 "C47",
-                "JP2",
             ],
             (112, 54, 144, 84),
         ),

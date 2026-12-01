@@ -1,7 +1,8 @@
 # PiRaster2350 Plan C
 
-Status: **main hardware plan; logical placement, unrouted**. The superseded
-single-board LVDS adapter and THC63-based revision are retired.
+Status: **main hardware plan; schematic baseline agreed, PCB routing in
+progress**. The superseded single-board LVDS adapter and THC63-based revision
+are retired.
 
 ## Architecture
 
@@ -11,7 +12,7 @@ single-board LVDS adapter and THC63-based revision are retired.
 - THC63LVDF84C and its 100 ohm receiver-side terminations are removed.
 - SN74LVC541ADWR six-channel TTL video input retained on GPIO1-6.
 - Independent MAX3232E / external ESP-01 wireless subsystem retained, with a
-  dedicated AMS1117-3.3 regulator for the ESP rail.
+  dedicated AMS1117-3.3 regulator powering both U5 and the ESP socket directly.
 - TFT bias uses AP3012; LED backlight uses AP3032.
 - Four on-board buttons and a parallel external keypad connector.
 
@@ -24,8 +25,8 @@ and by the DNP population choice for the LVDS option.
 - 150 x 90 mm outline.
 - Exactly two copper layers.
 - All components on the top side.
-- No tracks, vias or copper zones.
-- Routing remains manual.
+- Routing is manual and still in progress.
+- Copper zones are not yet defined.
 - Schematic ERC: 0 violations.
 - Schematic/PCB connected-pad mismatches: 0.
 
@@ -54,8 +55,8 @@ fanout has zero crossings. Full RGB565 is supported; input bits are permuted
 once while packing each pixel into the physical lane order. Unused panel LSBs
 `B0-B2`, `G0-G1` and `R0-R2` are grounded.
 
-R89 and R90 are 0402 0 ohm straps that hold L/R and U/D low for the standard
-scan orientation.
+R89/R90 provide the low straps and R94/R95 the optional high straps for the
+panel L/R and U/D scan-direction inputs. Fit one resistor per input.
 
 See [GPIO_ALLOCATION.md](GPIO_ALLOCATION.md) and [VIDEO_MAPPING.md](VIDEO_MAPPING.md).
 
@@ -74,20 +75,21 @@ with complementary P/N polarity.
 
 ## TFT bias and backlight
 
-U8 AP3012 generates fixed AVDD using the Waveshare 33 k / 4.7 k feedback
+U8 AP3012 generates fixed AVDD using the 36 k / 4.7 k feedback
 divider, with positive and negative charge pumps for VGH and VGL. D14 and D19
-are BAT54S dual Schottky rectifiers for the two charge pumps. RV1 is the sole
-bias trimmer and sets VCOM through the Waveshare unbuffered divider. Each
-charge-pump rail has one zener footprint, selected for the supported panel.
-R91/R92 are DNP fixed-value replacements for the two halves of RV1 after VCOM
-is tuned.
+are BAT54S dual Schottky rectifiers for the two charge pumps. VCOM uses the
+fixed 10 k / 5.1 k divider. Each charge-pump rail has one zener footprint,
+selected for the supported panel. D22 is an unconnected DNP spare footprint for
+the previous 16 V VGH clamp.
 
 U10 AP3032 is a separate constant-current boost for the LED backlight. The
-feedback network selects approximately 143, 167, 182 or 294 mA by fitting one
-resistor. JP2 is the hardware enable. The supported normal output range is up
-to 24 V; AP3032 provides internal open-load over-voltage protection. The
-panel-integrated LEDs connect directly through J4; no external backlight
-connector is fitted.
+feedback network selects approximately 167 or 182 mA by fitting one of two
+current-sense resistors. A 5.1 k resistor feeds AP3032 pin 3, while a 10 k
+pull-up enables the converter by default. The supported normal output range is
+up to 24 V; AP3032 provides internal open-load over-voltage protection. The
+panel-integrated LEDs connect directly through J4, and J6 provides the external
+JST SM02B-BHSS backlight option. They share the same output and feedback nets;
+connect only one LED load at a time.
 
 TP1-TP8 provide labelled measurement points for AVDD, VGH, VGL, VCOM, DVDD,
 +5 V, VLED+ and the LED feedback node.
@@ -100,24 +102,31 @@ See [POWER_AND_PANELS.md](POWER_AND_PANELS.md).
 - J1 retains the IDC16 input pinout.
 - J2 remains the IDC26/DB25 RS232 connector.
 - J3 is the external ESP-01/ESP-01S socket.
-- U6 is a dedicated AMS1117-3.3 supplied from 5 V; the ESP rail is not derived
-  from the RP2354B or panel 3.3 V regulator.
+- U6 is a dedicated AMS1117-3.3 supplied from 5 V; U5 pin 16, C18, C23 and J3
+  pin 1 use this rail directly. JP5 has been removed.
 - RS232 RTS/CTS use the second MAX3232 channel; RN1 is removed.
-- SW3-SW6 are MENU/BACK, +, - and OK on GPIO43-46.
+- D23 red and D24 green status LEDs use GPIO3 and GPIO4 through 1 k resistors.
 - J7, SW1 and SW2 retain USB, BOOTSEL and RESET.
-- J8 is the SWD header.
 
-All six on-board switches use `Button_Switch_SMD:SW_SPST_TL3342`. SW2 drives the
-RP2350 `RUN` net, which is the active-low reset input.
+Only SW1 and SW2 remain. Both use the Basic TS-1088 switch on
+`Button_Switch_SMD:SW_SPST_TS-1088-xR020`. SW2 drives the RP2350 `RUN` net,
+which is the active-low reset input.
 
-J7 remains a USB-C USB 2.0 receptacle with independent 5.1 kohm CC1/CC2 sink
+JP7 and JP8 are open solder jumpers from GPIO47 and GPIO46 to ground for board
+configuration or optional external contacts.
+
+The 15 pF, 100 nF and 4.7 uF capacitors use Basic 0402 parts, 1 uF uses Basic
+0805, and larger values use the common 1206 footprint. J8/SWD is removed;
+programming is through the RP2350 USB boot path.
+
+J7 remains a USB-C USB 2.0 receptacle with independent 5.1 kΩ CC1/CC2 sink
 pull-downs R17 and R18.
 
 ## Deliverables
 
 - [Schematic](PiRaster2350.kicad_sch)
 - [Schematic PDF](PiRaster2350-schematic.pdf)
-- [Unrouted PCB](PiRaster2350.kicad_pcb)
+- [Partially routed PCB](PiRaster2350.kicad_pcb)
 - [BOM](BOM-stage1.csv)
 - [JLCPCB notes](JLC_BOM.md)
 - [Verification](VERIFICATION.txt)

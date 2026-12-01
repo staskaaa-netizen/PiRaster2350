@@ -1,0 +1,18 @@
+{
+  "board": "C:\\acc\\rp2350\\pi-raster-work\\PiRaster2350-PlanC\\PiRaster2350.kicad_pcb",
+  "coordinate_origin": "board lower-left; positive Y upward",
+  "footprints": 133,
+  "smt_placements": 104,
+  "bom_groups": 42,
+  "dnp_references": 10,
+  "manual_references": 19,
+  "mixed_smt_through_hole_references": [
+    "J7"
+  ],
+  "missing_lcsc_groups": 0,
+  "missing_lcsc_refs": [],
+  "cpl_refs_missing_from_bom": [],
+  "bom_refs_missing_from_cpl": [],
+  "references_outside_board": [],
+  "smd_references_without_3d_model": []
+}
