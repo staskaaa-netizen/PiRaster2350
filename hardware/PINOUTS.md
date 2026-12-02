@@ -32,14 +32,17 @@ DB25 ribbon mapping before fabrication.
 
 | Pin | Signal |
 | ---: | --- |
-| 1 | +3V3_ESP |
-| 2 | GND |
-| 3 | ESP_CTS |
-| 4 | ESP_RTS / boot jumper |
-| 5 | ESP_RXD |
-| 6 | ESP_TXD |
-| 7 | ESP_CHPD pull-up |
-| 8 | ESP_RST pull-up |
+| 1 | GND |
+| 2 | GPIO2 / `ESP_CTS` |
+| 3 | GPIO0 / `ESP_RTS` / boot jumper |
+| 4 | RXD / `ESP_RXD` |
+| 5 | TXD / `ESP_TXD` |
+| 6 | CH_PD / `ESP_CHPD` |
+| 7 | RST / `ESP_RST` |
+| 8 | +3V3_ESP |
+
+This follows the standard ESP-01/ESP-01S module pin order. Pull GPIO0 low
+during reset to enter the bootloader.
 
 ## J4 - RGB50 TFT panel
 

@@ -225,7 +225,7 @@ def build_parts() -> list[Part]:
             "L1",
             "3.3u",
             "Device:L",
-            "Inductor_SMD:L_Wuerth_PMCI-201610",
+            "RPI_COMPILED:abracon_aota-b201610s3r3-101-t",
             (122, 135),
             (77, 34),
             description="RP2350 internal regulator inductor",
@@ -819,14 +819,14 @@ def build_parts() -> list[Part]:
     )
 
     esp_pins = {
-        "1": "+3V3_ESP",
-        "2": "GND",
-        "3": "ESP_CTS",
-        "4": "ESP_RTS",
-        "5": "ESP_RXD",
-        "6": "ESP_TXD",
-        "7": "ESP_CHPD",
-        "8": "ESP_RST",
+        "1": "GND",
+        "2": "ESP_CTS",
+        "3": "ESP_RTS",
+        "4": "ESP_RXD",
+        "5": "ESP_TXD",
+        "6": "ESP_CHPD",
+        "7": "ESP_RST",
+        "8": "+3V3_ESP",
     }
     parts.append(
         Part(
@@ -962,7 +962,7 @@ def build_parts() -> list[Part]:
     # Waveshare VGH/VGL charge pumps; D6 remains the AVDD boost rectifier.
     # D14-D23, R80-R86 and TP1-TP6 are new references.
     panel_bias_parts = [
-        ("L3", "22u", "Device:L", "Inductor_SMD:L_1210_3225Metric", {"1": "+5V", "2": "TFT_AVDD_SW"}, (195.265, 28.167)),
+        ("L3", "10u", "Device:L", "Inductor_SMD:L_1210_3225Metric", {"1": "+5V", "2": "TFT_AVDD_SW"}, (195.265, 28.167)),
         ("D6", "B5819W", "Device:D_Schottky", "Diode_SMD:D_SOD-123", {"2": "TFT_AVDD_SW", "1": "LCD_AVDD"}, (188.265, 27.167)),
         ("C32", "10u", "Device:C", "Capacitor_SMD:C_1206_3216Metric", {"1": "+5V", "2": "GND"}, (188.265, 56.167)),
         ("C33", "1u", "Device:C", "Capacitor_SMD:C_1206_3216Metric", {"1": "+5V", "2": "GND"}, (193.265, 53.167)),
@@ -1280,11 +1280,11 @@ def build_parts() -> list[Part]:
         part.mpn = "TS-1088-AR02016"
         part.lcsc = "C720477"
     l1 = next(part for part in parts if part.ref == "L1")
-    l1.mpn = "CKCS201610-3.3uH/M"
-    l1.lcsc = "C5120855"
+    l1.mpn = "AOTA-B201610S3R3-101-T"
+    l1.lcsc = "C42411119"
     l3 = next(part for part in parts if part.ref == "L3")
-    l3.mpn = "LQH32PN220MN0L"
-    l3.lcsc = "C113081"
+    l3.mpn = "TFM322512ALVA100MTAA"
+    l3.lcsc = "C1882517"
     l6 = next(part for part in parts if part.ref == "L6")
     l6.mpn = "TFM322512ALVA100MTAA"
     l6.lcsc = "C1882517"

@@ -12095,7 +12095,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_Wuerth_PMCI-201610"
+		(property "Footprint" "RPI_COMPILED:abracon_aota-b201610s3r3-101-t"
 			(at 121.92 134.62 0.0000)
 			(effects
 				(font
@@ -16943,7 +16943,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22u"
+		(property "Value" "10u"
 			(at 902.335 420.37 90)
 			(effects
 				(font
@@ -21587,7 +21587,7 @@
 		)
 		(uuid "416ffadc-4580-4245-9910-4c8ffa100949")
 	)
-	(label "ESP_CHPD"
+	(label "ESP_RST"
 		(at 95.25 474.98 0)
 		(effects
 			(font
@@ -21607,7 +21607,7 @@
 		)
 		(uuid "95a9fe0d-a4c3-458a-8da3-1269374e3adc")
 	)
-	(label "ESP_CTS"
+	(label "ESP_RTS"
 		(at 95.25 469.9 0)
 		(effects
 			(font
@@ -21617,7 +21617,7 @@
 		)
 		(uuid "a3046acd-7d8a-45a1-8a1a-fca88a53d558")
 	)
-	(label "ESP_RST"
+	(label "+3V3_ESP"
 		(at 107.95 474.98 0)
 		(effects
 			(font
@@ -21637,7 +21637,7 @@
 		)
 		(uuid "3e9f2974-f107-4542-9151-a4d9a991a051")
 	)
-	(label "ESP_RTS"
+	(label "ESP_RXD"
 		(at 107.95 469.9 0)
 		(effects
 			(font
@@ -21667,7 +21667,7 @@
 		)
 		(uuid "6911a68c-73c9-4218-bc59-5390a38407ef")
 	)
-	(label "ESP_RXD"
+	(label "ESP_TXD"
 		(at 95.25 472.44 0)
 		(effects
 			(font
@@ -21687,7 +21687,7 @@
 		)
 		(uuid "d83f8b34-8b13-4852-b950-ea61f9edf7a8")
 	)
-	(label "ESP_TXD"
+	(label "ESP_CHPD"
 		(at 107.95 472.44 0)
 		(effects
 			(font
@@ -21697,7 +21697,7 @@
 		)
 		(uuid "1d0c76d5-dad8-4f4f-a2db-e39462d6c247")
 	)
-	(label "+3V3_ESP"
+	(label "GND"
 		(at 95.25 467.36 0)
 		(effects
 			(font
@@ -22467,7 +22467,7 @@
 		)
 		(uuid "6e0707eb-17d2-48c6-bdc4-2514736d1177")
 	)
-	(label "GND"
+	(label "ESP_CTS"
 		(at 107.95 467.36 0)
 		(effects
 			(font

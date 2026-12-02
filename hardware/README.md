@@ -24,6 +24,7 @@ and by the DNP population choice for the LVDS option.
 
 - 150 x 90 mm outline.
 - Exactly two copper layers.
+- 2.0 mm board thickness with ENIG finish for the USB-A edge plug.
 - All components on the top side.
 - Routing is manual and still in progress.
 - Copper zones are not yet defined.
@@ -62,14 +63,14 @@ See [GPIO_ALLOCATION.md](GPIO_ALLOCATION.md) and [VIDEO_MAPPING.md](VIDEO_MAPPIN
 
 ## Optional native HSTX LVDS
 
-GPIO12-19 remain connected to the proven HSTX pin mapping. RN6 and RN7 are
-4x330 ohm series networks and J5 is a 2x10, 2 mm-pitch header matching the
+GPIO12-19 remain connected to the proven HSTX pin mapping. R30-R37 are 330 ohm
+0402 series resistors and J5 is a 2x10, 2 mm-pitch header matching the
 uCNC RP2350 LVDS pinout.
 
 The 2 mm-pitch uCNC connector requirement takes precedence over the earlier
 DF14-20P-1.25H note, which would use a different 1.25 mm-pitch connector.
 
-RN6, RN7 and J5 are DNP by default. There is no transmitter-side 100 ohm
+R30-R37 are fitted; J5 remains DNP by default. There is no transmitter-side 100 ohm
 termination. The eight differential conductors are D0, D1, D2 and CLK, each
 with complementary P/N polarity.
 
@@ -83,7 +84,8 @@ selected for the supported panel. D22 is an unconnected DNP spare footprint for
 the previous 16 V VGH clamp.
 
 U10 AP3032 is a separate constant-current boost for the LED backlight. The
-feedback network selects approximately 167 or 182 mA by fitting one of two
+current-sense bank uses four parallel 4.7 ohm resistors for approximately
+170 mA. Removing resistors lowers the LED current.
 current-sense resistors. A 5.1 k resistor feeds AP3032 pin 3, while a 10 k
 pull-up enables the converter by default. The supported normal output range is
 up to 24 V; AP3032 provides internal open-load over-voltage protection. The
@@ -103,10 +105,11 @@ See [POWER_AND_PANELS.md](POWER_AND_PANELS.md).
 - J2 remains the IDC26/DB25 RS232 connector.
 - J3 is the external ESP-01/ESP-01S socket.
 - U6 is a dedicated AMS1117-3.3 supplied from 5 V; U5 pin 16, C18, C23 and J3
-  pin 1 use this rail directly. JP5 has been removed.
+  pin 8 use this rail directly. JP5 has been removed.
 - RS232 RTS/CTS use the second MAX3232 channel; RN1 is removed.
 - D23 red and D24 green status LEDs use GPIO3 and GPIO4 through 1 k resistors.
-- J7, SW1 and SW2 retain USB, BOOTSEL and RESET.
+- J7 is a PCB-integrated USB-A programming edge connector; SW1 and SW2 retain
+  BOOTSEL and RESET.
 
 Only SW1 and SW2 remain. Both use the Basic TS-1088 switch on
 `Button_Switch_SMD:SW_SPST_TS-1088-xR020`. SW2 drives the RP2350 `RUN` net,
@@ -119,8 +122,10 @@ The 15 pF, 100 nF and 4.7 uF capacitors use Basic 0402 parts, 1 uF uses Basic
 0805, and larger values use the common 1206 footprint. J8/SWD is removed;
 programming is through the RP2350 USB boot path.
 
-J7 remains a USB-C USB 2.0 receptacle with independent 5.1 kΩ CC1/CC2 sink
-pull-downs R17 and R18.
+J7 is a four-contact PCB USB-A male edge connector for firmware programming
+only: +5 V, D-, D+ and GND. It requires ENIG finish and 2.0 mm board thickness.
+The USB-C CC resistors are removed; USB series resistors and input-power
+protection remain.
 
 ## Deliverables
 

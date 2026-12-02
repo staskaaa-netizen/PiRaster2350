@@ -8,14 +8,14 @@ C31 provide 100 uF bulk and 100 nF high-frequency output bypass. The 15 pF,
 100 nF and 4.7 uF capacitors use Basic 0402 parts, 1 uF uses Basic 0805, and
 larger values use the common 1206 land pattern. FB1 and JP5 are removed so the
 ESP regulator output is not tied back to the RP2354B/panel 3.3 V rail. U5 pin
-16, C18, C23 and J3 pin 1 are powered directly from this dedicated rail.
+16, C18, C23 and J3 pin 8 are powered directly from this dedicated rail.
 
 ## TFT bias
 
 The TFT bias follows the Waveshare RP2350-Touch-LCD-7 panel-voltage topology.
 
 - U8: AP3012KTR-G1, SOT-23-5, JLC C102618.
-- L3: 22 uH boost inductor, 0.9 A or greater.
+- L3: 10 uH TDK TFM322512ALVA100MTAA, shared with L6.
 - D6: B5819W rectifier.
 - C32/C33/C53: 10 uF, 1 uF and 100 nF input decoupling.
 - C37/C34: 22 uF and 100 nF AVDD output filtering.
@@ -46,7 +46,7 @@ TP1-TP4 provide labelled AVDD, VGH, VGL and VCOM measurement pads.
 The backlight is independent from the TFT bias:
 
 - U10: AP3032KTR-G1, SOT-23-6, JLC C264086.
-- L6: 10 uH, saturation current at least 1.3 A.
+- L6: 10 uH TDK TFM322512ALVA100MTAA, shared with L3.
 - D9: B5819W.
 - C46: 10 uF input bulk.
 - C47/C52: 1 uF and 100 nF output filtering.
@@ -57,8 +57,7 @@ Current-setting resistor options:
 
 | Reference | R_FB | Nominal LED current | Population |
 | --- | ---: | ---: | --- |
-| R57 | 1.1 ohm | 182 mA | Fit |
-| R58 | 1.2 ohm | 167 mA | DNP |
+| R57-R60 | 4 x 4.7 ohm parallel | approximately 170 mA | Fit |
 
 Exactly one current-sense resistor is fitted. R61 is a 10 k pull-up from
 `BL_EN` to +5 V, so the AP3032 is enabled by default and the former JP2 jumper
@@ -75,7 +74,8 @@ two-pin JST SM02B-BHSS backlight connector on the same output and feedback nets.
 There are no selection jumpers; connect either the panel LEDs or an external
 LED string, not both.
 
-R57 and R58 use 0805 packages. R57 dissipates approximately 36 mW at 182 mA.
+R57-R60 use Basic 0805 resistors. Removing one or more resistors reduces the
+LED current.
 
 TP7 and TP8 expose VLED+ and the LED feedback node.
 
@@ -90,7 +90,7 @@ The local EJ080NA-05B datasheet verifies:
 | VGH | 20-22 V, 21 V typical | D16 = BZT52C20, 20 V |
 | VGL | -6.5 to -4.5 V, -5.5 V typical | D21 = BZT52C5V6, -5.6 V |
 | VCOM | 3.6-4.0 V, 3.8 V typical | R82=10 k, R85=5.1 k, approximately 3.66 V |
-| LED current | 162-198 mA | R57 = 1.1 ohm, 182 mA |
+| LED current | 162-198 mA | R57-R60 = 4 x 4.7 ohm, approximately 170 mA |
 
 J4 pin order and RGB565 upper-bit mapping are verified. MODE is pulled high
 through R88 for DE mode; DITHB remains high. L/R and U/D each have two 0 ohm
