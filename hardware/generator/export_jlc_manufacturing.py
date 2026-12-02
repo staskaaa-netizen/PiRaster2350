@@ -16,7 +16,7 @@ BOM_PATH = PROJECT / "BOM-stage1.csv"
 OUTPUT_DIR = PROJECT / "manufacturing"
 
 MANUAL_REFS = {f"TP{index}" for index in range(1, 9)} | {
-    f"JP{index}" for index in range(6, 9)
+    f"JP{index}" for index in range(6, 10)
 }
 EXCLUDED_REFS = {"J7"}
 

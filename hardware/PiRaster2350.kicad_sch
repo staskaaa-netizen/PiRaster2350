@@ -9870,6 +9870,280 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Connector_Generic:Conn_01x06"
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "J"
+			(at 0 7.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x06"
+			(at 0 -10.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "connector"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Connector*:*_1x??_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Conn_01x06_1_1"
+			(rectangle
+				(start -1.27 6.35)
+				(end 1.27 -8.89)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(rectangle
+				(start -1.27 5.207)
+				(end 0 4.953)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 2.667)
+				(end 0 2.413)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 0.127)
+				(end 0 -0.127)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -2.413)
+				(end 0 -2.667)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -4.953)
+				(end 0 -5.207)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -7.493)
+				(end 0 -7.747)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -5.08 5.08 0)
+				(length 3.81)
+				(name "Pin_1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 2.54 0)
+				(length 3.81)
+				(name "Pin_2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 3.81)
+				(name "Pin_3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -2.54 0)
+				(length 3.81)
+				(name "Pin_4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -5.08 0)
+				(length 3.81)
+				(name "Pin_5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -7.62 0)
+				(length 3.81)
+				(name "Pin_6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
 		(symbol "Regulator_Switching:AP3012"
 			(property "Reference" "U"
 				(at -7.62 5.715 0)
@@ -16714,6 +16988,68 @@
 			)
 		)
 	)
+
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 619.76 740.41 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "ca0896ee-ef83-5fcb-8558-a0fd3f5b7854")
+		(property "Reference" "JP9"
+			(at 619.76 742.95 0.0000)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "D22 ENABLE"
+			(at 619.76 735.33 0.0000)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm"
+			(at 619.76 740.41 0.0000)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Open solder jumper enabling D22 as an alternative VGH clamp"
+			(at 619.76 740.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "7e709259-8c71-5650-b52c-63b9fbbd3800")
+		)
+		(pin "2"
+			(uuid "95147962-5a15-5995-863b-351cf039c4fc")
+		)
+		(instances
+			(project "PiRaster2350 Plan C"
+				(path "/6689d006-5644-47c1-9813-429c12303aa0"
+					(reference "JP9")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 410.21 740.41 0)
@@ -18429,7 +18765,7 @@
 		(at 1068.07 491.49 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced no)
@@ -18461,7 +18797,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Unconnected spare 16 V VGH zener option; DNP"
+		(property "Description" "Optional 16 V VGH clamp in parallel with D16; enabled by JP9"
 			(at 1068.07 491.49 0)
 			(effects
 				(font
@@ -20143,6 +20479,63 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector_Generic:Conn_01x06")
+		(at 759.46 740.41 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "481cc1ca-501d-5dc6-8297-01ab06f0e369")
+		(property "Reference" "J55"
+			(at 759.46 727.33 0)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Value" "GPIO45-42 GND 3V3"
+			(at 759.46 729.87 0)
+			(effects
+				(font (size 1.27 1.27))
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical"
+			(at 759.46 740.41 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" "1x6 expansion header: GPIO45, GPIO44, GPIO43, GPIO42, GND, 3V3"
+			(at 759.46 740.41 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "36d99dd3-a9e9-5c7a-9155-5fb56c309ab4")
+		)
+		(pin "2"
+			(uuid "0d88a387-40cb-5253-b6d0-4c83cc3e6be0")
+		)
+		(pin "3"
+			(uuid "ded3b210-f2a0-527e-89ba-532325964480")
+		)
+		(pin "4"
+			(uuid "0cdcae77-60f9-5b75-8d0c-d2e38c9aa350")
+		)
+		(pin "5"
+			(uuid "a1ebbf20-d462-5ea9-81cd-d3d2393d598b")
+		)
+		(pin "6"
+			(uuid "e1bff903-36c6-5c32-af79-7bd56907d47c")
+		)
+		(instances
+			(project "PiRaster2350 Plan C"
+				(path "/6689d006-5644-47c1-9813-429c12303aa0"
+					(reference "J55")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:D_Schottky")
 		(at 80.01 759.46 0)
 		(unit 1)
@@ -20686,6 +21079,106 @@
 				)
 			)
 		)
+	)
+	(label "+3V3"
+		(at 754.38 748.03 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9da923e0-9656-5208-874a-c904bbb40f4a")
+	)
+	(label "GND"
+		(at 754.38 745.49 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e2150f83-137d-5706-bf04-ec86b8d21e41")
+	)
+	(label "GPIO42_ADC2"
+		(at 754.38 742.95 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a0e27419-d745-5513-a31b-a7636f7c51b4")
+	)
+	(label "GPIO43_ADC3"
+		(at 754.38 740.41 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4eeb6122-ab56-5f58-90e0-92f1f510317a")
+	)
+	(label "GPIO44_ADC4"
+		(at 754.38 737.87 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ccc55f23-e81f-56d0-94ac-11a458dcf256")
+	)
+	(label "GPIO45_ADC5"
+		(at 754.38 735.33 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f34de4fd-1fd7-5900-a82f-22533f619660")
+	)
+	(label "LCD_VGH_D22_N"
+		(at 614.68 742.95 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0bec08c2-62ea-58f8-8637-4673a1f4bf3b")
+	)
+	(label "GND"
+		(at 614.68 740.41 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0d3b3212-6437-515b-beb5-80bfb0a5f13c")
+	)
+	(label "LCD_VGH_D22_N"
+		(at 1071.88 491.49 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9f6919a7-f5fc-5f06-8f36-87e5f782c273")
+	)
+	(label "LCD_VGH"
+		(at 1064.26 491.49 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2078daa4-a6a3-5eee-94e7-edb541d44723")
 	)
 	(label "+15V"
 		(at 425.45 92.71 0)

@@ -5,7 +5,7 @@
       "Application": "Pcbnew",
       "Version": "10.0.1"
     },
-    "CreationDate": "2026-12-01T14:07:14+01:00"
+    "CreationDate": "2026-12-01T20:48:30+01:00"
   },
   "GeneralSpecs": {
     "ProjectId": {
@@ -14,18 +14,18 @@
       "Revision": "PLAN-C"
     },
     "Size": {
-      "X": 234.9738,
-      "Y": 200.1758
+      "X": 234.1,
+      "Y": 200.1
     },
     "LayerNumber": 2,
-    "BoardThickness": 1.6,
+    "BoardThickness": 2.0,
     "Finish": "None"
   },
   "DesignRules": [
     {
       "Layers": "Outer",
-      "PadToPad": 0.15,
-      "PadToTrack": 0.15,
+      "PadToPad": 0.01,
+      "PadToTrack": 0.01,
       "TrackToTrack": 0.15,
       "MinLineWidth": 0.15,
       "TrackToRegion": 0.15,
@@ -100,7 +100,7 @@
     },
     {
       "Type": "Dielectric",
-      "Thickness": 1.51,
+      "Thickness": 1.91,
       "Material": "FR4",
       "Name": "F.Cu/B.Cu",
       "Notes": "Type: dielectric layer 1 (from F.Cu to B.Cu)"

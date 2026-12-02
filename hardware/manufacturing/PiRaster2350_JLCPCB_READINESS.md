@@ -1,10 +1,10 @@
 # PiRaster2350 JLCPCB assembly readiness
 
-- Board footprints: 133
-- SMT placements in CPL: 104
-- Grouped JLC BOM lines: 42
-- DNP footprints excluded: 10
-- Manual/non-SMT footprints excluded: 19
+- Board footprints: 144
+- SMT placements in CPL: 115
+- Grouped JLC BOM lines: 40
+- DNP footprints excluded: 6
+- Manual/non-SMT footprints excluded: 22
 - Missing LCSC BOM groups: 0
 - CPL refs missing from BOM: none
 - BOM refs missing from CPL: none
@@ -15,7 +15,7 @@
 
 ## Placement notes
 
-- Mixed SMT/through-hole footprints requiring review: J7
+- Mixed SMT/through-hole footprints requiring review: U1
 - References outside board outline: none
 - SMT footprints without 3D model: none
 - CPL rotations are raw KiCad rotations; verify the JLC placement preview.

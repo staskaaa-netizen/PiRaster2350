@@ -101,6 +101,25 @@ JST `SM02B-BHSS-1-TB(LF)(SN)`, 2-pin 3.5 mm right-angle SMD, LCSC C485339.
 
 J6 and J4's integral-LED pins share the same nets. Connect only one LED load.
 
+## JP9 - optional D22 VGH clamp
+
+Open solder jumper in series with the optional D22 16 V zener. Fit D22 and
+bridge JP9 only when the lower-voltage clamp is required. D16 remains the
+normal fitted 20 V VGH clamp.
+
+## J55 - GPIO expansion
+
+2.54 mm 1x6 pin header:
+
+| Pin | Signal |
+| ---: | --- |
+| 1 | GPIO45 / ADC5 |
+| 2 | GPIO44 / ADC4 |
+| 3 | GPIO43 / ADC3 |
+| 4 | GPIO42 / ADC2 |
+| 5 | GND |
+| 6 | +3V3 |
+
 ## J7 - USB-A programming edge
 
 Four exposed PCB edge contacts provide firmware programming only:

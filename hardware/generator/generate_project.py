@@ -840,6 +840,26 @@ def build_parts() -> list[Part]:
             description="ESP-01 / ESP-01S socket",
         )
     )
+    parts.append(
+        Part(
+            "J55",
+            "GPIO45-42 GND 3V3",
+            "Connector_Generic:Conn_01x06",
+            "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical",
+            {
+                "1": "GPIO45_ADC5",
+                "2": "GPIO44_ADC4",
+                "3": "GPIO43_ADC3",
+                "4": "GPIO42_ADC2",
+                "5": "GND",
+                "6": "+3V3",
+            },
+            sch_pos=(760, 740),
+            pcb_pos=(129.38, 66.42),
+            rotation=90,
+            description="1x6 expansion header: GPIO45, GPIO44, GPIO43, GPIO42, GND, 3V3",
+        )
+    )
     parts.extend(
         [
             Part(
@@ -906,6 +926,16 @@ def build_parts() -> list[Part]:
                 sch_pos=(570, 740),
                 pcb_pos=(140.0, 80.0),
                 description="Open solder jumper from GPIO47 to GND",
+            ),
+            Part(
+                "JP9",
+                "D22 ENABLE",
+                "Connector_Generic:Conn_01x02",
+                "Jumper:SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm",
+                {"1": "GND", "2": "LCD_VGH_D22_N"},
+                sch_pos=(620, 740),
+                pcb_pos=(65.8, 110.744),
+                description="Open solder jumper enabling D22 as an alternative VGH clamp",
             ),
             Part(
                 "C30",
@@ -985,7 +1015,7 @@ def build_parts() -> list[Part]:
         ("C42", "100n", "Device:C", "Capacitor_SMD:C_1206_3216Metric", {"1": "LCD_VGL", "2": "GND"}, (90.0, 33.325)),
         ("R81", "1k", "Device:R", "Resistor_SMD:R_0402_1005Metric", {"1": "LCD_VGL_RAW", "2": "LCD_VGL"}, (194.265, 56.167)),
         ("D21", "BZT52C5V6", "Device:D_Zener", "Diode_SMD:D_SOD-123", {"2": "LCD_VGL", "1": "GND"}, (188.265, 59.167)),
-        ("D22", "BZT52C16", "Device:D_Zener", "Diode_SMD:D_SOD-123", {}, (76.5, 65.5)),
+        ("D22", "BZT52C16", "Device:D_Zener", "Diode_SMD:D_SOD-123", {"1": "LCD_VGH", "2": "LCD_VGH_D22_N"}, (76.5, 65.5)),
         ("R84", "100k", "Device:R", "Resistor_SMD:R_0402_1005Metric", {"1": "LCD_VGL", "2": "GND"}, (174.265, 55.167)),
         ("R82", "10k", "Device:R", "Resistor_SMD:R_0402_1005Metric", {"1": "LCD_AVDD", "2": "LCD_VCOM"}, (176.265, 28.167)),
         ("R85", "5.1k", "Device:R", "Resistor_SMD:R_0402_1005Metric", {"1": "LCD_VCOM", "2": "GND"}, (176.265, 32.167)),
@@ -1025,9 +1055,8 @@ def build_parts() -> list[Part]:
         elif ref == "D21":
             part.mpn, part.lcsc = "BZT52C5V6", "C2119"
         elif ref == "D22":
-            part.dnp = True
             part.mpn, part.lcsc = "BZT52C16", "C2105"
-            part.description = "Unconnected spare 16 V VGH zener option; DNP"
+            part.description = "Fitted 16 V VGH clamp, enabled by JP9"
         parts.append(part)
 
     for index, (ref, value, net) in enumerate(
@@ -1628,6 +1657,8 @@ def add_board(parts: list[Part]) -> None:
                 "JP6",
                 "JP7",
                 "JP8",
+                "JP9",
+                "J55",
                 "C25",
                 "C26",
                 "C27",

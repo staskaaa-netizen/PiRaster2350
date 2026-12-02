@@ -1,0 +1,2268 @@
+** Drc report for PiRaster2350.kicad_pcb **
+** Created on 2026-12-02T21:12:31 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 621 DRC violations **
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1743 mm)
+    Local override; error
+    @(157.0354 mm, 106.6164 mm): Track [/+5V] on B.Cu, length 1.0668 mm
+    @(156.6854 mm, 106.4838 mm): Track [/LCD_LED_P] on B.Cu, length 2.0554 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1743 mm)
+    Local override; error
+    @(157.0354 mm, 106.6164 mm): Track [/+5V] on B.Cu, length 1.0668 mm
+    @(156.6854 mm, 106.4714 mm): Track [/LCD_LED_P] on B.Cu, length 0.0124 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1605 mm)
+    Local override; error
+    @(122.3468 mm, 76.4514 mm): Track [/Net-(U1-USB_DM)] on F.Cu, length 0.1895 mm
+    @(121.9118 mm, 76.7204 mm): Track [/Net-(U1-USB_DP)] on F.Cu, length 0.2046 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(117.6274 mm, 75.7910 mm): Pad 1 [/+3V3] of C17 on F.Cu
+    @(117.6270 mm, 76.2960 mm): Track [/GPIO0] on F.Cu, length 0.3247 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1985 mm)
+    Local override; error
+    @(124.3468 mm, 77.1658 mm): Track [/VREG_AVDD] on F.Cu, length 0.2277 mm
+    @(124.0028 mm, 74.4066 mm): Track [/GND] on F.Cu, length 2.7032 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1850 mm)
+    Local override; error
+    @(122.3468 mm, 77.1658 mm): Pad 66 [/Net-(U1-USB_DM)] of U1 on F.Cu
+    @(121.9468 mm, 77.1658 mm): Track [/Net-(U1-USB_DP)] on F.Cu, length 0.4104 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(97.5648 mm, 98.7352 mm): Track [/HSTX_D1_N] on F.Cu, length 7.4190 mm
+    @(96.2658 mm, 99.0852 mm): Track [/HSTX_D1_P] on F.Cu, length 4.4700 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(146.9898 mm, 131.7498 mm): Track [/+5V] on B.Cu, length 0.6350 mm
+    @(74.9960 mm, 132.6998 mm): Track [/GND] on B.Cu, length 109.1896 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(146.3548 mm, 131.7498 mm): Track [/+5V] on B.Cu, length 82.6008 mm
+    @(74.9960 mm, 132.6998 mm): Track [/GND] on B.Cu, length 109.1896 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1577 mm)
+    Local override; error
+    @(115.0100 mm, 85.0658 mm): Track [/GPIO18] on F.Cu, length 15.6239 mm
+    @(104.3432 mm, 96.1677 mm): Track [/GPIO19] on F.Cu, length 4.0099 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(132.7272 mm, 81.6356 mm): Track [/GPIO45_ADC5] on F.Cu, length 4.8900 mm
+    @(130.9331 mm, 80.2658 mm): Track [/GPIO44_ADC4] on F.Cu, length 5.5293 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(125.4468 mm, 80.2658 mm): Track [/GPIO44_ADC4] on F.Cu, length 5.4863 mm
+    @(130.9574 mm, 79.8658 mm): Track [/GPIO45_ADC5] on F.Cu, length 2.5029 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(200.1916 mm, 170.5751 mm): Pad 12 [/ESP_RXD] of U5 on F.Cu
+    @(201.2072 mm, 171.1751 mm): Track [/+3V3_ESP] on F.Cu, length 0.8067 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(134.8429 mm, 84.1756 mm): Track [/GPIO44_ADC4] on F.Cu, length 2.7743 mm
+    @(130.9089 mm, 80.6658 mm): Track [/GPIO43_ADC3] on F.Cu, length 8.5557 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(157.5942 mm, 105.5626 mm): Track [/LCD_LED_P] on B.Cu, length 1.2852 mm
+    @(157.0354 mm, 106.6164 mm): Track [/+5V] on B.Cu, length 1.0668 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(74.9960 mm, 132.6998 mm): Track [/GND] on B.Cu, length 109.1896 mm
+    @(146.3548 mm, 131.7498 mm): Track [/+5V] on B.Cu, length 43.6390 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(124.1998 mm, 101.7078 mm): Track [/LCD_G4] on F.Cu, length 4.0427 mm
+    @(121.8412 mm, 104.4907 mm): Track [/LCD_G5] on F.Cu, length 3.7598 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(74.9960 mm, 132.6998 mm): Track [/GND] on B.Cu, length 109.1896 mm
+    @(161.7726 mm, 116.9670 mm): Track [/+5V] on B.Cu, length 20.9060 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(110.9384 mm, 108.9064 mm): Track [/LCD_VCOM] on B.Cu, length 18.3310 mm
+    @(114.8334 mm, 108.3564 mm): Via [/GND] on F.Cu - B.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(202.2524 mm, 180.2935 mm): Track [/RS232_RTS] on B.Cu, length 1.1246 mm
+    @(202.4888 mm, 179.5621 mm): Track [/RS232_CTS] on B.Cu, length 11.4141 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(96.8668 mm, 101.0852 mm): Track [/HSTX_D2_P] on F.Cu, length 1.7697 mm
+    @(97.5328 mm, 100.7352 mm): Track [/HSTX_D2_N] on F.Cu, length 7.3870 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(117.9468 mm, 86.9658 mm): Track [/+3V3] on F.Cu, length 1.1115 mm
+    @(117.6274 mm, 88.8210 mm): Track [/LCD_R6] on F.Cu, length 1.0174 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1611 mm)
+    Local override; error
+    @(99.7142 mm, 99.2886 mm): Track [/GPIO14] on F.Cu, length 0.5760 mm
+    @(99.1382 mm, 100.3046 mm): Track [/GPIO15] on F.Cu, length 5.5494 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(203.3524 mm, 181.2385 mm): PTH pad 3 [/RS232_RXD] of J2
+    @(202.2524 mm, 182.6785 mm): Track [/RS232_RTS] on B.Cu, length 2.3850 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(130.9331 mm, 80.2658 mm): Track [/GPIO44_ADC4] on F.Cu, length 5.5293 mm
+    @(130.9574 mm, 79.8658 mm): Track [/GPIO45_ADC5] on F.Cu, length 2.5029 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1850 mm)
+    Local override; error
+    @(108.4352 mm, 105.0544 mm): Via [/GND] on F.Cu - B.Cu
+    @(109.3724 mm, 105.6894 mm): Track [/LCD_VCOM] on B.Cu, length 2.4130 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(121.8412 mm, 104.4907 mm): Track [/LCD_G5] on F.Cu, length 3.7598 mm
+    @(124.1998 mm, 90.8242 mm): Track [/LCD_G4] on F.Cu, length 10.8836 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1526 mm)
+    Local override; error
+    @(115.0451 mm, 85.4658 mm): Track [/GPIO19] on F.Cu, length 15.1348 mm
+    @(108.7862 mm, 92.5576 mm): Pad 2 [/GND] of R89 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(123.1468 mm, 89.3469 mm): Track [/LCD_G5] on F.Cu, length 2.3811 mm
+    @(122.7582 mm, 89.3826 mm): Track [/LCD_G4] on F.Cu, length 2.0387 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1850 mm)
+    Local override; error
+    @(118.3468 mm, 77.1658 mm): Track [/+3V3] on F.Cu, length 1.2612 mm
+    @(117.9468 mm, 77.1658 mm): Pad 77 [/GPIO0] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1954 mm)
+    Local override; error
+    @(96.7356 mm, 104.7352 mm): Track [/HSTX_CLK_N] on F.Cu, length 1.9553 mm
+    @(92.2782 mm, 105.1306 mm): Track [/HSTX_CLK_P] on F.Cu, length 5.0780 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(157.5942 mm, 103.9240 mm): Track [/LCD_LED_P] on B.Cu, length 1.6386 mm
+    @(159.2452 mm, 104.4066 mm): Track [/+5V] on B.Cu, length 3.1251 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(90.1458 mm, 104.7352 mm): Track [/HSTX_CLK_N] on F.Cu, length 6.5898 mm
+    @(91.2208 mm, 105.6602 mm): PTH pad 16 [/HSTX_CLK_P] of J5
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(103.0622 mm, 92.8587 mm): Track [/GPIO15] on F.Cu, length 12.4594 mm
+    @(113.8709 mm, 83.7486 mm): Track [/GPIO14] on F.Cu, length 2.1229 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(42.4004 mm, 168.1148 mm): Track [/VIDEO0] on F.Cu, length 11.7094 mm
+    @(41.3004 mm, 179.1462 mm): PTH pad 5 [/GND] of J1
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1674 mm)
+    Local override; error
+    @(114.4060 mm, 78.2828 mm): Track [/GPIO6] on F.Cu, length 1.1073 mm
+    @(115.6468 mm, 78.6658 mm): Pad 2 [/GPIO5] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(200.8124 mm, 181.2385 mm): Track [/RS232_CTS] on B.Cu, length 2.3708 mm
+    @(202.2524 mm, 180.2935 mm): Track [/RS232_RTS] on B.Cu, length 1.1246 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(125.4468 mm, 80.6658 mm): Track [/GPIO43_ADC3] on F.Cu, length 5.4621 mm
+    @(130.9331 mm, 80.2658 mm): Track [/GPIO44_ADC4] on F.Cu, length 5.5293 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(81.4318 mm, 82.7792 mm): Track [/VIDEO0] on F.Cu, length 46.3042 mm
+    @(81.7818 mm, 84.0694 mm): Track [/VIDEO1] on F.Cu, length 8.1835 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1675 mm)
+    Local override; error
+    @(114.5740 mm, 83.0658 mm): Track [/GPIO14] on F.Cu, length 0.1414 mm
+    @(114.5780 mm, 83.4658 mm): Track [/GPIO15] on F.Cu, length 1.0688 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(44.9404 mm, 166.0698 mm): Track [/VIDEO1] on F.Cu, length 52.1016 mm
+    @(81.4318 mm, 129.0834 mm): Track [/VIDEO0] on F.Cu, length 55.1988 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(130.9089 mm, 80.6658 mm): Track [/GPIO43_ADC3] on F.Cu, length 8.5557 mm
+    @(130.9331 mm, 80.2658 mm): Track [/GPIO44_ADC4] on F.Cu, length 5.5293 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(103.0622 mm, 96.3806 mm): Track [/GPIO15] on F.Cu, length 3.5219 mm
+    @(102.7622 mm, 96.2406 mm): Track [/GPIO14] on F.Cu, length 4.3105 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(114.4537 mm, 83.1658 mm): Track [/GPIO14] on F.Cu, length 0.8242 mm
+    @(111.8723 mm, 84.0486 mm): Track [/GPIO15] on F.Cu, length 2.1229 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1577 mm)
+    Local override; error
+    @(115.0100 mm, 85.0658 mm): Track [/GPIO18] on F.Cu, length 15.6239 mm
+    @(115.6468 mm, 85.4658 mm): Track [/GPIO19] on F.Cu, length 0.6017 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1675 mm)
+    Local override; error
+    @(114.5740 mm, 83.0658 mm): Track [/GPIO14] on F.Cu, length 0.1414 mm
+    @(113.9952 mm, 84.0486 mm): Track [/GPIO15] on F.Cu, length 0.8242 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(117.3638 mm, 92.8240 mm): Track [/LCD_G3] on F.Cu, length 1.6456 mm
+    @(118.2274 mm, 89.0695 mm): Track [/LCD_G2] on F.Cu, length 2.4666 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(97.4852 mm, 100.3046 mm): Track [/HSTX_D1_P] on F.Cu, length 1.7245 mm
+    @(97.5648 mm, 98.7352 mm): Track [/HSTX_D1_N] on F.Cu, length 7.4190 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(134.5308 mm, 102.6036 mm): Track [/LCD_LED_P] on F.Cu, length 1.2389 mm
+    @(137.5304 mm, 101.7536 mm): Track [/LED_FB] on F.Cu, length 3.8260 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1548 mm)
+    Local override; error
+    @(122.2128 mm, 76.2388 mm): Track [/Net-(U1-USB_DM)] on F.Cu, length 0.1986 mm
+    @(122.5378 mm, 76.1828 mm): Track [/+1V1] on F.Cu, length 0.2956 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1930 mm)
+    Local override; error
+    @(65.8978 mm, 116.3343 mm): Pad 1 [/LCD_AVDD] of D14 on F.Cu
+    @(64.5668 mm, 116.3320 mm): Track [/LCD_VGH_RAW] on F.Cu, length 1.8679 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1496 mm)
+    Local override; error
+    @(155.9631 mm, 102.5168 mm): Pad 6 [/+5V] of U10 on F.Cu
+    @(154.8510 mm, 102.4762 mm): Via [/GND] on F.Cu - B.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1534 mm)
+    Local override; error
+    @(120.3412 mm, 105.6826 mm): Track [/LCD_G2] on F.Cu, length 4.6349 mm
+    @(117.3638 mm, 102.2762 mm): Track [/LCD_G3] on F.Cu, length 9.4522 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(122.3468 mm, 77.1658 mm): Track [/Net-(U1-USB_DM)] on F.Cu, length 0.7144 mm
+    @(122.5378 mm, 76.1828 mm): Track [/+1V1] on F.Cu, length 0.2956 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1660 mm)
+    Local override; error
+    @(128.8522 mm, 104.4194 mm): Pad 2 [/LCD_MODE] of R88 on F.Cu
+    @(128.3412 mm, 106.4316 mm): Track [/LCD_DE] on F.Cu, length 3.8714 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(44.9404 mm, 166.0698 mm): Track [/VIDEO1] on F.Cu, length 52.1016 mm
+    @(47.5234 mm, 163.9817 mm): Track [/VIDEO2] on F.Cu, length 48.9437 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(118.2274 mm, 89.0695 mm): Track [/LCD_G2] on F.Cu, length 2.4666 mm
+    @(118.5274 mm, 91.6604 mm): Track [/LCD_G3] on F.Cu, length 2.4666 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1786 mm)
+    Local override; error
+    @(103.6622 mm, 95.9893 mm): Track [/GPIO17] on F.Cu, length 3.8965 mm
+    @(103.9622 mm, 100.0506 mm): Track [/GPIO18] on F.Cu, length 4.6697 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(128.1650 mm, 102.3840 mm): Track [/LCD_DE] on F.Cu, length 17.3435 mm
+    @(127.8650 mm, 85.1648 mm): Track [/LCD_VS] on F.Cu, length 21.2430 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(97.5648 mm, 98.7352 mm): Track [/HSTX_D1_N] on F.Cu, length 7.4190 mm
+    @(91.7958 mm, 99.0852 mm): Track [/HSTX_D1_P] on F.Cu, length 0.8132 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1954 mm)
+    Local override; error
+    @(90.1458 mm, 104.7352 mm): Track [/HSTX_CLK_N] on F.Cu, length 6.5898 mm
+    @(91.7486 mm, 105.6602 mm): Track [/HSTX_CLK_P] on F.Cu, length 0.7490 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(100.2332 mm, 101.6206 mm): Track [/GPIO17] on F.Cu, length 1.0126 mm
+    @(101.8032 mm, 101.3206 mm): Track [/GPIO16] on F.Cu, length 2.6650 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1540 mm)
+    Local override; error
+    @(124.0028 mm, 74.4066 mm): Track [/GND] on F.Cu, length 2.7032 mm
+    @(124.3468 mm, 77.1658 mm): Pad 61 [/VREG_AVDD] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(127.8650 mm, 85.1648 mm): Track [/LCD_VS] on F.Cu, length 21.2430 mm
+    @(128.3412 mm, 102.5602 mm): Track [/LCD_DE] on F.Cu, length 0.2492 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1954 mm)
+    Local override; error
+    @(90.1458 mm, 104.7352 mm): Track [/HSTX_CLK_N] on F.Cu, length 6.5898 mm
+    @(92.2782 mm, 105.1306 mm): Track [/HSTX_CLK_P] on F.Cu, length 5.0780 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1618 mm)
+    Local override; error
+    @(82.1436 mm, 84.7344 mm): Track [/VIDEO2] on F.Cu, length 7.3279 mm
+    @(81.7818 mm, 129.2284 mm): Track [/VIDEO1] on F.Cu, length 45.1590 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(125.4468 mm, 83.4658 mm): Track [/LCD_VS] on F.Cu, length 0.7192 mm
+    @(128.1650 mm, 85.0405 mm): Track [/LCD_DE] on F.Cu, length 2.7927 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(44.9404 mm, 180.0782 mm): Track [/VIDEO1] on F.Cu, length 14.0084 mm
+    @(81.4318 mm, 129.0834 mm): Track [/VIDEO0] on F.Cu, length 55.1988 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(114.9615 mm, 84.2658 mm): Track [/GPIO16] on F.Cu, length 16.4038 mm
+    @(115.6468 mm, 84.6658 mm): Track [/GPIO17] on F.Cu, length 0.6611 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1605 mm)
+    Local override; error
+    @(122.3468 mm, 76.4514 mm): Track [/Net-(U1-USB_DM)] on F.Cu, length 0.1895 mm
+    @(121.9118 mm, 76.5158 mm): Track [/Net-(U1-USB_DP)] on F.Cu, length 0.1894 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1653 mm)
+    Local override; error
+    @(118.7468 mm, 76.4050 mm): Track [/QSPI_SS] on F.Cu, length 0.5659 mm
+    @(119.0818 mm, 75.9759 mm): Via [/QSPI_SD1] on F.Cu - B.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(103.1165 mm, 100.4316 mm): Track [/GPIO17] on F.Cu, length 1.6815 mm
+    @(101.8032 mm, 101.3206 mm): Track [/GPIO16] on F.Cu, length 2.6650 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1786 mm)
+    Local override; error
+    @(103.6622 mm, 99.8859 mm): Track [/GPIO17] on F.Cu, length 0.2980 mm
+    @(103.9622 mm, 100.0506 mm): Track [/GPIO18] on F.Cu, length 4.6697 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(126.1660 mm, 83.4658 mm): Track [/LCD_VS] on F.Cu, length 2.4028 mm
+    @(128.1650 mm, 85.0405 mm): Track [/LCD_DE] on F.Cu, length 2.7927 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(127.8650 mm, 85.1648 mm): Track [/LCD_VS] on F.Cu, length 21.2430 mm
+    @(128.1650 mm, 85.0405 mm): Track [/LCD_DE] on F.Cu, length 2.7927 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1786 mm)
+    Local override; error
+    @(103.9622 mm, 100.0506 mm): Track [/GPIO18] on F.Cu, length 4.6697 mm
+    @(103.4515 mm, 100.0966 mm): Track [/GPIO17] on F.Cu, length 0.4738 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1534 mm)
+    Local override; error
+    @(120.3412 mm, 105.6826 mm): Track [/LCD_G2] on F.Cu, length 4.6349 mm
+    @(120.8412 mm, 105.7536 mm): Track [/LCD_G3] on F.Cu, length 4.9178 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1985 mm)
+    Local override; error
+    @(124.3468 mm, 77.1658 mm): Track [/VREG_AVDD] on F.Cu, length 0.2277 mm
+    @(124.0028 mm, 77.1098 mm): Track [/GND] on F.Cu, length 0.0792 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(118.2274 mm, 89.0695 mm): Track [/LCD_G2] on F.Cu, length 2.4666 mm
+    @(118.5274 mm, 89.1938 mm): Track [/LCD_G3] on F.Cu, length 1.4416 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1850 mm)
+    Local override; error
+    @(123.5468 mm, 77.1658 mm): Pad 63 [/VREG_LX] of U1 on F.Cu
+    @(123.1468 mm, 77.1658 mm): Track [/+3V3] on F.Cu, length 0.7690 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(115.6468 mm, 85.0658 mm): Track [/GPIO18] on F.Cu, length 0.6368 mm
+    @(114.9857 mm, 84.6658 mm): Track [/GPIO17] on F.Cu, length 16.0139 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(126.1417 mm, 83.8658 mm): Track [/LCD_HS] on F.Cu, length 0.6949 mm
+    @(126.1660 mm, 83.4658 mm): Track [/LCD_VS] on F.Cu, length 2.4028 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(120.3412 mm, 105.6826 mm): Track [/LCD_G2] on F.Cu, length 4.6349 mm
+    @(118.8412 mm, 106.4316 mm): Track [/LCD_R7] on F.Cu, length 1.8247 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(44.9404 mm, 166.0698 mm): Track [/VIDEO1] on F.Cu, length 52.1016 mm
+    @(82.1318 mm, 129.3733 mm): Track [/VIDEO2] on F.Cu, length 0.3041 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(44.9404 mm, 166.0698 mm): Track [/VIDEO1] on F.Cu, length 52.1016 mm
+    @(47.5234 mm, 179.8828 mm): Track [/VIDEO2] on F.Cu, length 15.9011 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(101.8032 mm, 101.3206 mm): Track [/GPIO16] on F.Cu, length 2.6650 mm
+    @(101.9275 mm, 101.6206 mm): Track [/GPIO17] on F.Cu, length 1.6943 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(119.1468 mm, 86.9658 mm): Track [/LCD_G2] on F.Cu, length 1.1843 mm
+    @(118.5274 mm, 89.1938 mm): Track [/LCD_G3] on F.Cu, length 1.4416 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1496 mm)
+    Local override; error
+    @(155.9631 mm, 103.4668 mm): Pad 5 [/LCD_LED_P] of U10 on F.Cu
+    @(154.8510 mm, 103.4922 mm): Via [/GND] on F.Cu - B.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1694 mm)
+    Local override; error
+    @(118.7468 mm, 77.1658 mm): Track [/QSPI_SS] on F.Cu, length 0.7608 mm
+    @(119.0818 mm, 75.9759 mm): Via [/QSPI_SD1] on F.Cu - B.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1550 mm)
+    Local override; error
+    @(87.4935 mm, 80.8228 mm): Track [/VIDEO3] on F.Cu, length 7.0639 mm
+    @(82.1436 mm, 129.0574 mm): Track [/VIDEO2] on F.Cu, length 44.3230 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(118.8412 mm, 104.6069 mm): Track [/LCD_R7] on F.Cu, length 2.9379 mm
+    @(117.0638 mm, 92.6997 mm): Track [/LCD_G2] on F.Cu, length 9.7055 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(127.3412 mm, 106.4316 mm): Track [/LCD_HS] on F.Cu, length 3.8492 mm
+    @(127.2650 mm, 102.2343 mm): Track [/LCD_B7] on F.Cu, length 0.5993 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1900 mm)
+    Local override; error
+    @(115.6468 mm, 85.0658 mm): Track [/GPIO18] on F.Cu, length 0.6368 mm
+    @(115.6468 mm, 84.6658 mm): Track [/GPIO17] on F.Cu, length 0.0849 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(127.5650 mm, 102.3586 mm): Track [/LCD_HS] on F.Cu, length 17.0695 mm
+    @(127.8650 mm, 85.1648 mm): Track [/LCD_VS] on F.Cu, length 21.2430 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(91.2208 mm, 101.6602 mm): Track [/HSTX_D2_P] on F.Cu, length 0.8132 mm
+    @(97.5328 mm, 100.7352 mm): Track [/HSTX_D2_N] on F.Cu, length 7.3870 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(127.8650 mm, 85.1648 mm): Track [/LCD_VS] on F.Cu, length 21.2430 mm
+    @(127.3412 mm, 102.5824 mm): Track [/LCD_HS] on F.Cu, length 0.3165 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1534 mm)
+    Local override; error
+    @(120.3412 mm, 106.4316 mm): Track [/LCD_G2] on F.Cu, length 0.7490 mm
+    @(120.8412 mm, 105.7536 mm): Track [/LCD_G3] on F.Cu, length 4.9178 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1605 mm)
+    Local override; error
+    @(121.9118 mm, 76.5158 mm): Track [/Net-(U1-USB_DP)] on F.Cu, length 0.1894 mm
+    @(122.2128 mm, 76.3174 mm): Track [/Net-(U1-USB_DM)] on F.Cu, length 0.0786 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1845 mm)
+    Local override; error
+    @(44.9404 mm, 166.0698 mm): Track [/VIDEO1] on F.Cu, length 52.1016 mm
+    @(82.1318 mm, 129.0692 mm): Track [/VIDEO2] on F.Cu, length 0.0167 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(118.2274 mm, 89.0695 mm): Track [/LCD_G2] on F.Cu, length 2.4666 mm
+    @(117.9274 mm, 91.4119 mm): Track [/LCD_R7] on F.Cu, length 2.4666 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(82.4818 mm, 129.5183 mm): Track [/VIDEO3] on F.Cu, length 45.8825 mm
+    @(47.5234 mm, 163.9817 mm): Track [/VIDEO2] on F.Cu, length 48.9437 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(125.4468 mm, 84.2658 mm): Track [/LCD_B7] on F.Cu, length 0.6707 mm
+    @(127.5650 mm, 85.2891 mm): Track [/LCD_HS] on F.Cu, length 2.0128 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(118.5274 mm, 91.6604 mm): Track [/LCD_G3] on F.Cu, length 2.4666 mm
+    @(119.1468 mm, 88.1501 mm): Track [/LCD_G2] on F.Cu, length 1.3002 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(120.3468 mm, 88.9925 mm): Track [/XIN] on F.Cu, length 0.2933 mm
+    @(119.9468 mm, 88.9682 mm): Track [/+3V3] on F.Cu, length 0.8016 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(117.3638 mm, 92.8240 mm): Track [/LCD_G3] on F.Cu, length 1.6456 mm
+    @(118.2274 mm, 91.5361 mm): Track [/LCD_G2] on F.Cu, length 1.6456 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1924 mm)
+    Local override; error
+    @(122.5378 mm, 74.9116 mm): Via [/+1V1] on F.Cu - B.Cu
+    @(121.9454 mm, 75.3364 mm): Track [/Net-(U1-USB_DM)] on F.Cu, length 1.2700 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(82.4986 mm, 85.8177 mm): Track [/VIDEO3] on F.Cu, length 43.3165 mm
+    @(82.8486 mm, 86.7980 mm): Track [/VIDEO_HS] on F.Cu, length 6.6541 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(118.8412 mm, 104.6069 mm): Track [/LCD_R7] on F.Cu, length 2.9379 mm
+    @(118.3412 mm, 106.4316 mm): Track [/LCD_R6] on F.Cu, length 1.9005 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(91.7958 mm, 101.0852 mm): Track [/HSTX_D2_P] on F.Cu, length 5.0710 mm
+    @(97.5328 mm, 100.7352 mm): Track [/HSTX_D2_N] on F.Cu, length 7.3870 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1850 mm)
+    Local override; error
+    @(121.9468 mm, 77.1658 mm): Pad 67 [/Net-(U1-USB_DP)] of U1 on F.Cu
+    @(121.5468 mm, 77.1658 mm): Track [/+3V3] on F.Cu, length 0.9470 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(116.7638 mm, 92.5755 mm): Track [/LCD_R7] on F.Cu, length 1.6456 mm
+    @(118.2274 mm, 89.0695 mm): Track [/LCD_G2] on F.Cu, length 2.4666 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1594 mm)
+    Local override; error
+    @(82.4936 mm, 129.1392 mm): Track [/VIDEO3] on F.Cu, length 0.0632 mm
+    @(82.1436 mm, 129.0574 mm): Track [/VIDEO2] on F.Cu, length 44.3230 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(116.7638 mm, 102.5295 mm): Track [/LCD_R7] on F.Cu, length 9.9540 mm
+    @(118.3412 mm, 104.5311 mm): Track [/LCD_R6] on F.Cu, length 2.6618 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(82.4818 mm, 129.2142 mm): Track [/VIDEO3] on F.Cu, length 0.3041 mm
+    @(47.5234 mm, 163.9817 mm): Track [/VIDEO2] on F.Cu, length 48.9437 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(126.8412 mm, 102.6581 mm): Track [/LCD_B7] on F.Cu, length 3.7735 mm
+    @(126.3412 mm, 102.7339 mm): Track [/LCD_B6] on F.Cu, length 0.8822 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(50.0380 mm, 161.9621 mm): Track [/VIDEO3] on F.Cu, length 17.8191 mm
+    @(47.5234 mm, 163.9817 mm): Track [/VIDEO2] on F.Cu, length 48.9437 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(126.1175 mm, 84.2658 mm): Track [/LCD_B7] on F.Cu, length 1.6229 mm
+    @(126.0932 mm, 84.6658 mm): Track [/LCD_B6] on F.Cu, length 0.6464 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(118.7450 mm, 88.1277 mm): Track [/LCD_R7] on F.Cu, length 0.5951 mm
+    @(119.1468 mm, 88.1501 mm): Track [/LCD_G2] on F.Cu, length 1.3002 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(118.3688 mm, 71.5264 mm): Track [/QSPI_SCLK] on F.Cu, length 1.5467 mm
+    @(120.7468 mm, 75.0268 mm): Track [/QSPI_SD3] on F.Cu, length 2.9387 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(118.2274 mm, 89.0695 mm): Track [/LCD_G2] on F.Cu, length 2.4666 mm
+    @(117.9274 mm, 88.9453 mm): Track [/LCD_R7] on F.Cu, length 1.1563 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1594 mm)
+    Local override; error
+    @(82.1436 mm, 129.0574 mm): Track [/VIDEO2] on F.Cu, length 44.3230 mm
+    @(82.4986 mm, 129.1342 mm): Track [/VIDEO3] on F.Cu, length 0.0071 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(82.4818 mm, 129.5183 mm): Track [/VIDEO3] on F.Cu, length 45.8825 mm
+    @(52.5604 mm, 159.9347 mm): Track [/VIDEO_HS] on F.Cu, length 42.8102 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1607 mm)
+    Local override; error
+    @(114.5032 mm, 71.3232 mm): Track [/USB_BOOT_N] on F.Cu, length 1.7018 mm
+    @(117.1475 mm, 71.8264 mm): Track [/QSPI_SD0] on F.Cu, length 1.1427 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1845 mm)
+    Local override; error
+    @(82.4936 mm, 129.2024 mm): Track [/VIDEO3] on F.Cu, length 0.0167 mm
+    @(47.5234 mm, 163.9817 mm): Track [/VIDEO2] on F.Cu, length 48.9437 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(200.1916 mm, 174.3851 mm): Pad 15 [/GND] of U5 on F.Cu
+    @(204.6986 mm, 177.3473 mm): Track [/RS232_TXD] on F.Cu, length 5.9852 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(102.4622 mm, 92.6102 mm): Track [/GPIO13] on F.Cu, length 12.9565 mm
+    @(113.4872 mm, 83.1486 mm): Track [/GPIO12] on F.Cu, length 1.9877 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1607 mm)
+    Local override; error
+    @(116.2050 mm, 71.3232 mm): Track [/USB_BOOT_N] on F.Cu, length 1.6164 mm
+    @(117.1475 mm, 71.8264 mm): Track [/QSPI_SD0] on F.Cu, length 1.1427 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(127.2650 mm, 85.4133 mm): Track [/LCD_B7] on F.Cu, length 16.8210 mm
+    @(127.3412 mm, 102.5824 mm): Track [/LCD_HS] on F.Cu, length 0.3165 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(102.4622 mm, 94.9486 mm): Track [/GPIO13] on F.Cu, length 2.3384 mm
+    @(111.4995 mm, 83.1486 mm): Track [/GPIO12] on F.Cu, length 13.2050 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1929 mm)
+    Local override; error
+    @(114.5740 mm, 83.0658 mm): Track [/GPIO14] on F.Cu, length 0.1414 mm
+    @(113.7062 mm, 83.4486 mm): Track [/GPIO13] on F.Cu, length 1.1070 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1496 mm)
+    Local override; error
+    @(154.8510 mm, 104.5082 mm): Via [/GND] on F.Cu - B.Cu
+    @(155.9631 mm, 104.4168 mm): Pad 4 [/BL_EN] of U10 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(119.1468 mm, 88.1501 mm): Track [/LCD_G2] on F.Cu, length 1.3002 mm
+    @(117.9274 mm, 91.4119 mm): Track [/LCD_R7] on F.Cu, length 2.4666 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(127.3412 mm, 102.5824 mm): Track [/LCD_HS] on F.Cu, length 0.3165 mm
+    @(127.2650 mm, 102.2343 mm): Track [/LCD_B7] on F.Cu, length 0.5993 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1750 mm)
+    Local override; error
+    @(53.2947 mm, 111.3829 mm): Pad 4 [/TFT_BIAS_EN] of U8 on F.Cu
+    @(54.4322 mm, 111.3586 mm): Via [/GND] on F.Cu - B.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(118.3688 mm, 71.5264 mm): Track [/QSPI_SCLK] on F.Cu, length 1.5467 mm
+    @(118.6688 mm, 72.9488 mm): Track [/QSPI_SD3] on F.Cu, length 1.7780 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(121.0718 mm, 75.8652 mm): Track [/Net-(U1-USB_DP)] on F.Cu, length 0.9201 mm
+    @(120.7468 mm, 77.1658 mm): Track [/QSPI_SD3] on F.Cu, length 2.1390 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1595 mm)
+    Local override; error
+    @(82.8318 mm, 129.4360 mm): Track [/VIDEO_HS] on F.Cu, length 0.0238 mm
+    @(82.4818 mm, 129.5183 mm): Track [/VIDEO3] on F.Cu, length 45.8825 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1800 mm)
+    Local override; error
+    @(82.8486 mm, 129.4192 mm): Track [/VIDEO_HS] on F.Cu, length 42.6212 mm
+    @(82.4818 mm, 129.5183 mm): Track [/VIDEO3] on F.Cu, length 45.8825 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1904 mm)
+    Local override; error
+    @(126.9650 mm, 85.5376 mm): Track [/LCD_B6] on F.Cu, length 1.2329 mm
+    @(125.4468 mm, 85.0658 mm): Track [/LCD_B5] on F.Cu, length 0.5650 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(82.8318 mm, 129.6633 mm): Track [/VIDEO_HS] on F.Cu, length 0.2273 mm
+    @(82.4818 mm, 129.5183 mm): Track [/VIDEO3] on F.Cu, length 45.8825 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(99.1382 mm, 98.2726 mm): Track [/GPIO13] on F.Cu, length 4.7008 mm
+    @(102.7622 mm, 92.7345 mm): Track [/GPIO14] on F.Cu, length 3.5061 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(118.0688 mm, 71.8264 mm): Track [/QSPI_SD0] on F.Cu, length 0.9213 mm
+    @(118.3688 mm, 71.5264 mm): Track [/QSPI_SCLK] on F.Cu, length 1.5467 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1850 mm)
+    Local override; error
+    @(117.9468 mm, 86.9658 mm): Track [/+3V3] on F.Cu, length 1.1538 mm
+    @(118.3468 mm, 86.9658 mm): Pad 25 [/LCD_R6] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(122.3468 mm, 76.4514 mm): Track [/Net-(U1-USB_DM)] on F.Cu, length 0.1895 mm
+    @(122.5378 mm, 76.1828 mm): Track [/+1V1] on F.Cu, length 0.2956 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(137.5304 mm, 101.7536 mm): Track [/LED_FB] on F.Cu, length 3.8260 mm
+    @(134.5308 mm, 102.6036 mm): Via [/LCD_LED_P] on F.Cu - B.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(116.4590 mm, 70.7136 mm): Track [/QSPI_SCLK] on F.Cu, length 1.1495 mm
+    @(117.1475 mm, 71.8264 mm): Track [/QSPI_SD0] on F.Cu, length 1.1427 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1850 mm)
+    Local override; error
+    @(125.4468 mm, 79.0658 mm): Pad 58 [/GPIO47_ADC7] of U1 on F.Cu
+    @(125.4468 mm, 78.6658 mm): Track [/+3V3] on F.Cu, length 1.2428 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(120.3468 mm, 88.9925 mm): Track [/XIN] on F.Cu, length 0.2933 mm
+    @(119.9468 mm, 86.9658 mm): Track [/+3V3] on F.Cu, length 2.0024 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(82.4818 mm, 129.2142 mm): Track [/VIDEO3] on F.Cu, length 0.3041 mm
+    @(52.5604 mm, 159.9347 mm): Track [/VIDEO_HS] on F.Cu, length 42.8102 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(126.9650 mm, 102.1101 mm): Track [/LCD_B6] on F.Cu, length 16.5725 mm
+    @(127.2650 mm, 102.2343 mm): Track [/LCD_B7] on F.Cu, length 0.5993 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(118.3468 mm, 88.1016 mm): Track [/LCD_R6] on F.Cu, length 1.1358 mm
+    @(117.9274 mm, 88.9453 mm): Track [/LCD_R7] on F.Cu, length 1.1563 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(113.4872 mm, 83.1486 mm): Track [/GPIO12] on F.Cu, length 1.9877 mm
+    @(111.6238 mm, 83.4486 mm): Track [/GPIO13] on F.Cu, length 2.0824 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1810 mm)
+    Local override; error
+    @(97.9912 mm, 97.1296 mm): Track [/HSTX_D0_N] on F.Cu, length 5.8400 mm
+    @(97.7392 mm, 98.2726 mm): Track [/HSTX_D0_P] on F.Cu, length 1.0776 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(82.4818 mm, 129.5183 mm): Track [/VIDEO3] on F.Cu, length 45.8825 mm
+    @(52.5604 mm, 179.7988 mm): Track [/VIDEO_HS] on F.Cu, length 19.8641 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(157.5942 mm, 105.5626 mm): Track [/LCD_LED_P] on B.Cu, length 1.2852 mm
+    @(159.2452 mm, 104.4066 mm): Track [/+5V] on B.Cu, length 3.1251 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1750 mm)
+    Local override; error
+    @(53.2947 mm, 113.2829 mm): Pad 5 [/+5V] of U8 on F.Cu
+    @(54.4322 mm, 113.2636 mm): Via [/GND] on F.Cu - B.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(126.6650 mm, 101.9858 mm): Track [/LCD_B5] on F.Cu, length 1.1650 mm
+    @(126.3412 mm, 106.4316 mm): Track [/LCD_B6] on F.Cu, length 3.6977 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(111.7481 mm, 83.7486 mm): Track [/GPIO14] on F.Cu, length 12.7079 mm
+    @(111.6238 mm, 83.4486 mm): Track [/GPIO13] on F.Cu, length 2.0824 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1810 mm)
+    Local override; error
+    @(97.9912 mm, 97.1296 mm): Track [/HSTX_D0_N] on F.Cu, length 5.8400 mm
+    @(96.9772 mm, 97.5106 mm): Track [/HSTX_D0_P] on F.Cu, length 5.6068 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(110.9384 mm, 108.9064 mm): Track [/LCD_VCOM] on B.Cu, length 18.3310 mm
+    @(119.6594 mm, 108.3564 mm): Via [/GND] on F.Cu - B.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1786 mm)
+    Local override; error
+    @(114.4537 mm, 83.1658 mm): Track [/GPIO14] on F.Cu, length 0.8242 mm
+    @(111.6238 mm, 83.4486 mm): Track [/GPIO13] on F.Cu, length 2.0824 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1548 mm)
+    Local override; error
+    @(115.5937 mm, 70.4400 mm): Track [/QSPI_SCLK] on F.Cu, length 0.3869 mm
+    @(116.3395 mm, 71.0184 mm): Track [/QSPI_SD0] on F.Cu, length 0.7199 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(117.6274 mm, 88.8210 mm): Track [/LCD_R6] on F.Cu, length 1.0174 mm
+    @(117.9274 mm, 91.4119 mm): Track [/LCD_R7] on F.Cu, length 2.4666 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(117.6274 mm, 91.2876 mm): Track [/LCD_R6] on F.Cu, length 2.4666 mm
+    @(117.9274 mm, 91.4119 mm): Track [/LCD_R7] on F.Cu, length 2.4666 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1611 mm)
+    Local override; error
+    @(99.1382 mm, 100.3046 mm): Track [/GPIO15] on F.Cu, length 5.5494 mm
+    @(102.7622 mm, 92.7345 mm): Track [/GPIO14] on F.Cu, length 3.5061 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(116.4590 mm, 92.4560 mm): Track [/LCD_R6] on F.Cu, length 1.6524 mm
+    @(117.9274 mm, 91.4119 mm): Track [/LCD_R7] on F.Cu, length 2.4666 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(118.3688 mm, 73.0731 mm): Track [/QSPI_SCLK] on F.Cu, length 2.7973 mm
+    @(118.0688 mm, 73.1973 mm): Track [/QSPI_SD0] on F.Cu, length 1.3709 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1929 mm)
+    Local override; error
+    @(113.7062 mm, 83.4486 mm): Track [/GPIO13] on F.Cu, length 1.1070 mm
+    @(115.6468 mm, 83.0658 mm): Track [/GPIO14] on F.Cu, length 1.0728 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(120.6782 mm, 93.8838 mm): Track [/XIN] on F.Cu, length 2.1040 mm
+    @(119.7532 mm, 95.2128 mm): Pad 4 [/GND] of X1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(126.3412 mm, 102.7339 mm): Track [/LCD_B6] on F.Cu, length 0.8822 mm
+    @(127.2650 mm, 102.2343 mm): Track [/LCD_B7] on F.Cu, length 0.5993 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(113.8709 mm, 83.7486 mm): Track [/GPIO14] on F.Cu, length 2.1229 mm
+    @(111.6238 mm, 83.4486 mm): Track [/GPIO13] on F.Cu, length 2.0824 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(75.1781 mm, 176.2447 mm): Track [/USB_D+] on F.Cu, length 34.8877 mm
+    @(74.4281 mm, 180.5493 mm): Track [/USB_D-] on F.Cu, length 39.5853 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(117.2718 mm, 71.5264 mm): Track [/QSPI_SCLK] on F.Cu, length 1.0970 mm
+    @(117.1475 mm, 71.8264 mm): Track [/QSPI_SD0] on F.Cu, length 1.1427 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1904 mm)
+    Local override; error
+    @(126.0118 mm, 85.0658 mm): Track [/LCD_B5] on F.Cu, length 0.9238 mm
+    @(126.9650 mm, 85.5376 mm): Track [/LCD_B6] on F.Cu, length 1.2329 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1786 mm)
+    Local override; error
+    @(113.7062 mm, 83.4486 mm): Track [/GPIO13] on F.Cu, length 1.1070 mm
+    @(114.4740 mm, 83.1658 mm): Track [/GPIO14] on F.Cu, length 0.0203 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(91.1726 mm, 125.3624 mm): Track [/USB_D+] on F.Cu, length 40.7101 mm
+    @(90.7796 mm, 124.6124 mm): Track [/USB_D-] on F.Cu, length 40.7924 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(117.8412 mm, 106.4316 mm): Track [/LCD_R5] on F.Cu, length 1.9762 mm
+    @(118.3412 mm, 104.5311 mm): Track [/LCD_R6] on F.Cu, length 2.6618 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(122.0216 mm, 70.6628 mm): Track [/USB_D-] on F.Cu, length 1.2176 mm
+    @(131.1207 mm, 69.9128 mm): Track [/USB_D+] on F.Cu, length 9.6499 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(131.1207 mm, 69.9128 mm): Track [/USB_D+] on F.Cu, length 9.6499 mm
+    @(140.3858 mm, 80.2386 mm): Track [/USB_D-] on F.Cu, length 13.5422 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1548 mm)
+    Local override; error
+    @(118.8412 mm, 104.6069 mm): Track [/LCD_R7] on F.Cu, length 2.9379 mm
+    @(116.4590 mm, 102.6489 mm): Track [/LCD_R6] on F.Cu, length 10.1929 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(184.1856 mm, 132.6998 mm): Track [/GND] on B.Cu, length 8.1756 mm
+    @(146.3548 mm, 131.7498 mm): Track [/+5V] on B.Cu, length 43.6390 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1611 mm)
+    Local override; error
+    @(99.1382 mm, 100.3046 mm): Track [/GPIO15] on F.Cu, length 5.5494 mm
+    @(102.7622 mm, 96.2406 mm): Track [/GPIO14] on F.Cu, length 4.3105 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(141.1358 mm, 79.9279 mm): Track [/USB_D+] on F.Cu, length 14.1635 mm
+    @(140.3858 mm, 80.2386 mm): Track [/USB_D-] on F.Cu, length 13.5422 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(146.3548 mm, 131.7498 mm): Track [/+5V] on B.Cu, length 82.6008 mm
+    @(74.9960 mm, 132.6998 mm): Track [/GND] on B.Cu, length 0.9848 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(117.5068 mm, 87.5951 mm): Track [/LCD_R5] on F.Cu, length 0.5893 mm
+    @(115.8542 mm, 88.8234 mm): Track [/LCD_R4] on F.Cu, length 1.9129 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1660 mm)
+    Local override; error
+    @(125.8412 mm, 102.8096 mm): Track [/LCD_B5] on F.Cu, length 3.6220 mm
+    @(125.3412 mm, 102.8627 mm): Track [/LCD_B4] on F.Cu, length 1.4479 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(141.1358 mm, 79.9279 mm): Track [/USB_D+] on F.Cu, length 14.1635 mm
+    @(130.8100 mm, 70.6628 mm): Track [/USB_D-] on F.Cu, length 8.7884 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(90.7796 mm, 124.6124 mm): Track [/USB_D-] on F.Cu, length 40.7924 mm
+    @(75.1781 mm, 141.3569 mm): Track [/USB_D+] on F.Cu, length 22.6197 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(75.1781 mm, 141.3569 mm): Track [/USB_D+] on F.Cu, length 22.6197 mm
+    @(74.4281 mm, 180.5493 mm): Track [/USB_D-] on F.Cu, length 39.5853 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(74.4281 mm, 180.5493 mm): Track [/USB_D-] on F.Cu, length 39.5853 mm
+    @(77.5462 mm, 178.6128 mm): Track [/USB_D+] on F.Cu, length 3.3491 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1529 mm)
+    Local override; error
+    @(196.8246 mm, 173.5965 mm): Track [/+3V3_ESP] on F.Cu, length 3.4244 mm
+    @(200.1916 mm, 171.8451 mm): Pad 13 [/RS232_RXD] of U5 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1513 mm)
+    Local override; error
+    @(120.1394 mm, 89.1999 mm): Track [/XIN] on F.Cu, length 4.1451 mm
+    @(119.9468 mm, 86.9658 mm): Track [/+3V3] on F.Cu, length 2.0024 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(117.2068 mm, 87.4708 mm): Track [/LCD_R4] on F.Cu, length 0.4758 mm
+    @(117.5068 mm, 87.0058 mm): Track [/LCD_R5] on F.Cu, length 0.0566 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(126.6650 mm, 85.7190 mm): Track [/LCD_B5] on F.Cu, length 16.2668 mm
+    @(126.3412 mm, 102.7339 mm): Track [/LCD_B6] on F.Cu, length 0.8822 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1850 mm)
+    Local override; error
+    @(120.3468 mm, 86.9658 mm): Pad 30 [/XIN] of U1 on F.Cu
+    @(119.9468 mm, 86.9658 mm): Track [/+3V3] on F.Cu, length 1.0550 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(120.7468 mm, 75.0268 mm): Track [/QSPI_SD3] on F.Cu, length 2.9387 mm
+    @(120.3468 mm, 75.0511 mm): Track [/QSPI_SCLK] on F.Cu, length 2.1147 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(91.1726 mm, 125.3624 mm): Track [/USB_D+] on F.Cu, length 40.7101 mm
+    @(131.5720 mm, 124.6124 mm): Track [/USB_D-] on F.Cu, length 12.4646 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(114.3700 mm, 82.2658 mm): Track [/GPIO12] on F.Cu, length 1.2485 mm
+    @(111.6238 mm, 83.4486 mm): Track [/GPIO13] on F.Cu, length 2.0824 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1548 mm)
+    Local override; error
+    @(115.8673 mm, 70.7136 mm): Track [/QSPI_SCLK] on F.Cu, length 0.5917 mm
+    @(117.1475 mm, 71.8264 mm): Track [/QSPI_SD0] on F.Cu, length 1.1427 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1850 mm)
+    Local override; error
+    @(125.4468 mm, 82.2658 mm): Track [/+3V3] on F.Cu, length 0.6150 mm
+    @(125.4468 mm, 82.6658 mm): Pad 49 [/GPIO40_ADC0] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(141.1358 mm, 116.1093 mm): Track [/USB_D+] on F.Cu, length 36.1813 mm
+    @(140.3858 mm, 80.2386 mm): Track [/USB_D-] on F.Cu, length 13.5422 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(118.0688 mm, 71.8264 mm): Track [/QSPI_SD0] on F.Cu, length 0.9213 mm
+    @(116.4590 mm, 70.7136 mm): Track [/QSPI_SCLK] on F.Cu, length 1.1495 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(199.2460 mm, 171.1751 mm): Track [/+3V3_ESP] on F.Cu, length 1.9611 mm
+    @(200.1916 mm, 170.5751 mm): Pad 12 [/ESP_RXD] of U5 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(102.4622 mm, 94.9486 mm): Track [/GPIO13] on F.Cu, length 2.3384 mm
+    @(102.1622 mm, 92.4859 mm): Track [/GPIO12] on F.Cu, length 2.2307 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(126.6650 mm, 101.9858 mm): Track [/LCD_B5] on F.Cu, length 1.1650 mm
+    @(126.3412 mm, 102.7339 mm): Track [/LCD_B6] on F.Cu, length 0.8822 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(141.1358 mm, 79.9279 mm): Track [/USB_D+] on F.Cu, length 14.1635 mm
+    @(140.3858 mm, 115.7986 mm): Track [/USB_D-] on F.Cu, length 35.5600 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1548 mm)
+    Local override; error
+    @(118.3412 mm, 104.5311 mm): Track [/LCD_R6] on F.Cu, length 2.6618 mm
+    @(116.1542 mm, 102.7684 mm): Track [/LCD_R5] on F.Cu, length 13.8207 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1546 mm)
+    Local override; error
+    @(122.3468 mm, 77.1658 mm): Track [/Net-(U1-USB_DM)] on F.Cu, length 0.7144 mm
+    @(122.5378 mm, 74.9116 mm): Track [/+1V1] on F.Cu, length 1.2712 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(103.6622 mm, 95.9893 mm): Track [/GPIO17] on F.Cu, length 3.8965 mm
+    @(114.9615 mm, 84.2658 mm): Track [/GPIO16] on F.Cu, length 16.4038 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(115.8542 mm, 88.8234 mm): Track [/LCD_R4] on F.Cu, length 1.9129 mm
+    @(116.1542 mm, 88.9477 mm): Track [/LCD_R5] on F.Cu, length 1.9129 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1548 mm)
+    Local override; error
+    @(115.6196 mm, 71.0184 mm): Track [/QSPI_SD0] on F.Cu, length 1.8327 mm
+    @(114.5032 mm, 71.3232 mm): Track [/USB_BOOT_N] on F.Cu, length 1.7018 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(90.7796 mm, 124.6124 mm): Track [/USB_D-] on F.Cu, length 40.7924 mm
+    @(131.8827 mm, 125.3624 mm): Track [/USB_D+] on F.Cu, length 13.0859 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1573 mm)
+    Local override; error
+    @(117.3412 mm, 106.4316 mm): Track [/LCD_R4] on F.Cu, length 2.0416 mm
+    @(117.8412 mm, 104.4554 mm): Track [/LCD_R5] on F.Cu, length 2.3858 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(117.3412 mm, 104.3900 mm): Track [/LCD_R4] on F.Cu, length 2.1029 mm
+    @(116.8412 mm, 104.3143 mm): Track [/LCD_R3] on F.Cu, length 2.1173 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1900 mm)
+    Local override; error
+    @(119.9468 mm, 77.1658 mm): Track [/QSPI_SD0] on F.Cu, length 2.0905 mm
+    @(119.6068 mm, 77.1398 mm): Track [/QSPI_SD2] on F.Cu, length 0.0340 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(102.4622 mm, 94.9486 mm): Track [/GPIO13] on F.Cu, length 2.3384 mm
+    @(102.1622 mm, 94.7166 mm): Track [/GPIO12] on F.Cu, length 3.5921 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(117.5068 mm, 87.5951 mm): Track [/LCD_R5] on F.Cu, length 0.5893 mm
+    @(117.2068 mm, 87.4708 mm): Track [/LCD_R4] on F.Cu, length 0.4758 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(111.4995 mm, 83.1486 mm): Track [/GPIO12] on F.Cu, length 13.2050 mm
+    @(111.6238 mm, 83.4486 mm): Track [/GPIO13] on F.Cu, length 2.0824 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(118.3688 mm, 71.5264 mm): Track [/QSPI_SCLK] on F.Cu, length 1.5467 mm
+    @(118.0688 mm, 73.1973 mm): Track [/QSPI_SD0] on F.Cu, length 1.3709 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(103.6622 mm, 99.8859 mm): Track [/GPIO17] on F.Cu, length 0.2980 mm
+    @(103.3622 mm, 99.7616 mm): Track [/GPIO16] on F.Cu, length 0.2291 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(116.4590 mm, 70.7136 mm): Track [/QSPI_SCLK] on F.Cu, length 1.1495 mm
+    @(116.3395 mm, 71.0184 mm): Track [/QSPI_SD0] on F.Cu, length 0.7199 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(103.6622 mm, 99.8859 mm): Track [/GPIO17] on F.Cu, length 0.2980 mm
+    @(103.3272 mm, 99.7966 mm): Track [/GPIO16] on F.Cu, length 2.1553 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(115.8542 mm, 88.8234 mm): Track [/LCD_R4] on F.Cu, length 1.9129 mm
+    @(116.1542 mm, 102.7684 mm): Track [/LCD_R5] on F.Cu, length 13.8207 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1850 mm)
+    Local override; error
+    @(115.6468 mm, 83.4658 mm): Pad 14 [/GPIO15] of U1 on F.Cu
+    @(115.6468 mm, 83.8658 mm): Track [/+3V3] on F.Cu, length 1.0712 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(120.7468 mm, 75.0268 mm): Track [/QSPI_SD3] on F.Cu, length 2.9387 mm
+    @(121.0718 mm, 74.2690 mm): Track [/Net-(U1-USB_DP)] on F.Cu, length 1.5962 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(126.3650 mm, 85.9282 mm): Track [/LCD_B4] on F.Cu, length 0.6539 mm
+    @(126.6650 mm, 85.7190 mm): Track [/LCD_B5] on F.Cu, length 16.2668 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(118.3688 mm, 71.5264 mm): Track [/QSPI_SCLK] on F.Cu, length 1.5467 mm
+    @(119.9468 mm, 75.0753 mm): Track [/QSPI_SD0] on F.Cu, length 2.6559 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(115.8542 mm, 102.9030 mm): Track [/LCD_R4] on F.Cu, length 14.0796 mm
+    @(117.8412 mm, 104.4554 mm): Track [/LCD_R5] on F.Cu, length 2.3858 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1810 mm)
+    Local override; error
+    @(117.5068 mm, 87.5951 mm): Track [/LCD_R5] on F.Cu, length 0.5893 mm
+    @(117.1760 mm, 86.9950 mm): Track [/LCD_R4] on F.Cu, length 0.0413 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1527 mm)
+    Local override; error
+    @(117.3023 mm, 76.2960 mm): Track [/GPIO0] on F.Cu, length 3.2761 mm
+    @(117.6274 mm, 75.7910 mm): Pad 1 [/+3V3] of C17 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(91.2208 mm, 97.6602 mm): PTH pad 8 [/HSTX_D0_P] of J5
+    @(91.7568 mm, 96.7352 mm): Track [/HSTX_D0_N] on F.Cu, length 1.6110 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1502 mm)
+    Local override; error
+    @(117.5068 mm, 87.5951 mm): Track [/LCD_R5] on F.Cu, length 0.5893 mm
+    @(117.2068 mm, 86.9950 mm): Track [/LCD_R4] on F.Cu, length 0.0308 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1660 mm)
+    Local override; error
+    @(126.6650 mm, 101.9858 mm): Track [/LCD_B5] on F.Cu, length 1.1650 mm
+    @(126.3650 mm, 101.8389 mm): Track [/LCD_B4] on F.Cu, length 15.9107 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(103.6622 mm, 99.8859 mm): Track [/GPIO17] on F.Cu, length 0.2980 mm
+    @(103.3622 mm, 95.8651 mm): Track [/GPIO16] on F.Cu, length 3.8965 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(117.6274 mm, 88.8210 mm): Track [/LCD_R6] on F.Cu, length 1.0174 mm
+    @(117.9468 mm, 88.0773 mm): Track [/+3V3] on F.Cu, length 1.3856 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(117.3412 mm, 104.3900 mm): Track [/LCD_R4] on F.Cu, length 2.1029 mm
+    @(115.5542 mm, 103.0273 mm): Track [/LCD_R3] on F.Cu, length 1.8201 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(117.9468 mm, 76.6158 mm): Track [/GPIO0] on F.Cu, length 0.4523 mm
+    @(117.6274 mm, 75.7910 mm): Pad 1 [/+3V3] of C17 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1660 mm)
+    Local override; error
+    @(126.6650 mm, 101.9858 mm): Track [/LCD_B5] on F.Cu, length 1.1650 mm
+    @(125.3412 mm, 102.8627 mm): Track [/LCD_B4] on F.Cu, length 1.4479 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1852 mm)
+    Local override; error
+    @(122.3468 mm, 77.1658 mm): Pad 66 [/Net-(U1-USB_DM)] of U1 on F.Cu
+    @(121.9468 mm, 76.7554 mm): Track [/Net-(U1-USB_DP)] on F.Cu, length 0.0495 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(124.8458 mm, 102.3647 mm): Track [/LCD_G7] on F.Cu, length 0.0103 mm
+    @(124.8412 mm, 102.8039 mm): Track [/LCD_B3] on F.Cu, length 0.4308 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1810 mm)
+    Local override; error
+    @(96.9772 mm, 97.5106 mm): Track [/HSTX_D0_P] on F.Cu, length 5.6068 mm
+    @(92.1512 mm, 97.1296 mm): Track [/HSTX_D0_N] on F.Cu, length 0.5578 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(115.8542 mm, 88.8234 mm): Track [/LCD_R4] on F.Cu, length 1.9129 mm
+    @(116.7384 mm, 86.9742 mm): Track [/LCD_R3] on F.Cu, length 0.5407 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(103.6622 mm, 95.9893 mm): Track [/GPIO17] on F.Cu, length 3.8965 mm
+    @(115.0100 mm, 85.0658 mm): Track [/GPIO18] on F.Cu, length 15.6239 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1572 mm)
+    Local override; error
+    @(121.0718 mm, 75.8652 mm): Track [/Net-(U1-USB_DP)] on F.Cu, length 0.9201 mm
+    @(121.5468 mm, 77.1658 mm): Pad 68 [/+3V3] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(124.8458 mm, 102.3751 mm): Track [/LCD_G7] on F.Cu, length 2.8349 mm
+    @(124.8412 mm, 106.4316 mm): Track [/LCD_B3] on F.Cu, length 3.6277 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1840 mm)
+    Local override; error
+    @(119.5728 mm, 77.1398 mm): Track [/QSPI_SD2] on F.Cu, length 0.0368 mm
+    @(119.9468 mm, 77.1658 mm): Pad 72 [/QSPI_SD0] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1709 mm)
+    Local override; error
+    @(124.8458 mm, 102.3647 mm): Track [/LCD_G7] on F.Cu, length 0.0103 mm
+    @(125.1458 mm, 102.4993 mm): Track [/LCD_B3] on F.Cu, length 0.0103 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(103.9622 mm, 96.1136 mm): Track [/GPIO18] on F.Cu, length 3.9370 mm
+    @(103.6622 mm, 99.8859 mm): Track [/GPIO17] on F.Cu, length 0.2980 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(124.3468 mm, 89.2741 mm): Track [/LCD_B3] on F.Cu, length 2.3083 mm
+    @(123.9468 mm, 89.2984 mm): Track [/LCD_G7] on F.Cu, length 1.6306 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1900 mm)
+    Local override; error
+    @(119.1503 mm, 75.2337 mm): Track [/QSPI_SD2] on F.Cu, length 0.6456 mm
+    @(119.9468 mm, 77.1658 mm): Track [/QSPI_SD0] on F.Cu, length 2.0905 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1786 mm)
+    Local override; error
+    @(103.1165 mm, 100.4316 mm): Track [/GPIO17] on F.Cu, length 1.6815 mm
+    @(103.9622 mm, 100.0506 mm): Track [/GPIO18] on F.Cu, length 4.6697 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(125.0998 mm, 102.1107 mm): Track [/LCD_G7] on F.Cu, length 0.3592 mm
+    @(125.3998 mm, 102.2350 mm): Track [/LCD_B3] on F.Cu, length 11.9079 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(117.3412 mm, 104.3900 mm): Track [/LCD_R4] on F.Cu, length 2.1029 mm
+    @(115.5542 mm, 88.6991 mm): Track [/LCD_R3] on F.Cu, length 14.3281 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1709 mm)
+    Local override; error
+    @(124.8458 mm, 102.3647 mm): Track [/LCD_G7] on F.Cu, length 0.0103 mm
+    @(125.1458 mm, 102.4890 mm): Track [/LCD_B3] on F.Cu, length 0.3592 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1572 mm)
+    Local override; error
+    @(121.5468 mm, 77.1658 mm): Pad 68 [/+3V3] of U1 on F.Cu
+    @(121.9118 mm, 76.5158 mm): Track [/Net-(U1-USB_DP)] on F.Cu, length 0.1894 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(123.9468 mm, 89.2984 mm): Track [/LCD_G7] on F.Cu, length 1.6306 mm
+    @(125.3998 mm, 90.3271 mm): Track [/LCD_B3] on F.Cu, length 1.4892 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(115.8542 mm, 88.8234 mm): Track [/LCD_R4] on F.Cu, length 1.9129 mm
+    @(116.7384 mm, 87.5149 mm): Track [/LCD_R3] on F.Cu, length 1.6747 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(124.8458 mm, 102.3751 mm): Track [/LCD_G7] on F.Cu, length 2.8349 mm
+    @(124.8412 mm, 102.8039 mm): Track [/LCD_B3] on F.Cu, length 0.4308 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1850 mm)
+    Local override; error
+    @(115.6468 mm, 79.4658 mm): Pad 4 [/GPIO7] of U1 on F.Cu
+    @(115.6468 mm, 79.8658 mm): Track [/+3V3] on F.Cu, length 1.1342 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1709 mm)
+    Local override; error
+    @(124.8458 mm, 102.3647 mm): Track [/LCD_G7] on F.Cu, length 0.0103 mm
+    @(124.5458 mm, 102.2405 mm): Track [/LCD_G6] on F.Cu, length 0.0103 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(125.0998 mm, 90.4514 mm): Track [/LCD_G7] on F.Cu, length 11.6593 mm
+    @(125.1458 mm, 102.4890 mm): Track [/LCD_B3] on F.Cu, length 0.3592 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1850 mm)
+    Local override; error
+    @(120.7468 mm, 77.1658 mm): Pad 70 [/QSPI_SD3] of U1 on F.Cu
+    @(121.1468 mm, 77.1658 mm): Track [/+3V3] on F.Cu, length 1.1820 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(122.8412 mm, 104.3797 mm): Track [/LCD_G7] on F.Cu, length 2.0519 mm
+    @(124.5458 mm, 102.2508 mm): Track [/LCD_G6] on F.Cu, length 3.1178 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(123.9468 mm, 86.9658 mm): Track [/LCD_G7] on F.Cu, length 2.3326 mm
+    @(123.5468 mm, 89.3227 mm): Track [/LCD_G6] on F.Cu, length 1.7720 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1573 mm)
+    Local override; error
+    @(124.8412 mm, 102.8039 mm): Track [/LCD_B3] on F.Cu, length 0.4308 mm
+    @(125.0998 mm, 102.1107 mm): Track [/LCD_G7] on F.Cu, length 0.3592 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(119.6068 mm, 77.1398 mm): Track [/QSPI_SD2] on F.Cu, length 0.0340 mm
+    @(119.9468 mm, 77.1658 mm): Pad 72 [/QSPI_SD0] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(123.5468 mm, 89.3227 mm): Track [/LCD_G6] on F.Cu, length 1.7720 mm
+    @(123.9468 mm, 89.2984 mm): Track [/LCD_G7] on F.Cu, length 1.6306 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1900 mm)
+    Local override; error
+    @(119.9468 mm, 77.1658 mm): Track [/QSPI_SD0] on F.Cu, length 2.0905 mm
+    @(119.6068 mm, 75.6902 mm): Track [/QSPI_SD2] on F.Cu, length 1.4496 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(124.4998 mm, 90.6999 mm): Track [/LCD_G5] on F.Cu, length 1.9134 mm
+    @(123.5468 mm, 89.3227 mm): Track [/LCD_G6] on F.Cu, length 1.7720 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1786 mm)
+    Local override; error
+    @(121.8412 mm, 104.4907 mm): Track [/LCD_G5] on F.Cu, length 3.7598 mm
+    @(122.3412 mm, 104.4554 mm): Track [/LCD_G6] on F.Cu, length 1.9762 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1527 mm)
+    Local override; error
+    @(123.5456 mm, 90.8411 mm): Track [/RUN] on F.Cu, length 1.6954 mm
+    @(122.3772 mm, 90.5028 mm): Pad 1 [/+1V1] of C8 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(125.0998 mm, 102.1107 mm): Track [/LCD_G7] on F.Cu, length 0.3592 mm
+    @(124.7998 mm, 90.5757 mm): Track [/LCD_G6] on F.Cu, length 11.4108 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(118.9736 mm, 75.2337 mm): Via [/QSPI_SD2] on F.Cu - B.Cu
+    @(119.0818 mm, 75.9759 mm): Via [/QSPI_SD1] on F.Cu - B.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(124.8458 mm, 102.3647 mm): Track [/LCD_G7] on F.Cu, length 0.0103 mm
+    @(124.7998 mm, 101.9865 mm): Track [/LCD_G6] on F.Cu, length 0.3592 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(118.9736 mm, 75.2337 mm): Via [/QSPI_SD2] on F.Cu - B.Cu
+    @(119.4986 mm, 75.6555 mm): Track [/QSPI_SD1] on B.Cu, length 1.7499 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1709 mm)
+    Local override; error
+    @(125.0998 mm, 102.1107 mm): Track [/LCD_G7] on F.Cu, length 0.3592 mm
+    @(124.5458 mm, 102.2405 mm): Track [/LCD_G6] on F.Cu, length 0.0103 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(124.4998 mm, 90.6999 mm): Track [/LCD_G5] on F.Cu, length 1.9134 mm
+    @(123.5468 mm, 86.9658 mm): Track [/LCD_G6] on F.Cu, length 2.3569 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1709 mm)
+    Local override; error
+    @(124.8458 mm, 102.3647 mm): Track [/LCD_G7] on F.Cu, length 0.0103 mm
+    @(124.5458 mm, 102.2508 mm): Track [/LCD_G6] on F.Cu, length 3.1178 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(117.9624 mm, 68.5340 mm): Track [/QSPI_SD2] on B.Cu, length 4.2597 mm
+    @(119.4986 mm, 73.9056 mm): Track [/QSPI_SD1] on B.Cu, length 1.7483 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1558 mm)
+    Local override; error
+    @(118.0084 mm, 72.8397 mm): Track [/QSPI_SD2] on B.Cu, length 1.3283 mm
+    @(119.4986 mm, 73.9056 mm): Track [/QSPI_SD1] on B.Cu, length 1.7483 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(124.4998 mm, 90.6999 mm): Track [/LCD_G5] on F.Cu, length 1.9134 mm
+    @(122.7582 mm, 89.3826 mm): Track [/LCD_G4] on F.Cu, length 2.0387 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1558 mm)
+    Local override; error
+    @(117.9624 mm, 72.7937 mm): Track [/QSPI_SD2] on B.Cu, length 0.0651 mm
+    @(119.4986 mm, 73.9056 mm): Track [/QSPI_SD1] on B.Cu, length 1.7483 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(118.2624 mm, 72.6694 mm): Track [/QSPI_SD1] on B.Cu, length 5.8166 mm
+    @(115.6970 mm, 66.2686 mm): Track [/QSPI_SD2] on B.Cu, length 3.2038 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(124.1998 mm, 101.7078 mm): Track [/LCD_G4] on F.Cu, length 4.0427 mm
+    @(121.8412 mm, 106.4316 mm): Track [/LCD_G5] on F.Cu, length 1.9409 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1691 mm)
+    Local override; error
+    @(118.9736 mm, 76.1805 mm): Track [/QSPI_SD1] on F.Cu, length 0.2155 mm
+    @(118.7468 mm, 76.4050 mm): Track [/QSPI_SS] on F.Cu, length 0.5659 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1713 mm)
+    Local override; error
+    @(121.8412 mm, 104.4907 mm): Track [/LCD_G5] on F.Cu, length 3.7598 mm
+    @(124.5458 mm, 102.2405 mm): Track [/LCD_G6] on F.Cu, length 0.0103 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(124.1998 mm, 101.7078 mm): Track [/LCD_G4] on F.Cu, length 4.0427 mm
+    @(124.4998 mm, 101.8321 mm): Track [/LCD_G5] on F.Cu, length 11.1321 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1691 mm)
+    Local override; error
+    @(118.7468 mm, 76.4050 mm): Track [/QSPI_SS] on F.Cu, length 0.5659 mm
+    @(118.9736 mm, 76.0982 mm): Track [/QSPI_SD1] on F.Cu, length 0.0823 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1500 mm)
+    Local override; error
+    @(119.0818 mm, 75.9759 mm): Via [/QSPI_SD1] on F.Cu - B.Cu
+    @(119.6068 mm, 75.6902 mm): Track [/QSPI_SD2] on F.Cu, length 1.4496 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1558 mm)
+    Local override; error
+    @(118.0084 mm, 72.8397 mm): Track [/QSPI_SD2] on B.Cu, length 1.3283 mm
+    @(118.2624 mm, 72.6694 mm): Track [/QSPI_SD1] on B.Cu, length 5.8166 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(115.6468 mm, 78.2658 mm): Pad 1 [/GPIO4] of U1 on F.Cu
+    @(115.6468 mm, 78.6658 mm): Pad 2 [/GPIO5] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(115.6468 mm, 78.6658 mm): Pad 2 [/GPIO5] of U1 on F.Cu
+    @(115.6468 mm, 79.0658 mm): Pad 3 [/GPIO6] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(115.6468 mm, 79.0658 mm): Pad 3 [/GPIO6] of U1 on F.Cu
+    @(115.6468 mm, 79.4658 mm): Pad 4 [/GPIO7] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(115.6468 mm, 79.4658 mm): Pad 4 [/GPIO7] of U1 on F.Cu
+    @(115.6468 mm, 79.8658 mm): Pad 5 [/+3V3] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(115.6468 mm, 79.8658 mm): Pad 5 [/+3V3] of U1 on F.Cu
+    @(115.6468 mm, 80.2658 mm): Pad 6 [/GPIO8] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(115.6468 mm, 80.2658 mm): Pad 6 [/GPIO8] of U1 on F.Cu
+    @(115.6468 mm, 80.6658 mm): Pad 7 [/GPIO9] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(115.6468 mm, 80.6658 mm): Pad 7 [/GPIO9] of U1 on F.Cu
+    @(115.6468 mm, 81.0658 mm): Pad 8 [/GPIO10] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(115.6468 mm, 81.0658 mm): Pad 8 [/GPIO10] of U1 on F.Cu
+    @(115.6468 mm, 81.4658 mm): Pad 9 [/GPIO11] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(115.6468 mm, 81.4658 mm): Pad 9 [/GPIO11] of U1 on F.Cu
+    @(115.6468 mm, 81.8658 mm): Pad 10 [/+1V1] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(115.6468 mm, 81.8658 mm): Pad 10 [/+1V1] of U1 on F.Cu
+    @(115.6468 mm, 82.2658 mm): Pad 11 [/GPIO12] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(115.6468 mm, 82.2658 mm): Pad 11 [/GPIO12] of U1 on F.Cu
+    @(115.6468 mm, 82.6658 mm): Pad 12 [/GPIO13] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(115.6468 mm, 82.6658 mm): Pad 12 [/GPIO13] of U1 on F.Cu
+    @(115.6468 mm, 83.0658 mm): Pad 13 [/GPIO14] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(115.6468 mm, 83.0658 mm): Pad 13 [/GPIO14] of U1 on F.Cu
+    @(115.6468 mm, 83.4658 mm): Pad 14 [/GPIO15] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(115.6468 mm, 83.4658 mm): Pad 14 [/GPIO15] of U1 on F.Cu
+    @(115.6468 mm, 83.8658 mm): Pad 15 [/+3V3] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(115.6468 mm, 83.8658 mm): Pad 15 [/+3V3] of U1 on F.Cu
+    @(115.6468 mm, 84.2658 mm): Pad 16 [/GPIO16] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(115.6468 mm, 84.2658 mm): Pad 16 [/GPIO16] of U1 on F.Cu
+    @(115.6468 mm, 84.6658 mm): Pad 17 [/GPIO17] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(115.6468 mm, 84.6658 mm): Pad 17 [/GPIO17] of U1 on F.Cu
+    @(115.6468 mm, 85.0658 mm): Pad 18 [/GPIO18] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(115.6468 mm, 85.0658 mm): Pad 18 [/GPIO18] of U1 on F.Cu
+    @(115.6468 mm, 85.4658 mm): Pad 19 [/GPIO19] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(115.6468 mm, 85.4658 mm): Pad 19 [/GPIO19] of U1 on F.Cu
+    @(115.6468 mm, 85.8658 mm): Pad 20 [/LCD_DCLK] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(116.7468 mm, 86.9658 mm): Pad 21 [/LCD_R3] of U1 on F.Cu
+    @(117.1468 mm, 86.9658 mm): Pad 22 [/LCD_R4] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(117.1468 mm, 86.9658 mm): Pad 22 [/LCD_R4] of U1 on F.Cu
+    @(117.5468 mm, 86.9658 mm): Pad 23 [/LCD_R5] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(117.5468 mm, 86.9658 mm): Pad 23 [/LCD_R5] of U1 on F.Cu
+    @(117.9468 mm, 86.9658 mm): Pad 24 [/+3V3] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(117.9468 mm, 86.9658 mm): Pad 24 [/+3V3] of U1 on F.Cu
+    @(118.3468 mm, 86.9658 mm): Pad 25 [/LCD_R6] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(118.3468 mm, 86.9658 mm): Pad 25 [/LCD_R6] of U1 on F.Cu
+    @(118.7468 mm, 86.9658 mm): Pad 26 [/LCD_R7] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(118.7468 mm, 86.9658 mm): Pad 26 [/LCD_R7] of U1 on F.Cu
+    @(119.1468 mm, 86.9658 mm): Pad 27 [/LCD_G2] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(119.1468 mm, 86.9658 mm): Pad 27 [/LCD_G2] of U1 on F.Cu
+    @(119.5468 mm, 86.9658 mm): Pad 28 [/LCD_G3] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(119.5468 mm, 86.9658 mm): Pad 28 [/LCD_G3] of U1 on F.Cu
+    @(119.9468 mm, 86.9658 mm): Pad 29 [/+3V3] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(119.9468 mm, 86.9658 mm): Pad 29 [/+3V3] of U1 on F.Cu
+    @(120.3468 mm, 86.9658 mm): Pad 30 [/XIN] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(120.3468 mm, 86.9658 mm): Pad 30 [/XIN] of U1 on F.Cu
+    @(120.7468 mm, 86.9658 mm): Pad 31 [/XOUT] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(120.7468 mm, 86.9658 mm): Pad 31 [/XOUT] of U1 on F.Cu
+    @(121.1468 mm, 86.9658 mm): Pad 32 [/+1V1] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(121.1468 mm, 86.9658 mm): Pad 32 [/+1V1] of U1 on F.Cu
+    @(121.5468 mm, 86.9658 mm): Pad 33 [<no net>] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(121.5468 mm, 86.9658 mm): Pad 33 [<no net>] of U1 on F.Cu
+    @(121.9468 mm, 86.9658 mm): Pad 34 [<no net>] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(121.9468 mm, 86.9658 mm): Pad 34 [<no net>] of U1 on F.Cu
+    @(122.3468 mm, 86.9658 mm): Pad 35 [/RUN] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(122.3468 mm, 86.9658 mm): Pad 35 [/RUN] of U1 on F.Cu
+    @(122.7468 mm, 86.9658 mm): Pad 36 [/LCD_G4] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(122.7468 mm, 86.9658 mm): Pad 36 [/LCD_G4] of U1 on F.Cu
+    @(123.1468 mm, 86.9658 mm): Pad 37 [/LCD_G5] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(123.1468 mm, 86.9658 mm): Pad 37 [/LCD_G5] of U1 on F.Cu
+    @(123.5468 mm, 86.9658 mm): Pad 38 [/LCD_G6] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(123.5468 mm, 86.9658 mm): Pad 38 [/LCD_G6] of U1 on F.Cu
+    @(123.9468 mm, 86.9658 mm): Pad 39 [/LCD_G7] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(123.9468 mm, 86.9658 mm): Pad 39 [/LCD_G7] of U1 on F.Cu
+    @(124.3468 mm, 86.9658 mm): Pad 40 [/LCD_B3] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(125.4468 mm, 85.8658 mm): Pad 41 [/+3V3] of U1 on F.Cu
+    @(125.4468 mm, 85.4658 mm): Pad 42 [/LCD_B4] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(125.4468 mm, 85.4658 mm): Pad 42 [/LCD_B4] of U1 on F.Cu
+    @(125.4468 mm, 85.0658 mm): Pad 43 [/LCD_B5] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(125.4468 mm, 85.0658 mm): Pad 43 [/LCD_B5] of U1 on F.Cu
+    @(125.4468 mm, 84.6658 mm): Pad 44 [/LCD_B6] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(125.4468 mm, 84.6658 mm): Pad 44 [/LCD_B6] of U1 on F.Cu
+    @(125.4468 mm, 84.2658 mm): Pad 45 [/LCD_B7] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(125.4468 mm, 84.2658 mm): Pad 45 [/LCD_B7] of U1 on F.Cu
+    @(125.4468 mm, 83.8658 mm): Pad 46 [/LCD_HS] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(125.4468 mm, 83.8658 mm): Pad 46 [/LCD_HS] of U1 on F.Cu
+    @(125.4468 mm, 83.4658 mm): Pad 47 [/LCD_VS] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(125.4468 mm, 83.4658 mm): Pad 47 [/LCD_VS] of U1 on F.Cu
+    @(125.4468 mm, 83.0658 mm): Pad 48 [/LCD_DE] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(125.4468 mm, 83.0658 mm): Pad 48 [/LCD_DE] of U1 on F.Cu
+    @(125.4468 mm, 82.6658 mm): Pad 49 [/GPIO40_ADC0] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(125.4468 mm, 82.6658 mm): Pad 49 [/GPIO40_ADC0] of U1 on F.Cu
+    @(125.4468 mm, 82.2658 mm): Pad 50 [/+3V3] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(125.4468 mm, 82.2658 mm): Pad 50 [/+3V3] of U1 on F.Cu
+    @(125.4468 mm, 81.8658 mm): Pad 51 [/+1V1] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(125.4468 mm, 81.8658 mm): Pad 51 [/+1V1] of U1 on F.Cu
+    @(125.4468 mm, 81.4658 mm): Pad 52 [/GPIO41_ADC1] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(125.4468 mm, 81.4658 mm): Pad 52 [/GPIO41_ADC1] of U1 on F.Cu
+    @(125.4468 mm, 81.0658 mm): Pad 53 [/GPIO42_ADC2] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(125.4468 mm, 81.0658 mm): Pad 53 [/GPIO42_ADC2] of U1 on F.Cu
+    @(125.4468 mm, 80.6658 mm): Pad 54 [/GPIO43_ADC3] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(125.4468 mm, 80.6658 mm): Pad 54 [/GPIO43_ADC3] of U1 on F.Cu
+    @(125.4468 mm, 80.2658 mm): Pad 55 [/GPIO44_ADC4] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(125.4468 mm, 80.2658 mm): Pad 55 [/GPIO44_ADC4] of U1 on F.Cu
+    @(125.4468 mm, 79.8658 mm): Pad 56 [/GPIO45_ADC5] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(125.4468 mm, 79.8658 mm): Pad 56 [/GPIO45_ADC5] of U1 on F.Cu
+    @(125.4468 mm, 79.4658 mm): Pad 57 [/GPIO46_ADC6] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(125.4468 mm, 79.4658 mm): Pad 57 [/GPIO46_ADC6] of U1 on F.Cu
+    @(125.4468 mm, 79.0658 mm): Pad 58 [/GPIO47_ADC7] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(125.4468 mm, 79.0658 mm): Pad 58 [/GPIO47_ADC7] of U1 on F.Cu
+    @(125.4468 mm, 78.6658 mm): Pad 59 [/+3V3] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(124.3468 mm, 77.1658 mm): Pad 61 [/VREG_AVDD] of U1 on F.Cu
+    @(123.9468 mm, 77.1658 mm): Pad 62 [/GND] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(123.9468 mm, 77.1658 mm): Pad 62 [/GND] of U1 on F.Cu
+    @(123.5468 mm, 77.1658 mm): Pad 63 [/VREG_LX] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(123.5468 mm, 77.1658 mm): Pad 63 [/VREG_LX] of U1 on F.Cu
+    @(123.1468 mm, 77.1658 mm): Pad 64 [/+3V3] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(123.1468 mm, 77.1658 mm): Pad 64 [/+3V3] of U1 on F.Cu
+    @(122.7468 mm, 77.1658 mm): Pad 65 [/+1V1] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(122.7468 mm, 77.1658 mm): Pad 65 [/+1V1] of U1 on F.Cu
+    @(122.3468 mm, 77.1658 mm): Pad 66 [/Net-(U1-USB_DM)] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(122.3468 mm, 77.1658 mm): Pad 66 [/Net-(U1-USB_DM)] of U1 on F.Cu
+    @(121.9468 mm, 77.1658 mm): Pad 67 [/Net-(U1-USB_DP)] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(121.9468 mm, 77.1658 mm): Pad 67 [/Net-(U1-USB_DP)] of U1 on F.Cu
+    @(121.5468 mm, 77.1658 mm): Pad 68 [/+3V3] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(121.1468 mm, 77.1658 mm): Pad 69 [/+3V3] of U1 on F.Cu
+    @(120.7468 mm, 77.1658 mm): Pad 70 [/QSPI_SD3] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(120.7468 mm, 77.1658 mm): Pad 70 [/QSPI_SD3] of U1 on F.Cu
+    @(120.3468 mm, 77.1658 mm): Pad 71 [/QSPI_SCLK] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(120.3468 mm, 77.1658 mm): Pad 71 [/QSPI_SCLK] of U1 on F.Cu
+    @(119.9468 mm, 77.1658 mm): Pad 72 [/QSPI_SD0] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(119.9468 mm, 77.1658 mm): Pad 72 [/QSPI_SD0] of U1 on F.Cu
+    @(119.5468 mm, 77.1658 mm): Pad 73 [/QSPI_SD2] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(119.5468 mm, 77.1658 mm): Pad 73 [/QSPI_SD2] of U1 on F.Cu
+    @(119.1468 mm, 77.1658 mm): Pad 74 [/QSPI_SD1] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(119.1468 mm, 77.1658 mm): Pad 74 [/QSPI_SD1] of U1 on F.Cu
+    @(118.7468 mm, 77.1658 mm): Pad 75 [/QSPI_SS] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(118.7468 mm, 77.1658 mm): Pad 75 [/QSPI_SS] of U1 on F.Cu
+    @(118.3468 mm, 77.1658 mm): Pad 76 [/+3V3] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(118.3468 mm, 77.1658 mm): Pad 76 [/+3V3] of U1 on F.Cu
+    @(117.9468 mm, 77.1658 mm): Pad 77 [/GPIO0] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(117.9468 mm, 77.1658 mm): Pad 77 [/GPIO0] of U1 on F.Cu
+    @(117.5468 mm, 77.1658 mm): Pad 78 [/GPIO1] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(117.5468 mm, 77.1658 mm): Pad 78 [/GPIO1] of U1 on F.Cu
+    @(117.1468 mm, 77.1658 mm): Pad 79 [/GPIO2] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1700 mm)
+    Local override; error
+    @(117.1468 mm, 77.1658 mm): Pad 79 [/GPIO2] of U1 on F.Cu
+    @(116.7468 mm, 77.1658 mm): Pad 80 [/GPIO3] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1000 mm)
+    Local override; error
+    @(123.5228 mm, 76.7334 mm): Segment [/VREG_LX] on F.Cu
+    @(123.0428 mm, 74.4066 mm): Pad 1 [/+1V1] of C7 on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1000 mm)
+    Local override; error
+    @(124.0028 mm, 74.4066 mm): Pad 2 [/GND] of C7 on F.Cu
+    @(123.5228 mm, 76.7334 mm): Segment [/VREG_LX] on F.Cu
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1630 mm)
+    Local override; error
+    @(123.5228 mm, 76.7334 mm): Segment [/VREG_LX] on F.Cu
+    @(123.1468 mm, 77.1658 mm): Pad 64 [/+3V3] of U1 on F.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3804 mm)
+    Rule: board setup constraints edge; error
+    @(160.0000 mm, 139.0000 mm): Segment on Edge.Cuts
+    @(160.6804 mm, 174.7756 mm): Track [/GND] on F.Cu, length 1.2188 mm
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3804 mm)
+    Rule: board setup constraints edge; error
+    @(160.0000 mm, 139.0000 mm): Segment on Edge.Cuts
+    @(162.3060 mm, 184.7088 mm): Track [/GND] on F.Cu, length 2.2989 mm
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.3804 mm)
+    Rule: board setup constraints edge; error
+    @(160.0000 mm, 139.0000 mm): Segment on Edge.Cuts
+    @(160.6804 mm, 183.0832 mm): Track [/GND] on F.Cu, length 8.3076 mm
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: board setup constraints; error
+    @(119.3468 mm, 80.8658 mm): PTH pad 81 [/GND] of U1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: board setup constraints; error
+    @(119.3468 mm, 82.0408 mm): PTH pad 81 [/GND] of U1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: board setup constraints; error
+    @(119.3468 mm, 83.2658 mm): PTH pad 81 [/GND] of U1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: board setup constraints; error
+    @(120.5468 mm, 80.8658 mm): PTH pad 81 [/GND] of U1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: board setup constraints; error
+    @(120.5468 mm, 82.0658 mm): PTH pad 81 [/GND] of U1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: board setup constraints; error
+    @(120.5468 mm, 83.2658 mm): PTH pad 81 [/GND] of U1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: board setup constraints; error
+    @(121.7468 mm, 80.8658 mm): PTH pad 81 [/GND] of U1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: board setup constraints; error
+    @(121.7468 mm, 82.0658 mm): PTH pad 81 [/GND] of U1
+[drill_out_of_range]: Hole size out of range (board setup constraints min hole 0.3000 mm; actual 0.2500 mm)
+    Rule: board setup constraints; error
+    @(121.7468 mm, 83.2658 mm): PTH pad 81 [/GND] of U1
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(113.7186 mm, 84.9122 mm): Track [/+3V3] on F.Cu, length 0.2848 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(116.9670 mm, 89.0571 mm): Track [/+3V3] on F.Cu, length 0.4043 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(128.0922 mm, 83.2104 mm): Track [/+3V3] on F.Cu, length 1.3359 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(117.9468 mm, 86.9658 mm): Track [/+3V3] on F.Cu, length 1.1115 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(118.3468 mm, 76.5024 mm): Track [/+3V3] on F.Cu, length 1.0061 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(125.4468 mm, 78.2658 mm): Track [/+3V3] on F.Cu, length 2.5802 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(113.7468 mm, 79.8658 mm): Track [/+3V3] on F.Cu, length 0.4426 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(119.9468 mm, 88.9682 mm): Track [/+3V3] on F.Cu, length 0.8016 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(117.6354 mm, 75.7910 mm): Track [/+3V3] on F.Cu, length 0.0080 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(123.1468 mm, 77.1658 mm): Track [/+3V3] on F.Cu, length 1.2582 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(123.1468 mm, 75.9076 mm): Track [/+3V3] on F.Cu, length 0.1471 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(115.6468 mm, 79.8658 mm): Track [/+3V3] on F.Cu, length 1.9000 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(114.7650 mm, 83.8658 mm): Track [/+3V3] on F.Cu, length 1.4798 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(128.0270 mm, 78.2658 mm): Track [/+3V3] on F.Cu, length 0.0240 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(113.4338 mm, 84.9122 mm): Track [/+3V3] on F.Cu, length 0.1437 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(119.3800 mm, 89.5350 mm): Track [/+3V3] on F.Cu, length 0.9678 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(117.9468 mm, 88.0773 mm): Track [/+3V3] on F.Cu, length 1.3856 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(118.3468 mm, 77.1658 mm): Track [/+3V3] on F.Cu, length 0.6634 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(127.1476 mm, 82.2658 mm): Track [/+3V3] on F.Cu, length 1.7008 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(115.6468 mm, 83.8658 mm): Track [/+3V3] on F.Cu, length 0.8818 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(119.9468 mm, 86.9658 mm): Track [/+3V3] on F.Cu, length 2.0024 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(108.8666 mm, 102.0576 mm): Track [/GND] on F.Cu, length 0.0006 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(108.8670 mm, 102.0572 mm): Track [/GND] on F.Cu, length 0.1778 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(124.0028 mm, 74.4066 mm): Track [/GND] on F.Cu, length 2.7032 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(124.0028 mm, 77.1098 mm): Track [/GND] on F.Cu, length 0.0792 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(104.3432 mm, 96.1677 mm): Track [/GPIO19] on F.Cu, length 4.0099 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(115.0451 mm, 85.4658 mm): Track [/GPIO19] on F.Cu, length 15.1348 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(115.6468 mm, 85.4658 mm): Track [/GPIO19] on F.Cu, length 0.6017 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(100.1522 mm, 104.3686 mm): Track [/GPIO19] on F.Cu, length 1.0140 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(104.3432 mm, 100.1776 mm): Track [/GPIO19] on F.Cu, length 5.9270 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(156.2510 mm, 102.2289 mm): Track [/+5V] on F.Cu, length 0.4072 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(132.4864 mm, 96.8654 mm): Track [/Net-(R4-Pad1)] on F.Cu, length 1.5830 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(132.4864 mm, 98.4484 mm): Track [/Net-(R4-Pad1)] on F.Cu, length 0.0718 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(65.8876 mm, 117.6528 mm): Track [/LCD_VGH_RAW] on F.Cu, length 1.8186 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(68.3260 mm, 117.0330 mm): Track [/LCD_VGH_RAW] on F.Cu, length 0.7572 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(64.0001 mm, 116.3320 mm): Track [/LCD_VGH_RAW] on F.Cu, length 0.5667 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(64.5668 mm, 116.3320 mm): Track [/LCD_VGH_RAW] on F.Cu, length 1.8679 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(67.7062 mm, 117.6528 mm): Track [/LCD_VGH_RAW] on F.Cu, length 0.8765 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(63.9978 mm, 116.3343 mm): Track [/LCD_VGH_RAW] on F.Cu, length 0.0033 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(67.7804 mm, 115.4328 mm): Track [/LCD_VGH_RAW] on F.Cu, length 0.0144 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(67.7906 mm, 116.4976 mm): Track [/LCD_VGH_RAW] on F.Cu, length 1.0546 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(112.3412 mm, 99.7662 mm): Track [/LCD_VGH] on F.Cu, length 6.6654 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(109.8570 mm, 97.2820 mm): Track [/LCD_VGH] on F.Cu, length 0.2500 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(68.8106 mm, 115.4430 mm): Track [/LCD_VGH] on F.Cu, length 2.1306 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(71.1708 mm, 113.7910 mm): Track [/LCD_VGH] on F.Cu, length 1.8816 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(110.0338 mm, 97.4588 mm): Track [/LCD_VGH] on F.Cu, length 3.2632 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(70.9412 mm, 115.4430 mm): Track [/LCD_VGH] on F.Cu, length 0.3247 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(108.2294 mm, 102.9462 mm): Track [/LCD_AVDD] on F.Cu, length 0.4670 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(111.3412 mm, 100.4446 mm): Track [/LCD_AVDD] on F.Cu, length 1.0242 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(111.3412 mm, 106.4316 mm): Track [/LCD_AVDD] on F.Cu, length 5.9870 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(110.6170 mm, 99.7204 mm): Track [/LCD_AVDD] on F.Cu, length 0.7900 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(108.7862 mm, 102.9462 mm): Track [/LCD_AVDD] on F.Cu, length 0.5568 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(110.3122 mm, 99.7204 mm): Track [/LCD_AVDD] on B.Cu, length 0.1524 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(110.3122 mm, 99.7204 mm): Track [/LCD_AVDD] on B.Cu, length 0.0359 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(110.2868 mm, 99.7458 mm): Track [/LCD_AVDD] on B.Cu, length 0.1524 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(58.2940 mm, 116.8400 mm): Track [/TFT_AVDD_SW] on F.Cu, length 0.0733 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(106.7031 mm, 74.3712 mm): Track [/STATUS_RED_A] on F.Cu, length 0.0718 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(109.1672 mm, 74.3712 mm): Track [/STATUS_RED_A] on F.Cu, length 2.4641 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(117.9468 mm, 77.1658 mm): Track [/GPIO0] on F.Cu, length 0.5500 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(114.9858 mm, 73.9795 mm): Track [/GPIO0] on F.Cu, length 0.4445 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(117.3023 mm, 76.2960 mm): Track [/GPIO0] on F.Cu, length 3.2761 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(117.9468 mm, 76.6158 mm): Track [/GPIO0] on F.Cu, length 0.4523 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(117.6270 mm, 76.2960 mm): Track [/GPIO0] on F.Cu, length 0.3247 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(114.9858 mm, 72.5150 mm): Track [/FLASH_SS] on F.Cu, length 0.3028 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(113.7412 mm, 72.5150 mm): Track [/FLASH_SS] on F.Cu, length 1.2446 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(114.9858 mm, 72.2122 mm): Track [/FLASH_SS] on F.Cu, length 0.3592 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(118.1337 mm, 62.4525 mm): Track [/FLASH_SS] on F.Cu, length 1.5572 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(116.1796 mm, 72.5150 mm): Track [/FLASH_SS] on F.Cu, length 1.1938 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(117.8687 mm, 64.2747 mm): Track [/FLASH_SS] on F.Cu, length 0.0539 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(118.1337 mm, 64.0097 mm): Track [/FLASH_SS] on F.Cu, length 0.3748 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(114.7318 mm, 65.1256 mm): Track [/FLASH_SS] on B.Cu, length 1.1495 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(115.5446 mm, 64.3128 mm): Track [/FLASH_SS] on B.Cu, length 2.2860 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(114.7318 mm, 71.9582 mm): Track [/FLASH_SS] on B.Cu, length 6.8326 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(115.6468 mm, 78.2658 mm): Track [/GPIO4] on F.Cu, length 2.3467 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(113.9874 mm, 76.6064 mm): Track [/GPIO4] on F.Cu, length 3.7748 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(109.1926 mm, 76.6064 mm): Track [/STATUS_GREEN_A] on F.Cu, length 2.2863 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(106.9063 mm, 76.6064 mm): Track [/STATUS_GREEN_A] on F.Cu, length 0.3233 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(103.6622 mm, 95.9893 mm): Track [/GPIO17] on F.Cu, length 3.8965 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(100.2332 mm, 101.6206 mm): Track [/GPIO17] on F.Cu, length 1.0126 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(115.6468 mm, 84.6658 mm): Track [/GPIO17] on F.Cu, length 0.6611 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(99.5172 mm, 102.3366 mm): Track [/GPIO17] on F.Cu, length 0.3790 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(103.1165 mm, 100.4316 mm): Track [/GPIO17] on F.Cu, length 1.6815 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(103.6622 mm, 99.8859 mm): Track [/GPIO17] on F.Cu, length 0.2980 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(103.4515 mm, 100.0966 mm): Track [/GPIO17] on F.Cu, length 0.4738 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(114.9857 mm, 84.6658 mm): Track [/GPIO17] on F.Cu, length 16.0139 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(101.9275 mm, 101.6206 mm): Track [/GPIO17] on F.Cu, length 1.6943 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(115.6468 mm, 84.6658 mm): Track [/GPIO17] on F.Cu, length 0.0849 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(121.5670 mm, 93.3704 mm): Track [/Net-(C4-Pad1)] on F.Cu, length 1.4562 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(121.5670 mm, 94.8266 mm): Track [/Net-(C4-Pad1)] on F.Cu, length 0.5462 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(121.5670 mm, 92.1812 mm): Track [/Net-(C4-Pad1)] on F.Cu, length 0.9735 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(121.5670 mm, 93.3704 mm): Track [/Net-(C4-Pad1)] on F.Cu, length 1.1892 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(102.4622 mm, 92.6102 mm): Track [/GPIO13] on F.Cu, length 12.9565 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(102.4622 mm, 94.9486 mm): Track [/GPIO13] on F.Cu, length 2.3384 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(113.7062 mm, 83.4486 mm): Track [/GPIO13] on F.Cu, length 1.1070 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(99.1382 mm, 98.2726 mm): Track [/GPIO13] on F.Cu, length 4.7008 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(114.4890 mm, 82.6658 mm): Track [/GPIO13] on F.Cu, length 1.1578 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(111.6238 mm, 83.4486 mm): Track [/GPIO13] on F.Cu, length 2.0824 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(71.1454 mm, 108.3968 mm): Track [/LCD_VGH_D22_N] on F.Cu, length 2.0688 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(71.1454 mm, 110.4656 mm): Track [/LCD_VGH_D22_N] on F.Cu, length 0.0359 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(99.1382 mm, 100.3046 mm): Track [/GPIO15] on F.Cu, length 5.5494 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(103.0622 mm, 92.8587 mm): Track [/GPIO15] on F.Cu, length 12.4594 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(114.5780 mm, 83.4658 mm): Track [/GPIO15] on F.Cu, length 1.0688 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(103.0622 mm, 96.3806 mm): Track [/GPIO15] on F.Cu, length 3.5219 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(111.8723 mm, 84.0486 mm): Track [/GPIO15] on F.Cu, length 2.1229 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(113.9952 mm, 84.0486 mm): Track [/GPIO15] on F.Cu, length 0.8242 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(118.7468 mm, 76.4050 mm): Track [/QSPI_SS] on F.Cu, length 0.5659 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(118.3467 mm, 74.5337 mm): Track [/QSPI_SS] on F.Cu, length 1.4123 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(118.7468 mm, 77.1658 mm): Track [/QSPI_SS] on F.Cu, length 0.7608 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(116.1796 mm, 73.5350 mm): Track [/QSPI_SS] on F.Cu, length 1.1684 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(118.3467 mm, 76.0049 mm): Track [/QSPI_SS] on F.Cu, length 1.4712 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(114.4372 mm, 71.3892 mm): Track [/USB_BOOT_N] on F.Cu, length 3.9726 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(117.3480 mm, 72.4662 mm): Track [/USB_BOOT_N] on F.Cu, length 0.0488 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(114.5032 mm, 71.3232 mm): Track [/USB_BOOT_N] on F.Cu, length 1.7018 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(116.2050 mm, 71.3232 mm): Track [/USB_BOOT_N] on F.Cu, length 1.6164 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(114.5032 mm, 71.3232 mm): Track [/USB_BOOT_N] on F.Cu, length 0.0933 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(56.5678 mm, 108.0770 mm): Track [/LCD_AVDD_FB_LO] on F.Cu, length 1.1034 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(120.3468 mm, 88.9925 mm): Track [/XIN] on F.Cu, length 0.2933 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(120.3468 mm, 86.9658 mm): Track [/XIN] on F.Cu, length 2.0267 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(120.6782 mm, 93.8838 mm): Track [/XIN] on F.Cu, length 2.1040 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(120.1394 mm, 93.3450 mm): Track [/XIN] on F.Cu, length 0.7620 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(120.6782 mm, 95.9878 mm): Track [/XIN] on F.Cu, length 1.3081 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(120.1394 mm, 89.1999 mm): Track [/XIN] on F.Cu, length 4.1451 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(114.3700 mm, 82.2658 mm): Track [/GPIO12] on F.Cu, length 1.2485 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(99.6222 mm, 97.2566 mm): Track [/GPIO12] on F.Cu, length 0.4840 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(102.1622 mm, 92.4859 mm): Track [/GPIO12] on F.Cu, length 2.2307 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(113.4872 mm, 83.1486 mm): Track [/GPIO12] on F.Cu, length 1.9877 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(102.1622 mm, 94.7166 mm): Track [/GPIO12] on F.Cu, length 3.5921 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(111.4995 mm, 83.1486 mm): Track [/GPIO12] on F.Cu, length 13.2050 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(115.6468 mm, 82.2658 mm): Track [/GPIO12] on F.Cu, length 1.2768 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(109.8270 mm, 98.5266 mm): Track [/LCD_VGL] on F.Cu, length 0.2533 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(110.4913 mm, 98.7057 mm): Track [/LCD_VGL] on F.Cu, length 1.9090 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(111.8412 mm, 100.0556 mm): Track [/LCD_VGL] on F.Cu, length 6.3760 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(125.4468 mm, 79.8658 mm): Track [/GPIO45_ADC5] on F.Cu, length 5.5106 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(132.7272 mm, 81.6356 mm): Track [/GPIO45_ADC5] on F.Cu, length 4.8900 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(130.9574 mm, 79.8658 mm): Track [/GPIO45_ADC5] on F.Cu, length 2.5029 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(134.8429 mm, 84.1756 mm): Track [/GPIO44_ADC4] on F.Cu, length 2.7743 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(125.4468 mm, 80.2658 mm): Track [/GPIO44_ADC4] on F.Cu, length 5.4863 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(130.9331 mm, 80.2658 mm): Track [/GPIO44_ADC4] on F.Cu, length 5.5293 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(125.4468 mm, 80.6658 mm): Track [/GPIO43_ADC3] on F.Cu, length 5.4621 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(130.9089 mm, 80.6658 mm): Track [/GPIO43_ADC3] on F.Cu, length 8.5557 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(136.9587 mm, 86.7156 mm): Track [/GPIO43_ADC3] on F.Cu, length 0.6585 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(125.4468 mm, 81.0658 mm): Track [/GPIO42_ADC2] on F.Cu, length 3.9806 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(129.4274 mm, 81.0658 mm): Track [/GPIO42_ADC2] on F.Cu, length 11.5821 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(122.7468 mm, 76.3918 mm): Track [/+1V1] on F.Cu, length 0.7740 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(121.1468 mm, 86.9658 mm): Track [/+1V1] on F.Cu, length 2.3066 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(122.6720 mm, 74.0358 mm): Track [/+1V1] on F.Cu, length 1.6612 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(122.5899 mm, 74.1885 mm): Track [/+1V1] on F.Cu, length 0.6710 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(127.6994 mm, 81.8658 mm): Track [/+1V1] on F.Cu, length 0.0993 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(122.5899 mm, 74.1885 mm): Track [/+1V1] on F.Cu, length 0.0706 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(113.5592 mm, 81.8658 mm): Track [/+1V1] on F.Cu, length 0.3192 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(115.6468 mm, 81.8658 mm): Track [/+1V1] on F.Cu, length 2.0876 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(125.4468 mm, 81.8658 mm): Track [/+1V1] on F.Cu, length 2.2526 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(121.1468 mm, 89.2724 mm): Track [/+1V1] on F.Cu, length 1.3970 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(122.5378 mm, 76.1828 mm): Track [/+1V1] on F.Cu, length 0.2956 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(113.3335 mm, 82.0915 mm): Track [/+1V1] on F.Cu, length 0.2533 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(122.5899 mm, 74.8595 mm): Track [/+1V1] on F.Cu, length 0.0737 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(122.1346 mm, 90.2602 mm): Track [/+1V1] on F.Cu, length 0.3431 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(122.5378 mm, 74.9116 mm): Track [/+1V1] on F.Cu, length 1.2712 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(122.5899 mm, 74.1179 mm): Track [/+1V1] on F.Cu, length 0.1161 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(109.8062 mm, 102.9462 mm): Track [/LCD_VCOM] on F.Cu, length 1.6972 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(109.7762 mm, 104.6734 mm): Track [/LCD_VCOM] on F.Cu, length 0.3810 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(109.7762 mm, 105.0544 mm): Track [/LCD_VCOM] on F.Cu, length 0.2032 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(109.8062 mm, 104.6434 mm): Track [/LCD_VCOM] on F.Cu, length 0.0424 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(109.7762 mm, 105.2576 mm): Track [/LCD_VCOM] on F.Cu, length 0.0919 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(109.8412 mm, 105.3226 mm): Track [/LCD_VCOM] on F.Cu, length 1.1090 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(128.8412 mm, 104.4304 mm): Track [/LCD_MODE] on F.Cu, length 0.0156 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(128.8412 mm, 106.4316 mm): Track [/LCD_MODE] on F.Cu, length 2.0012 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(126.1903 mm, 83.0658 mm): Track [/LCD_DE] on F.Cu, length 0.7435 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(128.3412 mm, 106.4316 mm): Track [/LCD_DE] on F.Cu, length 3.8714 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(128.1650 mm, 102.3840 mm): Track [/LCD_DE] on F.Cu, length 17.3435 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(128.3412 mm, 102.5602 mm): Track [/LCD_DE] on F.Cu, length 0.2492 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(128.1650 mm, 85.0405 mm): Track [/LCD_DE] on F.Cu, length 2.7927 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(127.8650 mm, 106.4078 mm): Track [/LCD_VS] on F.Cu, length 0.0337 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(126.1660 mm, 83.4658 mm): Track [/LCD_VS] on F.Cu, length 2.4028 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(127.8650 mm, 85.1648 mm): Track [/LCD_VS] on F.Cu, length 21.2430 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(125.4468 mm, 83.4658 mm): Track [/LCD_VS] on F.Cu, length 0.7192 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(126.1417 mm, 83.8658 mm): Track [/LCD_HS] on F.Cu, length 0.6949 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(127.3412 mm, 106.4316 mm): Track [/LCD_HS] on F.Cu, length 3.8492 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(127.5650 mm, 102.3586 mm): Track [/LCD_HS] on F.Cu, length 17.0695 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(127.3412 mm, 102.5824 mm): Track [/LCD_HS] on F.Cu, length 0.3165 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(127.5650 mm, 85.2891 mm): Track [/LCD_HS] on F.Cu, length 2.0128 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(126.8412 mm, 102.6581 mm): Track [/LCD_B7] on F.Cu, length 3.7735 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(126.1175 mm, 84.2658 mm): Track [/LCD_B7] on F.Cu, length 1.6229 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(125.4468 mm, 84.2658 mm): Track [/LCD_B7] on F.Cu, length 0.6707 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(127.2650 mm, 85.4133 mm): Track [/LCD_B7] on F.Cu, length 16.8210 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(127.2650 mm, 102.2343 mm): Track [/LCD_B7] on F.Cu, length 0.5993 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(126.0932 mm, 84.6658 mm): Track [/LCD_B6] on F.Cu, length 0.6464 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(126.9650 mm, 85.5376 mm): Track [/LCD_B6] on F.Cu, length 1.2329 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(126.9650 mm, 102.1101 mm): Track [/LCD_B6] on F.Cu, length 16.5725 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(126.3412 mm, 106.4316 mm): Track [/LCD_B6] on F.Cu, length 3.6977 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(126.3412 mm, 102.7339 mm): Track [/LCD_B6] on F.Cu, length 0.8822 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(126.0118 mm, 85.0658 mm): Track [/LCD_B5] on F.Cu, length 0.9238 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(125.8412 mm, 102.8096 mm): Track [/LCD_B5] on F.Cu, length 3.6220 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(126.6650 mm, 85.7190 mm): Track [/LCD_B5] on F.Cu, length 16.2668 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(126.6650 mm, 101.9858 mm): Track [/LCD_B5] on F.Cu, length 1.1650 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(125.4468 mm, 85.0658 mm): Track [/LCD_B5] on F.Cu, length 0.5650 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(125.3412 mm, 106.4316 mm): Track [/LCD_B4] on F.Cu, length 3.5689 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(126.3650 mm, 85.9282 mm): Track [/LCD_B4] on F.Cu, length 0.6539 mm
+[track_width]: Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)
+    Rule: netclass 'Default'; error
+    @(126.3650 mm, 101.8389 mm): Track [/LCD_B4] on F.Cu, length 15.9107 mm
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; 1 spokes connected to isolated island)
+    Local override; error
+    @(79.4512 mm, 184.5310 mm): Zone [/GND] on F.Cu, priority 4
+    @(43.8404 mm, 179.1462 mm): PTH pad 7 [/GND] of J1
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(117.3584 mm, 91.4794 mm): Zone [/GND] on F.Cu, priority 3
+    @(119.3800 mm, 91.4628 mm): Pad 2 [/GND] of C2 on F.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; 1 spokes connected to isolated island)
+    Local override; error
+    @(79.4512 mm, 184.5310 mm): Zone [/GND] on F.Cu, priority 4
+    @(46.3804 mm, 179.1462 mm): PTH pad 9 [/GND] of J1
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(210.0834 mm, 162.1169 mm): Zone [/GND] on F.Cu, priority 5
+    @(200.1916 mm, 174.3851 mm): Pad 15 [/GND] of U5 on F.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; 1 spokes connected to isolated island)
+    Local override; error
+    @(79.4512 mm, 184.5310 mm): Zone [/GND] on F.Cu, priority 4
+    @(48.9204 mm, 179.1462 mm): PTH pad 11 [/GND] of J1
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(117.3584 mm, 91.4794 mm): Zone [/GND] on F.Cu, priority 3
+    @(122.3772 mm, 91.4628 mm): Pad 2 [/GND] of C8 on F.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; 1 spokes connected to isolated island)
+    Local override; error
+    @(79.4512 mm, 184.5310 mm): Zone [/GND] on F.Cu, priority 4
+    @(51.4604 mm, 179.1462 mm): PTH pad 13 [/GND] of J1
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(79.4512 mm, 184.5310 mm): Zone [/GND] on F.Cu, priority 4
+    @(54.0004 mm, 179.1462 mm): PTH pad 15 [/GND] of J1
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(85.7250 mm, 65.1238 mm): Via [/GND] on F.Cu - B.Cu
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(85.7250 mm, 68.0738 mm): Track [/+5V] on F.Cu, length 2.9339 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(103.3622 mm, 99.7616 mm): Track [/GPIO16] on F.Cu, length 0.2291 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(130.9980 mm, 92.4154 mm): Track [/RUN] on B.Cu, length 1.1639 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(123.5468 mm, 76.4552 mm): Track [/VREG_LX] on F.Cu, length 0.0376 mm
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(160.0000 mm, 139.0000 mm): Segment on Edge.Cuts
+    @(148.4630 mm, 174.9552 mm): Rectangle on B.Silkscreen
+[lib_footprint_mismatch]: Footprint 'TestPoint_Pad_D1.5mm' does not match copy in library 'TestPoint'
+    Local override; warning
+    @(135.6614 mm, 104.9274 mm): Footprint TP7
+[lib_footprint_mismatch]: Footprint 'TestPoint_Pad_D1.5mm' does not match copy in library 'TestPoint'
+    Local override; warning
+    @(87.5538 mm, 60.0710 mm): Footprint TP5
+[lib_footprint_mismatch]: Footprint 'IDC-Header_2x08_P2.54mm_Vertical' does not match copy in library 'Connector_IDC'
+    Local override; warning
+    @(54.0004 mm, 179.1462 mm): Footprint J1
+[lib_footprint_mismatch]: Footprint 'MountingHole_3.2mm_M3' does not match copy in library 'MountingHole'
+    Local override; warning
+    @(166.0000 mm, 194.0000 mm): Footprint MH3
+[lib_footprint_mismatch]: Footprint 'SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm' does not match copy in library 'Jumper'
+    Local override; warning
+    @(196.7992 mm, 167.1828 mm): Footprint JP6
+[lib_footprint_mismatch]: Footprint 'TestPoint_Pad_D1.5mm' does not match copy in library 'TestPoint'
+    Local override; warning
+    @(42.6212 mm, 152.8572 mm): Footprint TP6
+[lib_footprint_mismatch]: Footprint 'MountingHole_3.2mm_M3' does not match copy in library 'MountingHole'
+    Local override; warning
+    @(207.5000 mm, 5.5000 mm): Footprint MH2
+[lib_footprint_mismatch]: Footprint 'TestPoint_Pad_D1.5mm' does not match copy in library 'TestPoint'
+    Local override; warning
+    @(106.0704 mm, 104.8004 mm): Footprint TP4
+[lib_footprint_mismatch]: Footprint 'USB_A_PCB_Edge_receptacle' does not match copy in library 'PiRaster'
+    Local override; warning
+    @(89.2556 mm, 183.4802 mm): Footprint J7
+[lib_footprint_mismatch]: Footprint 'MountingHole_3.2mm_M3' does not match copy in library 'MountingHole'
+    Local override; warning
+    @(17.5000 mm, 5.5000 mm): Footprint MH1
+[lib_footprint_mismatch]: Footprint 'TestPoint_Pad_D1.5mm' does not match copy in library 'TestPoint'
+    Local override; warning
+    @(74.1166 mm, 120.9779 mm): Footprint TP3
+[lib_footprint_mismatch]: Footprint 'TestPoint_Pad_D1.5mm' does not match copy in library 'TestPoint'
+    Local override; warning
+    @(74.1426 mm, 115.3414 mm): Footprint TP2
+[lib_footprint_mismatch]: Footprint 'PinHeader_2x10_P2.00mm_Vertical' does not match copy in library 'Connector_PinHeader_2.00mm'
+    Local override; warning
+    @(89.2208 mm, 91.6602 mm): Footprint J5
+[lib_footprint_mismatch]: Footprint 'MountingHole_3.2mm_M3' does not match copy in library 'MountingHole'
+    Local override; warning
+    @(30.0000 mm, 194.0000 mm): Footprint MH3
+[lib_footprint_mismatch]: Footprint 'SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm' does not match copy in library 'Jumper'
+    Local override; warning
+    @(132.4864 mm, 76.3778 mm): Footprint JP7
+[lib_footprint_mismatch]: Footprint 'TestPoint_Pad_D1.5mm' does not match copy in library 'TestPoint'
+    Local override; warning
+    @(63.3730 mm, 108.4630 mm): Footprint TP1
+[lib_footprint_mismatch]: Footprint 'SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm' does not match copy in library 'Jumper'
+    Local override; warning
+    @(132.4864 mm, 79.0448 mm): Footprint JP8
+[lib_footprint_mismatch]: Footprint 'TestPoint_Pad_D1.5mm' does not match copy in library 'TestPoint'
+    Local override; warning
+    @(147.9422 mm, 111.4170 mm): Footprint TP8
+[lib_footprint_mismatch]: Footprint 'MountingHole_3.2mm_M3' does not match copy in library 'MountingHole'
+    Local override; warning
+    @(75.0000 mm, 194.0000 mm): Footprint MH3
+[lib_footprint_mismatch]: Footprint 'MountingHole_3.2mm_M3' does not match copy in library 'MountingHole'
+    Local override; warning
+    @(211.0000 mm, 194.0000 mm): Footprint MH4
+[lib_footprint_mismatch]: Footprint 'IDC-Header_2x13_P2.54mm_Vertical' does not match copy in library 'Connector_IDC'
+    Local override; warning
+    @(205.8924 mm, 181.2385 mm): Footprint J2
+[lib_footprint_mismatch]: Footprint 'PinHeader_2x04_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'
+    Local override; warning
+    @(162.4534 mm, 184.7088 mm): Footprint J3
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(132.3594 mm, 96.6724 mm): Reference field of R4
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(137.8804 mm, 101.6136 mm): Circle of J6 on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.2410 mm, 109.3470 mm): Reference field of R58
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(132.3594 mm, 96.6724 mm): Reference field of R4
+    @(132.4864 mm, 94.6404 mm): Reference field of SW2
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(137.6172 mm, 79.2556 mm): Reference field of J55
+    @(135.5090 mm, 79.0956 mm): Reference field of JP8
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(205.3924 mm, 176.5585 mm): Segment of J2 on F.Silkscreen
+    @(205.2666 mm, 176.2201 mm): Polygon of U5 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(206.3924 mm, 176.5585 mm): Segment of J2 on F.Silkscreen
+    @(205.2666 mm, 176.2201 mm): Polygon of U5 on F.Silkscreen
+
+** Found 1 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(108.7862 mm, 104.0130 mm): Pad 2 [/GND] of R85 on F.Cu
+    @(108.8666 mm, 102.0576 mm): Track [/GND] on F.Cu, length 0.0006 mm
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

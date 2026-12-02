@@ -1,13 +1,16 @@
 {
-  "board": "C:\\acc\\rp2350\\pi-raster-work\\PiRaster2350-PlanC\\PiRaster2350.kicad_pcb",
+  "board": "C:\\acc\\rp2350\\pi-raster-work\\final-gerber-bom\\full-build\\project\\PiRaster2350.kicad_pcb",
   "coordinate_origin": "board lower-left; positive Y upward",
-  "footprints": 133,
-  "smt_placements": 104,
-  "bom_groups": 42,
-  "dnp_references": 10,
-  "manual_references": 19,
-  "mixed_smt_through_hole_references": [
+  "footprints": 144,
+  "smt_placements": 115,
+  "bom_groups": 40,
+  "dnp_references": 6,
+  "manual_references": 22,
+  "excluded_references": [
     "J7"
+  ],
+  "mixed_smt_through_hole_references": [
+    "U1"
   ],
   "missing_lcsc_groups": 0,
   "missing_lcsc_refs": [],

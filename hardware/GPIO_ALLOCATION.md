@@ -48,10 +48,10 @@ package pin numbers used by the PCB.
 | 39 | 48 | LCD_DE | LCD DE |
 | 40 | 49 | GPIO40_ADC0 | Reserved ADC/expansion |
 | 41 | 52 | GPIO41_ADC1 | Reserved ADC/expansion |
-| 42 | 53 | GPIO42_ADC2 | Reserved ADC/expansion |
-| 43 | 54 | GPIO43_ADC3 | Reserved ADC/expansion |
-| 44 | 55 | GPIO44_ADC4 | Reserved ADC/expansion |
-| 45 | 56 | GPIO45_ADC5 | Reserved ADC/expansion |
+| 42 | 53 | GPIO42_ADC2 | J55 pin 4 |
+| 43 | 54 | GPIO43_ADC3 | J55 pin 3 |
+| 44 | 55 | GPIO44_ADC4 | J55 pin 2 |
+| 45 | 56 | GPIO45_ADC5 | J55 pin 1 |
 | 46 | 57 | GPIO46_ADC6 | JP8 open solder jumper to GND |
 | 47 | 58 | GPIO47_ADC7 | JP7 open solder jumper to GND |
 
